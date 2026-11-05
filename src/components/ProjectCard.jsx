@@ -2,7 +2,7 @@ import { useState } from 'react';
 import { FiExternalLink as ExternalLink, FiGithub as Github, FiBookOpen as BookOpen, FiChevronLeft, FiChevronRight } from 'react-icons/fi';
 import { 
   SiJavascript, SiReact, SiNodedotjs, SiVite, SiMongodb, SiPostgresql, 
-  SiDocker, SiHtml5, SiTailwindcss
+  SiDocker, SiHtml5, SiTailwindcss, SiPython, SiOdoo
 } from 'react-icons/si';
 import { FaJava, FaCss3Alt } from 'react-icons/fa';
 import { TbSql } from 'react-icons/tb';
@@ -16,6 +16,8 @@ const getTechIcon = (tech) => {
   if (t === 'mongodb') return { icon: SiMongodb, color: 'text-[#47A248]' };
   if (t === 'postgresql') return { icon: SiPostgresql, color: 'text-[#4169E1]' };
   if (t === 'docker') return { icon: SiDocker, color: 'text-[#2496ED]' };
+  if (t === 'python') return { icon: SiPython, color: 'text-[#3776AB]' };
+  if (t === 'odoo') return { icon: SiOdoo, color: 'text-[#714B67]' };
   if (t === 'java' || t === 'javafx') return { icon: FaJava, color: 'text-[#E76F00]' };
   if (t === 'sql') return { icon: TbSql, color: 'text-[#00758F]' };
   if (t === 'html5' || t === 'html') return { icon: SiHtml5, color: 'text-[#E34F26]' };
@@ -189,4 +191,3 @@ const ProjectCard = ({ title, description, technologies, githubLink, liveLink, l
 };
 
 export default ProjectCard;
-

@@ -6,6 +6,12 @@ import kinalVr2 from '../assets/KinalVr/Captura de pantalla 2026-06-07 154546.pn
 import kinalVr3 from '../assets/KinalVr/Captura de pantalla 2026-06-07 154551.png';
 import kinalVr4 from '../assets/KinalVr/Captura de pantalla 2026-06-07 154605.png';
 
+// MecaniBy (Taller Mecánico en Odoo)
+import mecaniby1 from '../assets/MecaniBy/Captura_taller_ordenes_kanban.png';
+import mecaniby2 from '../assets/MecaniBy/Captura_taller_orden_detalle.png';
+import mecaniby3 from '../assets/MecaniBy/Captura_taller_vehiculos.png';
+import mecaniby4 from '../assets/MecaniBy/Captura_taller_catalogo_servicios.png';
+
 // GastroFlow
 import gastro1 from '../assets/GastroFlow/Captura de pantalla 2026-06-07 153001.png';
 import gastro2 from '../assets/GastroFlow/Captura de pantalla 2026-06-07 153044.png';
@@ -41,6 +47,14 @@ const staticProjects = [
       { label: 'Backend', url: 'https://github.com/byronstevepinedaluna-debug/KinalVR-Server' }
     ],
     liveLink: 'https://kinalvr-client.onrender.com'
+  },
+  {
+    title: 'MecaniBy — Sistema para Taller Mecánico',
+    description: 'Adaptación y personalización integral de software de código abierto (Odoo) para un taller automotriz familiar: órdenes de trabajo en tablero Kanban, checklist de recepción visual, control de anticipos, repuestos y reportes técnicos.',
+    technologies: ['Python', 'Odoo', 'PostgreSQL', 'Docker', 'XML'],
+    learnedSkills: 'Personalización de modelos y vistas ERP, arquitectura contenerizada con Docker, modelado relacional y optimización de flujos operativos para mecánicos.',
+    images: [mecaniby1, mecaniby2, mecaniby3, mecaniby4],
+    githubLink: 'https://github.com/byronstevepinedaluna-debug'
   },
   {
     title: 'GastroFlow - Sistema para Restaurantes',

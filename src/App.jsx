@@ -38,6 +38,33 @@ function App() {
     };
   }, []);
 
+  // Redirigir y hacer scroll suave al id correspondiente si la URL contiene un hash (ej: #proyectos)
+  useEffect(() => {
+    const scrollToHash = () => {
+      const hash = window.location.hash;
+      if (hash) {
+        const id = hash.replace('#', '');
+        const element = document.getElementById(id);
+        if (element) {
+          element.scrollIntoView({ behavior: 'smooth' });
+        }
+      }
+    };
+
+    scrollToHash();
+    const t1 = setTimeout(scrollToHash, 150);
+    const t2 = setTimeout(scrollToHash, 450);
+    const t3 = setTimeout(scrollToHash, 900);
+
+    window.addEventListener('hashchange', scrollToHash);
+    return () => {
+      clearTimeout(t1);
+      clearTimeout(t2);
+      clearTimeout(t3);
+      window.removeEventListener('hashchange', scrollToHash);
+    };
+  }, []);
+
   return (
     <div className="min-h-screen flex flex-col bg-[#F4F6F8] dark:bg-portfolio-bg text-[#0F172A] dark:text-portfolio-text transition-colors duration-300 relative selection:bg-[#991B1B]/20 selection:text-[#991B1B]">
       {/* Fondo animado de partículas de Duke y copos de nieve */}

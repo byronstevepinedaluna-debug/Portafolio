@@ -1,11 +1,7 @@
-import { useState } from 'react';
 import { FiArrowRight as ArrowRight, FiCode as Code, FiDatabase as Database, FiLayout as Layout, FiChevronDown } from 'react-icons/fi';
 import profilePic from '../assets/Perfil.jpeg';
-import CvDownloadModal from '../components/CvDownloadModal';
 
 const Home = () => {
-  const [isCvModalOpen, setIsCvModalOpen] = useState(false);
-
   return (
     <section id="inicio" className="relative min-h-[calc(100vh-4rem)] flex flex-col justify-center items-center py-16 md:py-24 overflow-hidden">
       {/* Decorative ambient spots */}
@@ -54,29 +50,16 @@ const Home = () => {
           Full Stack Developer & Estudiante en <a href="https://www.kinal.org.gt/" target="_blank" rel="noopener noreferrer" className="font-semibold text-[#991B1B] dark:text-red-400 hover:underline transition-colors decoration-dotted">Kinal</a>. Me apasiona crear aplicaciones web modernas, eficientes y con experiencias de usuario atractivas.
         </p>
 
-        {/* Call to Actions - Botones con Un Solo Color Sólido */}
-        <div className="mt-10 flex flex-col sm:flex-row justify-center items-center gap-4">
-          <button
-            type="button"
-            onClick={() => setIsCvModalOpen(true)}
-            className="w-full sm:w-auto inline-flex items-center justify-center px-8 py-3.5 border border-transparent text-base font-bold rounded-2xl text-white bg-[#991B1B] hover:bg-[#7F1D1D] shadow-lg shadow-red-950/20 dark:shadow-red-950/40 hover:scale-105 active:scale-95 transition-all cursor-pointer"
-          >
-            Descargar CV
-          </button>
+        {/* Call to Action - Botón Principal a Proyectos */}
+        <div className="mt-10 flex justify-center items-center">
           <a
             href="#proyectos"
-            className="w-full sm:w-auto inline-flex items-center justify-center px-8 py-3.5 border border-slate-300 dark:border-slate-700 text-base font-bold rounded-2xl text-[#0F172A] dark:text-slate-200 bg-white dark:bg-[#181C24] hover:bg-slate-100 dark:hover:bg-slate-800 hover:scale-105 active:scale-95 transition-all"
+            className="inline-flex items-center justify-center px-9 py-3.5 border border-transparent text-base font-bold rounded-2xl text-white bg-[#991B1B] hover:bg-[#7F1D1D] shadow-lg shadow-red-950/20 dark:shadow-red-950/40 hover:scale-105 active:scale-95 transition-all group"
           >
             Ver mis Proyectos
             <ArrowRight className="ml-2 w-5 h-5 transition-transform group-hover:translate-x-1" />
           </a>
         </div>
-
-        {/* Modal de Descarga Protegida */}
-        <CvDownloadModal
-          isOpen={isCvModalOpen}
-          onClose={() => setIsCvModalOpen(false)}
-        />
       </div>
 
       {/* Feature Highlights Section - Tarjetas Limpias con Iconos Sólidos */}
