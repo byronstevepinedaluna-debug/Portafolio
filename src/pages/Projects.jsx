@@ -6,11 +6,10 @@ import kinalVr2 from '../assets/KinalVr/Captura de pantalla 2026-06-07 154546.pn
 import kinalVr3 from '../assets/KinalVr/Captura de pantalla 2026-06-07 154551.png';
 import kinalVr4 from '../assets/KinalVr/Captura de pantalla 2026-06-07 154605.png';
 
-// MecaniBy (Taller Mecánico en Odoo)
-import mecaniby1 from '../assets/MecaniBy/Captura_taller_ordenes_kanban.png';
-import mecaniby2 from '../assets/MecaniBy/Captura_taller_orden_detalle.png';
-import mecaniby3 from '../assets/MecaniBy/Captura_taller_vehiculos.png';
-import mecaniby4 from '../assets/MecaniBy/Captura_taller_catalogo_servicios.png';
+// MotoGarage (Taller Mecánico & Motos)
+import moto1 from '../assets/MotoGarage/Captura_motogarage_dashboard.png';
+import moto2 from '../assets/MotoGarage/Captura_motogarage_orden_detalle.png';
+import moto3 from '../assets/MotoGarage/Captura_motogarage_motos_servicios.png';
 
 // GastroFlow
 import gastro1 from '../assets/GastroFlow/Captura de pantalla 2026-06-07 153001.png';
@@ -49,12 +48,12 @@ const staticProjects = [
     liveLink: 'https://kinalvr-client.onrender.com'
   },
   {
-    title: 'MecaniBy — Sistema para Taller Mecánico',
-    description: 'Adaptación y personalización integral de software de código abierto (Odoo) para un taller automotriz familiar: órdenes de trabajo en tablero Kanban, checklist de recepción visual, control de anticipos, repuestos y reportes técnicos.',
+    title: 'MotoGarage — Sistema para Taller Mecánico',
+    description: 'Plataforma integral y adaptación de software open source para la administración de talleres automotrices y motocicletas: tablero Kanban de órdenes de servicio, checklist de recepción, inventario de repuestos y control de anticipos.',
     technologies: ['Python', 'Odoo', 'PostgreSQL', 'Docker', 'XML'],
-    learnedSkills: 'Personalización de modelos y vistas ERP, arquitectura contenerizada con Docker, modelado relacional y optimización de flujos operativos para mecánicos.',
-    images: [mecaniby1, mecaniby2, mecaniby3, mecaniby4],
-    githubLink: 'https://github.com/byronstevepinedaluna-debug'
+    learnedSkills: 'Personalización de modelos y vistas ERP, arquitectura contenerizada con Docker, modelado relacional, automatización de estados de reparación y reportería técnica de servicios.',
+    images: [moto1, moto2, moto3],
+    githubLink: 'https://github.com/byronstevepinedaluna-debug/taller-mecanico'
   },
   {
     title: 'GastroFlow - Sistema para Restaurantes',

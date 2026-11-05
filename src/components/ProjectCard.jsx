@@ -49,26 +49,23 @@ const ProjectCard = ({ title, description, technologies, githubLink, liveLink, l
       {/* Decorative top solid bar */}
       <div className="h-1 w-full bg-[#991B1B]"></div>
 
-      {/* Imagen del proyecto (Carrusel integrado) */}
-      <div className="h-56 w-full bg-slate-100 dark:bg-portfolio-bg relative overflow-hidden">
+      {/* Imagen del proyecto (Centrada y completa sin cortes) */}
+      <div className="h-64 sm:h-72 w-full bg-[#0A0E17] relative overflow-hidden flex items-center justify-center p-2">
         {galleryImages.length > 0 ? (
           <>
             <img 
               src={galleryImages[currentImageIndex]} 
               alt={`Captura de ${title} - Imagen ${currentImageIndex + 1}`} 
-              className="w-full h-full object-cover transition-transform duration-700 group-hover/card:scale-105"
+              className="w-full h-full object-contain object-center transition-transform duration-500 group-hover/card:scale-[1.02] rounded-lg"
             />
             
-            {/* Dark overlay that fades on hover */}
-            <div className="absolute inset-0 bg-portfolio-bg/10 group-hover/card:bg-transparent transition-colors duration-500"></div>
-
             {/* Controles del Carrusel (solo si hay más de 1 imagen) */}
             {galleryImages.length > 1 && (
               <>
                 {/* Flecha Izquierda */}
                 <button 
                   onClick={prevImage}
-                  className="absolute left-3 top-1/2 -translate-y-1/2 bg-slate-900/60 hover:bg-slate-900/90 text-white rounded-full p-2 opacity-0 group-hover/card:opacity-100 transition-all duration-300 z-10 hover:scale-110"
+                  className="absolute left-3 top-1/2 -translate-y-1/2 bg-slate-900/80 hover:bg-black text-white rounded-full p-2.5 opacity-0 group-hover/card:opacity-100 transition-all duration-300 z-10 hover:scale-110 shadow-lg border border-slate-700"
                 >
                   <FiChevronLeft className="w-4 h-4" />
                 </button>
@@ -76,13 +73,13 @@ const ProjectCard = ({ title, description, technologies, githubLink, liveLink, l
                 {/* Flecha Derecha */}
                 <button 
                   onClick={nextImage}
-                  className="absolute right-3 top-1/2 -translate-y-1/2 bg-slate-900/60 hover:bg-slate-900/90 text-white rounded-full p-2 opacity-0 group-hover/card:opacity-100 transition-all duration-300 z-10 hover:scale-110"
+                  className="absolute right-3 top-1/2 -translate-y-1/2 bg-slate-900/80 hover:bg-black text-white rounded-full p-2.5 opacity-0 group-hover/card:opacity-100 transition-all duration-300 z-10 hover:scale-110 shadow-lg border border-slate-700"
                 >
                   <FiChevronRight className="w-4 h-4" />
                 </button>
 
                 {/* Indicadores (Puntos) */}
-                <div className="absolute bottom-3 left-1/2 -translate-x-1/2 flex gap-1.5 z-10 bg-slate-900/40 backdrop-blur-sm px-2.5 py-1 rounded-full">
+                <div className="absolute bottom-3 left-1/2 -translate-x-1/2 flex gap-1.5 z-10 bg-slate-900/70 backdrop-blur-sm px-3 py-1 rounded-full border border-slate-750">
                   {galleryImages.map((_, idx) => (
                     <button
                       key={idx}
@@ -92,7 +89,7 @@ const ProjectCard = ({ title, description, technologies, githubLink, liveLink, l
                         setCurrentImageIndex(idx);
                       }}
                       className={`h-1.5 rounded-full transition-all duration-300 ${
-                        idx === currentImageIndex ? 'bg-white w-3.5' : 'bg-white/50 hover:bg-white/80 w-1.5'
+                        idx === currentImageIndex ? 'bg-red-500 w-4' : 'bg-white/50 hover:bg-white/80 w-1.5'
                       }`}
                       aria-label={`Ver imagen ${idx + 1}`}
                     />
