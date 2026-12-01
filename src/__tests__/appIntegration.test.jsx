@@ -13,12 +13,13 @@ vi.mock('@remotion/player', () => ({
 
 describe('End-to-end App chapter integration and Express 5 routing', () => {
   it('connects TechLab project link directly to filtered Projects showcase and renders all chapters', async () => {
-    render(<App />);
+    const { container } = render(<App />);
 
     await screen.findByTestId('app-remotion-player');
     expect(screen.getByRole('heading', { level: 1, name: /BYRON PINEDA/i })).toBeInTheDocument();
     expect(document.getElementById('trayectoria')).toHaveAttribute('data-polarity', 'light');
     expect(screen.getAllByTestId('project-entry')).toHaveLength(7);
+    expect(container.textContent).not.toMatch(/Disponible|Primer empleo|Prácticas supervisadas|Freelance/i);
 
     // Trigger Python -> MotoGarage link from TechLab into Projects
     fireEvent.click(screen.getAllByRole('button', { name: /^Python$/i })[0]);

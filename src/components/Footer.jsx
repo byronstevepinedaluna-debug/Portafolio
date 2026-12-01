@@ -15,9 +15,6 @@ export default function Footer() {
             <p className="text-sm text-studio-muted leading-relaxed">
               Graduado de Perito en Computación en Fundación Kinal (Guatemala, noviembre de 2026). Desarrollo Full Stack desde arquitectura REST y SQL hasta interfaces interactivas.
             </p>
-            <p className="font-mono text-xs text-telemetry tracking-wider uppercase">
-              Disponible · Primer empleo · Prácticas supervisadas · Freelance
-            </p>
           </div>
 
           <div className="space-y-3">

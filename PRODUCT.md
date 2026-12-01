@@ -8,7 +8,7 @@ web
 
 ## Users
 
-Recruiters, hiring managers, engineering leads, and potential freelance/project collaborators evaluating Byron Steve Pineda Luna's Full Stack skills, real projects, and hands-on engineering maturity. Secondary users are peers and technical communities checking live demos, source repositories, and code-driven educational videos.
+Recruiters, hiring managers, engineering leads, and project collaborators evaluating Byron Steve Pineda Luna's Full Stack skills, real projects, and hands-on engineering maturity. Secondary users are peers and technical communities checking live demos, source repositories, and code-driven educational videos.
 
 ## Product Purpose
 
@@ -27,7 +27,7 @@ Unlike static developer portfolios that repeat card grids and percentage bars, B
 ## Capabilities and Constraints
 
 - **Hybrid Code-Generated Video System:**
-  - Main personal presentation video pre-rendered in **two native Remotion compositions**: a `16:9` widescreen web edition (`public/videos/presentacion-byron.mp4`) embedded in the portfolio Hero, and a separate `9:16` vertical (`1080×1920`) edition strictly following `ia-video-creator` (`C:\Users\PC\Desktop\Video IA\`) for Shorts/Reels/LinkedIn. Both feature `ProfesorFunko` presenting Byron in **3rd person** (*"Te presento a Byron Pineda..."*) with a closing CTA oriented toward a junior Full Stack role, supervised internships (*prácticas*), and freelance collaborations.
+  - Main personal presentation video pre-rendered in **two native Remotion compositions**: a `16:9` widescreen web edition (`public/videos/presentacion-byron.mp4`) embedded in the portfolio Hero, and a separate `9:16` vertical (`1080×1920`) edition strictly following `ia-video-creator` (`C:\Users\PC\Desktop\Video IA\`) for Shorts/Reels/LinkedIn. Both narrate in **1st person** (*"Soy Byron Pineda..."*) with a closing CTA focused on engineering collaboration and exploring the interactive Tech Lab.
   - Language and tool explainer capsules rendered interactively in-browser via `@remotion/player` (`4.0.x`, compatible with React 19) synced with compressed Edge-TTS narration, keeping Git/Docker asset bloat bounded.
 - **Navigation & Section Architecture:** Continuous chapter-based scroll experience with **fixed chapter polarity** (studio dark `#0B0E14` default across Hero, Identity, Tech Lab, and Projects, inverting cleanly to bright architectural paper `#F4F6F8` on the Kinal Timeline chapter; Navbar adapts contrast dynamically on scroll, removing the redundant global Light/Dark toggle). Supported by keyboard/anchor chapter navigation.
 - **Confirmed Content Scope:** Preserve personal bio, Kinal affiliation (`https://www.kinal.org.gt/`), memorial quote and tribute to Alejandro Taboada Sánchez (1997–2019), contact/social links (GitHub, LinkedIn, CompuTrabajo, email, phone/WhatsApp), and all 7 real projects (KinalVR, MotoGarage, GastroFlow, NexusBank, BloodLink, Proyecto ExpoKinal, plus restored SHOESKI using its 4 screenshots in `src/assets/SHOESKI/` and verified repo `https://github.com/ByronKinal/ProyectoB3PaginaWeb`).

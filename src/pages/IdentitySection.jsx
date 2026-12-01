@@ -7,7 +7,6 @@ const GENERAL_FACTS = [
   { label: 'Formación', value: 'Graduado de Perito en Computación · Fundación Kinal (noviembre de 2026)' },
   { label: 'Teléfono', value: '+502 3698 9854', href: 'tel:+50236989854' },
   { label: 'Correo', value: 'byronstevepinedaluna@gmail.com', href: 'mailto:byronstevepinedaluna@gmail.com' },
-  { label: 'Disponibilidad', value: 'Primer empleo Full Stack · Prácticas supervisadas · Freelance' },
 ];
 
 const SOFT_SKILLS = [
