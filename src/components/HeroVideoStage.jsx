@@ -55,14 +55,10 @@ export default function HeroVideoStage() {
       </video>
 
       {!isPlaying && (
-        <div className="absolute inset-0 flex flex-col justify-between p-3 sm:p-4 bg-gradient-to-t from-studio-bg/75 via-transparent to-studio-bg/35 pointer-events-none">
-          <div className="flex items-center justify-between gap-2">
-            <span className="inline-flex items-center gap-2 px-2.5 py-1 bg-sky-950/90 border border-telemetry/60 font-mono text-[10px] sm:text-xs font-semibold tracking-wider text-sky-100 uppercase">
-              <span className="w-1.5 h-1.5 rounded-full bg-telemetry" />
-              PRESENTACIÓN · CÓDIGO + VOZ
-            </span>
-            <span className="font-mono text-[10px] sm:text-xs text-studio-muted bg-studio-bg/85 px-2 py-0.5 border border-studio-border">
-              00:40 · ES-MX
+        <div className="absolute inset-0 flex flex-col justify-between p-3 sm:p-4 pointer-events-none">
+          <div className="flex items-center justify-end">
+            <span className="font-mono text-[10px] sm:text-xs text-studio-text/90 bg-studio-bg/80 px-2 py-0.5 border border-studio-border">
+              Remotion 4 · 00:40
             </span>
           </div>
 
@@ -71,28 +67,19 @@ export default function HeroVideoStage() {
               type="button"
               onClick={togglePlay}
               aria-label="Reproducir presentación en video"
-              className="w-14 h-14 sm:w-16 sm:h-16 flex items-center justify-center bg-studio-bg/90 hover:bg-crimson-bright text-white border border-white/25 hover:border-crimson-bright transition-all duration-200 cursor-pointer shadow-2xl"
+              className="w-14 h-14 sm:w-16 sm:h-16 flex items-center justify-center bg-studio-bg/92 hover:bg-crimson-bright text-white border border-white/30 hover:border-crimson-bright transition-all duration-200 cursor-pointer shadow-2xl"
               style={{ clipPath: 'polygon(14% 0%, 100% 0%, 100% 86%, 86% 100%, 0% 100%, 0% 14%)' }}
             >
               <FaPlay className="w-5 h-5 ml-1" />
             </button>
           </div>
 
-          <div className="flex items-center justify-between gap-3 pointer-events-auto">
-            <button
-              type="button"
-              onClick={togglePlay}
-              className="inline-flex items-center gap-2 font-mono text-xs text-studio-text hover:text-telemetry transition-colors cursor-pointer"
-            >
-              <FaPlay className="w-3 h-3 text-crimson-bright" />
-              <span>Ver reel de Byron en Remotion</span>
-            </button>
-
+          <div className="flex items-center justify-end pointer-events-auto">
             <button
               type="button"
               onClick={toggleMute}
               aria-label={isMuted ? 'Activar audio' : 'Silenciar audio'}
-              className="p-1.5 text-studio-muted hover:text-white transition-colors cursor-pointer"
+              className="p-1.5 bg-studio-bg/85 border border-studio-border text-studio-text hover:text-white transition-colors cursor-pointer"
             >
               {isMuted ? <FaVolumeMute className="w-3.5 h-3.5" /> : <FaVolumeUp className="w-3.5 h-3.5" />}
             </button>

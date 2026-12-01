@@ -57,6 +57,7 @@ export function App() {
         <ProfesorFunkoAvatar
           activeChapterId={activeChapterId}
           polarity={polarity}
+          defaultOpen={false}
         />
       </div>
     </MotionConfig>

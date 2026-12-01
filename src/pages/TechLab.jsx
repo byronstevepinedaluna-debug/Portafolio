@@ -87,9 +87,9 @@ export default function TechLab({ onSelectProjectTech }) {
       {/* Main split interactive blueprint stage */}
       <motion.div
         key={activeItem.slug}
-        initial={prefersReducedMotion ? false : { opacity: 0, y: 10 }}
-        animate={prefersReducedMotion ? undefined : { opacity: 1, y: 0 }}
-        transition={{ duration: 0.25 }}
+        initial={prefersReducedMotion ? false : { y: 6 }}
+        animate={prefersReducedMotion ? undefined : { y: 0 }}
+        transition={{ duration: 0.2 }}
         className="pt-10 grid grid-cols-1 lg:grid-cols-12 gap-10 items-start"
       >
         {/* Left editorial knowledge sheet */}

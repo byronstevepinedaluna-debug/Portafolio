@@ -8,6 +8,7 @@ import ProfesorFunkoVector from './ProfesorFunkoVector';
 export default function ProfesorFunkoAvatar({
   activeChapterId = 'inicio',
   polarity = 'dark',
+  defaultOpen = true,
 }) {
   const [manualOpen, setManualOpen] = useState(null);
   const prefersReducedMotion = usePrefersReducedMotion();
@@ -15,12 +16,11 @@ export default function ProfesorFunkoAvatar({
   const isLight = polarity === 'light';
   const pose = chapter.funkoPose || 'clasped';
 
-  // Keep Hero (inicio) visually clean until user clicks or scrolls to chapters 02-05
-  const isBubbleOpen = manualOpen !== null ? manualOpen : activeChapterId !== 'inicio';
+  const isBubbleOpen = manualOpen !== null ? manualOpen : defaultOpen && activeChapterId !== 'inicio';
 
   const handleToggle = () => {
     setManualOpen((prev) => {
-      const current = prev !== null ? prev : activeChapterId !== 'inicio';
+      const current = prev !== null ? prev : defaultOpen && activeChapterId !== 'inicio';
       return !current;
     });
   };
