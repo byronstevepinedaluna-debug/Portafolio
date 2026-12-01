@@ -1,215 +1,232 @@
-import ProjectCard from '../components/ProjectCard';
+import React, { useMemo, useState } from 'react';
+import { motion } from 'framer-motion';
+import { FaGithub, FaExternalLinkAlt, FaServer, FaTimes } from 'react-icons/fa';
+import ChapterSection from '../components/ChapterSection';
+import { PROJECTS, PROJECT_FILTERS } from '../data/projectsData';
+import { usePrefersReducedMotion } from '../hooks/usePrefersReducedMotion';
 
-// KinalVR
-import kinalVr1 from '../assets/KinalVr/Captura de pantalla 2026-06-07 154516.png';
-import kinalVr2 from '../assets/KinalVr/Captura de pantalla 2026-06-07 154546.png';
-import kinalVr3 from '../assets/KinalVr/Captura de pantalla 2026-06-07 154551.png';
-import kinalVr4 from '../assets/KinalVr/Captura de pantalla 2026-06-07 154605.png';
-
-// MotoGarage (Taller Mecánico & Motos)
-import moto1 from '../assets/MotoGarage/Captura_motogarage_dashboard.png';
-import moto2 from '../assets/MotoGarage/Captura_motogarage_orden_detalle.png';
-import moto3 from '../assets/MotoGarage/Captura_motogarage_motos_servicios.png';
-
-// GastroFlow
-import gastro1 from '../assets/GastroFlow/Captura de pantalla 2026-06-07 153001.png';
-import gastro2 from '../assets/GastroFlow/Captura de pantalla 2026-06-07 153044.png';
-import gastro3 from '../assets/GastroFlow/Captura de pantalla 2026-06-07 153056.png';
-
-// NexusBank
-import nexus1 from '../assets/Nexusbank/Captura de pantalla 2026-06-07 153228.png';
-import nexus2 from '../assets/Nexusbank/Captura de pantalla 2026-06-07 153259.png';
-import nexus3 from '../assets/Nexusbank/Captura de pantalla 2026-06-07 153310.png';
-
-// BloLink
-import blolink1 from '../assets/blolink/Captura de pantalla 2026-06-07 154123.png';
-import blolink2 from '../assets/blolink/Captura de pantalla 2026-06-07 154146.png';
-import blolink3 from '../assets/blolink/Captura de pantalla 2026-06-07 154201.png';
-import blolink4 from '../assets/blolink/Captura de pantalla 2026-06-07 154218.png';
-
-// ExpoKinal
-import expo1 from '../assets/Proyecto ExpoKinal/Captura de pantalla 2026-06-07 152723.png';
-import expo2 from '../assets/Proyecto ExpoKinal/Captura de pantalla 2026-06-07 152739.png';
-import expo3 from '../assets/Proyecto ExpoKinal/Captura de pantalla 2026-06-07 152814.png';
-import { useState, useEffect } from 'react';
-import { FiChevronLeft, FiChevronRight } from 'react-icons/fi';
-
-const staticProjects = [
-  {
-    title: 'KinalVR - Recorrido Virtual',
-    description: 'Recorrido interactivo de las instalaciones de Kinal en Realidad Virtual. Arquitectura dividida en cliente y servidor para manejar la lógica y los entornos 3D en la web.',
-    technologies: ['JavaScript', 'React', 'Node.js', 'Vite'],
-    learnedSkills: 'Integración de entornos 3D en la web con WebXR, manejo de estado complejo en React y desarrollo de un backend que soporta experiencias en tiempo real.',
-    images: [kinalVr1, kinalVr2, kinalVr3, kinalVr4],
-    githubLink: [
-      { label: 'Frontend', url: 'https://github.com/byronstevepinedaluna-debug/KinalVR-Client' },
-      { label: 'Backend', url: 'https://github.com/byronstevepinedaluna-debug/KinalVR-Server' }
-    ],
-    liveLink: 'https://kinalvr-client.onrender.com'
-  },
-  {
-    title: 'MotoGarage — Sistema para Taller Mecánico',
-    description: 'Plataforma integral y adaptación de software open source para la administración de talleres automotrices y motocicletas: tablero Kanban de órdenes de servicio, checklist de recepción, inventario de repuestos y control de anticipos.',
-    technologies: ['Python', 'Odoo', 'PostgreSQL', 'Docker', 'XML'],
-    learnedSkills: 'Personalización de modelos y vistas ERP, arquitectura contenerizada con Docker, modelado relacional, automatización de estados de reparación y reportería técnica de servicios.',
-    images: [moto1, moto2, moto3],
-    githubLink: 'https://github.com/byronstevepinedaluna-debug/taller-mecanico'
-  },
-  {
-    title: 'GastroFlow - Sistema para Restaurantes',
-    description: 'Solución integral para gestión de comandas, menú interactivo y administración de inventario en tiempo real. Desarrollado con altos estándares de rendimiento y buenas prácticas.',
-    technologies: ['Node.js', 'Express', 'React', 'MongoDB'],
-    learnedSkills: 'Diseño de APIs REST escalables, modelado de esquemas NoSQL eficientes y sincronización de estados para pedidos en tiempo real.',
-    images: [gastro1, gastro2, gastro3],
-    githubLink: 'https://github.com/byronstevepinedaluna-debug/GastroFlow',
-    liveLink: 'https://gastroflow.onrender.com'
-  },
-  {
-    title: 'NexusBank - Banca Virtual',
-    description: 'Plataforma bancaria digital completa que permite transferencias seguras, visualización de historial de transacciones y autenticación robusta para usuarios.',
-    technologies: ['Node.js', 'Express', 'PostgreSQL', 'JWT'],
-    learnedSkills: 'Implementación de seguridad financiera con JWT, transacciones ACID en bases de datos relacionales y diseño de interfaces con enfoque en la confianza del usuario.',
-    images: [nexus1, nexus2, nexus3],
-    githubLink: 'https://github.com/byronstevepinedaluna-debug/Sistema-bancario-NexusBank',
-    liveLink: 'https://sistema-bancario-nexusbank.onrender.com/'
-  },
-  {
-    title: 'BloodLink - Banco de Sangre',
-    description: 'Plataforma digital para la gestión de donantes y banco de sangre, facilitando la evaluación previa de donantes, control de compatibilidad sanguínea y citas de donación.',
-    technologies: ['React', 'TailwindCSS', 'Vite', 'Node.js'],
-    learnedSkills: 'Diseño de interfaces clínicas intuitivas, flujo de evaluación y validación de donantes con generación de códigos y estado de aptitud en tiempo real.',
-    images: [blolink1, blolink2, blolink3, blolink4],
-    githubLink: 'https://github.com/byronstevepinedaluna-debug/BloodLink',
-    liveLink: 'https://bloodlink-web-pgq0.onrender.com/'
-  },
-  {
-    title: 'Proyecto ExpoKinal',
-    description: 'Proyecto especial desarrollado para la feria tecnológica Expo Kinal. Una aplicación de escritorio robusta orientada a la gestión de datos.',
-    technologies: ['Java', 'JavaFX', 'SQL', 'CSS'],
-    learnedSkills: 'Trabajo bajo presión para entregas de exposición, maquetación avanzada con CSS para JavaFX y consultas SQL complejas para reportería.',
-    images: [expo1, expo2, expo3],
-    githubLink: 'https://github.com/byronstevepinedaluna-debug/ProyectoExpoKinal',
-  }
-];
-
-const Projects = () => {
-  const projectList = staticProjects;
-  const [activeIndex, setActiveIndex] = useState(0);
-  const [cardWidth, setCardWidth] = useState(600);
-  const gap = 24; // gap-6 in pixels
-
-  useEffect(() => {
-    const handleResize = () => {
-      if (window.innerWidth < 640) {
-        setCardWidth(window.innerWidth * 0.85); // 85% width on mobile
-      } else if (window.innerWidth < 1024) {
-        setCardWidth(500); // 500px on tablets
-      } else {
-        setCardWidth(600); // 600px on desktop
-      }
-    };
-
-    handleResize();
-    window.addEventListener('resize', handleResize);
-    return () => window.removeEventListener('resize', handleResize);
-  }, []);
-
-  const nextSlide = () => {
-    setActiveIndex((prev) => (prev + 1) % projectList.length);
-  };
-
-  const prevSlide = () => {
-    setActiveIndex((prev) => (prev - 1 + projectList.length) % projectList.length);
-  };
+function ProjectRow({ project, index, prefersReducedMotion }) {
+  const [activeImageIdx, setActiveImageIdx] = useState(0);
+  const currentImg = project.images[activeImageIdx] || project.images[0];
+  const reversedOnDesktop = index % 2 === 1;
 
   return (
-    <section id="proyectos" className="py-20 relative overflow-hidden bg-[#F4F6F8]/60 dark:bg-portfolio-bg/20">
-      {/* Decorative Blur Backgrounds */}
-      <div className="absolute top-10 right-10 w-96 h-96 bg-slate-400/10 dark:bg-slate-800/15 rounded-full blur-3xl pointer-events-none"></div>
-      <div className="absolute bottom-10 left-10 w-96 h-96 bg-[#991B1B]/5 dark:bg-[#991B1B]/10 rounded-full blur-3xl pointer-events-none"></div>
-
-      <div className="max-w-7xl mx-auto px-4 relative z-10">
-        <div className="text-center mb-12">
-          <h2 className="text-3xl md:text-5xl font-extrabold tracking-tight text-[#0F172A] dark:text-white">
-            Mis <span className="text-[#991B1B] dark:text-red-400">Proyectos</span>
-          </h2>
-          <p className="mt-4 text-lg text-slate-600 dark:text-slate-300 max-w-2xl mx-auto">
-            Una selección de mis trabajos más recientes. Explora la "vía de proyectos" y desplázate horizontalmente para verlos uno por uno.
-          </p>
+    <motion.article
+      data-testid="project-entry"
+      initial={prefersReducedMotion ? false : { opacity: 0, y: 20 }}
+      whileInView={prefersReducedMotion ? undefined : { opacity: 1, y: 0 }}
+      viewport={{ once: true, margin: '-70px' }}
+      transition={{ duration: 0.45 }}
+      className="py-12 border-b border-studio-border grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-start"
+    >
+      {/* Interactive screenshot dossier column */}
+      <div className={`lg:col-span-6 space-y-3 ${reversedOnDesktop ? 'lg:order-2' : ''}`}>
+        <div className="relative aspect-video bg-studio-surface border border-studio-border overflow-hidden">
+          <img
+            src={currentImg}
+            alt={`Captura ${activeImageIdx + 1} del proyecto ${project.name}`}
+            loading="lazy"
+            className="w-full h-full object-cover object-top"
+          />
+          <span
+            className="absolute top-2.5 left-2.5 px-2.5 py-0.5 bg-studio-bg/90 border border-studio-border font-mono text-[11px] uppercase tracking-wider text-white"
+          >
+            {project.index} · {project.year}
+          </span>
         </div>
 
-        {/* Train Slider Window */}
-        <div className="relative w-full overflow-hidden py-10">
-          
-          {/* Main Horizontal Track */}
-          <div 
-            className="flex transition-transform duration-500 ease-out"
-            style={{
-              transform: `translateX(calc(50% - ${cardWidth / 2}px - ${activeIndex * (cardWidth + gap)}px))`
-            }}
-          >
-            {projectList.map((project, index) => {
-              const isActive = index === activeIndex;
-
+        {project.images.length > 1 && (
+          <div className="grid grid-cols-4 gap-2">
+            {project.images.map((imgSrc, imgIdx) => {
+              const selected = imgIdx === activeImageIdx;
               return (
-                <div
-                  key={index}
-                  onClick={() => {
-                    if (!isActive) setActiveIndex(index);
-                  }}
-                  className={`flex-shrink-0 transition-all duration-500 ease-out ${
-                    isActive 
-                      ? 'scale-100 opacity-100 cursor-default z-20' 
-                      : 'scale-90 opacity-40 hover:opacity-75 cursor-pointer z-10'
+                <button
+                  key={`${project.id}-img-${imgIdx}`}
+                  type="button"
+                  onClick={() => setActiveImageIdx(imgIdx)}
+                  aria-label={`Ver captura ${imgIdx + 1} de ${project.name}`}
+                  className={`aspect-video overflow-hidden border transition-all cursor-pointer ${
+                    selected
+                      ? 'border-crimson-bright opacity-100'
+                      : 'border-studio-border opacity-55 hover:opacity-90'
                   }`}
-                  style={{ 
-                    width: `${cardWidth}px`,
-                    marginRight: `${gap}px`
-                  }}
                 >
-                  <ProjectCard {...project} />
-                </div>
+                  <img
+                    src={imgSrc}
+                    alt=""
+                    loading="lazy"
+                    className="w-full h-full object-cover"
+                  />
+                </button>
               );
             })}
           </div>
+        )}
+      </div>
 
-          {/* Navigation Controls */}
-          <div className="absolute inset-y-0 left-0 right-0 flex items-center justify-between pointer-events-none px-4 md:px-12 z-30">
-            <button
-              onClick={prevSlide}
-              className="w-12 h-12 rounded-full bg-white dark:bg-[#181C24] border border-slate-200 dark:border-slate-800 flex items-center justify-center text-[#0F172A] dark:text-slate-200 shadow-lg hover:border-[#991B1B] hover:text-[#991B1B] dark:hover:text-red-400 hover:scale-110 active:scale-95 transition-all pointer-events-auto cursor-pointer"
-              aria-label="Proyecto anterior"
-            >
-              <FiChevronLeft className="w-6 h-6" />
-            </button>
-            <button
-              onClick={nextSlide}
-              className="w-12 h-12 rounded-full bg-white dark:bg-[#181C24] border border-slate-200 dark:border-slate-800 flex items-center justify-center text-[#0F172A] dark:text-slate-200 shadow-lg hover:border-[#991B1B] hover:text-[#991B1B] dark:hover:text-red-400 hover:scale-110 active:scale-95 transition-all pointer-events-auto cursor-pointer"
-              aria-label="Siguiente proyecto"
-            >
-              <FiChevronRight className="w-6 h-6" />
-            </button>
+      {/* Editorial engineering breakdown column */}
+      <div className={`lg:col-span-6 space-y-5 ${reversedOnDesktop ? 'lg:order-1' : ''}`}>
+        <div>
+          <div
+            className="font-mono text-xs uppercase tracking-[0.18em] font-bold"
+            style={{ color: project.accent }}
+          >
+            {project.category}
           </div>
+          <h3 className="mt-1 font-display text-4xl sm:text-5xl font-extrabold uppercase tracking-tight text-white">
+            {project.name}
+          </h3>
+          <p className="mt-1 font-mono text-xs sm:text-sm text-studio-muted">
+            {project.subtitle}
+          </p>
         </div>
 
-        {/* Indicators (Train Dots) */}
-        <div className="flex justify-center items-center gap-3 mt-6">
-          {projectList.map((_, index) => (
-            <button
-              key={index}
-              onClick={() => setActiveIndex(index)}
-              className={`h-2.5 rounded-full transition-all duration-300 cursor-pointer ${
-                index === activeIndex 
-                  ? 'bg-[#991B1B] w-8 shadow-sm shadow-[#991B1B]/30' 
-                  : 'bg-slate-300 dark:bg-slate-700 w-2.5 hover:bg-slate-400 dark:hover:bg-slate-600'
-              }`}
-              aria-label={`Ir al proyecto ${index + 1}`}
-            />
+        <p className="text-sm sm:text-base text-studio-text leading-relaxed">
+          {project.description}
+        </p>
+
+        <ul className="space-y-1.5 border-l-2 border-studio-border pl-4">
+          {project.highlights.map((bullet) => (
+            <li key={bullet} className="text-sm text-studio-muted leading-snug">
+              {bullet}
+            </li>
+          ))}
+        </ul>
+
+        <div className="flex flex-wrap gap-2">
+          {project.techLabels.map((tech) => (
+            <span
+              key={tech}
+              className="px-2.5 py-1 border border-studio-border bg-studio-bg font-mono text-xs text-studio-text"
+            >
+              {tech}
+            </span>
           ))}
         </div>
-      </div>
-    </section>
-  );
-};
 
-export default Projects;
+        <div className="pt-2 flex flex-wrap items-center gap-4">
+          <a
+            href={project.githubUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex items-center gap-2 px-4 py-2.5 border border-studio-border hover:border-white bg-studio-surface text-white font-mono text-xs uppercase tracking-wider transition-colors"
+          >
+            <FaGithub className="w-4 h-4" />
+            <span>Código Fuente</span>
+          </a>
+
+          {project.secondaryRepoUrl && (
+            <a
+              href={project.secondaryRepoUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-2 px-4 py-2.5 border border-studio-border hover:border-telemetry text-studio-text font-mono text-xs uppercase tracking-wider transition-colors"
+            >
+              <FaServer className="w-3.5 h-3.5 text-telemetry" />
+              <span>API Server</span>
+            </a>
+          )}
+
+          {project.liveUrl && (
+            <a
+              href={project.liveUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-2 px-4 py-2.5 bg-crimson-bright hover:bg-crimson text-white font-mono text-xs font-bold uppercase tracking-wider transition-colors"
+            >
+              <span>Ver Despliegue</span>
+              <FaExternalLinkAlt className="w-3 h-3" />
+            </a>
+          )}
+        </div>
+      </div>
+    </motion.article>
+  );
+}
+
+export default function Projects({ activeTechFilter = '', onClearFilter }) {
+  const [selectedFilter, setSelectedFilter] = useState('all');
+  const prefersReducedMotion = usePrefersReducedMotion();
+
+  const effectiveSlugFilter = activeTechFilter || selectedFilter;
+
+  const filteredProjects = useMemo(() => {
+    if (!effectiveSlugFilter || effectiveSlugFilter === 'all') {
+      return PROJECTS;
+    }
+
+    const preset = PROJECT_FILTERS.find((f) => f.id === effectiveSlugFilter);
+    const targetSlugs = preset?.slugs || [effectiveSlugFilter];
+
+    return PROJECTS.filter((project) =>
+      project.techSlugs.some((slug) => targetSlugs.includes(slug))
+    );
+  }, [effectiveSlugFilter]);
+
+  const handleFilterClick = (filterId) => {
+    if (activeTechFilter && onClearFilter) {
+      onClearFilter();
+    }
+    setSelectedFilter(filterId);
+  };
+
+  return (
+    <ChapterSection
+      id="proyectos"
+      index="05"
+      kicker="ARCHIVO DE PRODUCCIÓN"
+      title="7 PROYECTOS REALES EN PRODUCCIÓN Y CÓDIGO"
+      subtitle="Desde plataformas 3D en WebXR y módulos ERP Odoo en Docker hasta banca transaccional ACID y maquetación fundacional con SHOESKI."
+      polarity="dark"
+    >
+      {/* Unified filter bar across all 7 projects */}
+      <div className="pb-6 border-b border-studio-border flex flex-wrap items-center justify-between gap-4">
+        <div className="flex flex-wrap gap-2">
+          {PROJECT_FILTERS.map((filter) => {
+            const active = !activeTechFilter && selectedFilter === filter.id;
+            return (
+              <button
+                key={filter.id}
+                type="button"
+                onClick={() => handleFilterClick(filter.id)}
+                className={`px-3.5 py-2 font-mono text-xs uppercase tracking-wider border transition-colors cursor-pointer ${
+                  active
+                    ? 'bg-crimson-bright border-crimson-bright text-white font-bold'
+                    : 'bg-studio-bg border-studio-border text-studio-muted hover:text-white hover:border-studio-text/40'
+                }`}
+              >
+                {filter.label}
+              </button>
+            );
+          })}
+        </div>
+
+        {activeTechFilter && (
+          <button
+            type="button"
+            onClick={() => {
+              onClearFilter?.();
+              setSelectedFilter('all');
+            }}
+            className="inline-flex items-center gap-2 px-3 py-1.5 bg-sky-950/80 border border-telemetry text-sky-100 font-mono text-xs uppercase cursor-pointer"
+          >
+            <span>Filtro Stack: {activeTechFilter}</span>
+            <FaTimes className="w-3 h-3" />
+          </button>
+        )}
+      </div>
+
+      {/* Hairline-divided alternating showcase */}
+      <div>
+        {filteredProjects.map((project, idx) => (
+          <ProjectRow
+            key={project.id}
+            project={project}
+            index={idx}
+            prefersReducedMotion={prefersReducedMotion}
+          />
+        ))}
+      </div>
+    </ChapterSection>
+  );
+}
