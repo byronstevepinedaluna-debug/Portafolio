@@ -1,111 +1,135 @@
-import { FiArrowRight as ArrowRight, FiCode as Code, FiDatabase as Database, FiLayout as Layout, FiChevronDown } from 'react-icons/fi';
-import profilePic from '../assets/Perfil.jpeg';
+import { FaArrowRight } from 'react-icons/fa';
+import perfilImg from '../assets/Perfil.jpeg';
+import HeroVideoStage from '../components/HeroVideoStage';
 
-const Home = () => {
+const STACK_PREVIEW = ['JAVA', 'JS', 'SQL', 'PYTHON', 'REACT', 'DOCKER'];
+
+export default function Home() {
   return (
-    <section id="inicio" className="relative min-h-[calc(100vh-4rem)] flex flex-col justify-center items-center py-16 md:py-24 overflow-hidden">
-      {/* Decorative ambient spots */}
-      <div className="absolute top-10 left-10 w-96 h-96 bg-slate-400/10 dark:bg-slate-800/15 rounded-full blur-3xl pointer-events-none animate-blob"></div>
-      <div className="absolute bottom-10 right-10 w-96 h-96 bg-[#991B1B]/5 dark:bg-[#991B1B]/10 rounded-full blur-3xl pointer-events-none animate-blob animation-delay-4000"></div>
+    <section
+      id="inicio"
+      data-chapter-id="inicio"
+      data-polarity="dark"
+      className="relative w-full scroll-mt-16 min-h-[calc(100vh-64px)] bg-studio-bg text-studio-text blueprint-grid flex flex-col justify-between overflow-hidden"
+    >
+      {/* Exposed horizontal crimson architectural axis behind portrait & stage */}
+      <div
+        aria-hidden="true"
+        className="pointer-events-none hidden lg:block absolute left-0 right-0 top-[46%] h-px bg-crimson/45 z-0"
+      />
 
-      <div className="w-full max-w-4xl mx-auto text-center px-4 relative z-10">
-        
-        {/* Profile Pic with Solid Armor Frame */}
-        <div className="mb-10 flex justify-center">
-          <div className="relative group">
-            {/* Subtle solid halo */}
-            <div className="absolute -inset-1 bg-[#991B1B]/30 dark:bg-red-600/30 rounded-full blur-md opacity-40 group-hover:opacity-75 transition duration-500"></div>
-            
-            {/* Solid border frame */}
-            <div className="relative w-40 h-40 md:w-52 md:h-52 rounded-full p-1 bg-[#991B1B] dark:bg-red-700 shadow-2xl">
-              <img
-                src={profilePic}
-                alt="Byron Pineda"
-                className="w-full h-full rounded-full object-cover border-4 border-[#F4F6F8] dark:border-[#181C24] shadow-inner"
-              />
+      {/* Top corner technical coordinates */}
+      <div className="max-w-7xl w-full mx-auto px-5 sm:px-8 lg:px-12 pt-3 flex items-center justify-between font-mono text-[10px] sm:text-xs tracking-[0.2em] text-studio-muted uppercase">
+        <span>01 · PORTAFOLIO</span>
+        <span>LAT 14.63°N · GUATEMALA</span>
+      </div>
+
+      {/* Main focal dual-column architectural stage */}
+      <div className="max-w-7xl w-full mx-auto px-5 sm:px-8 lg:px-12 py-4 lg:py-6 relative z-10 grid grid-cols-1 lg:grid-cols-12 gap-5 lg:gap-10 items-center">
+        {/* Left column: Diagonal chamfered graduation portrait + memorial tribute */}
+        <div className="lg:col-span-5 flex flex-col items-center lg:items-start">
+          <div className="relative w-full max-w-[188px] sm:max-w-[270px] lg:max-w-[300px] mx-auto lg:mx-0">
+            {/* Hairline architectural crosshairs */}
+            <span aria-hidden="true" className="hidden sm:block absolute -left-4 top-6 w-8 h-px bg-crimson-bright/80" />
+            <span aria-hidden="true" className="hidden sm:block absolute left-6 -top-4 w-px h-8 bg-crimson-bright/80" />
+            <span aria-hidden="true" className="hidden sm:block absolute -right-4 bottom-6 w-8 h-px bg-crimson-bright/80" />
+            <span aria-hidden="true" className="hidden sm:block absolute right-6 -bottom-4 w-px h-8 bg-crimson-bright/80" />
+
+            {/* Outer crimson bevel polygon + inner diagonal portrait crop (never circular) */}
+            <div
+              className="p-[2px] bg-gradient-to-br from-crimson-bright via-studio-border to-crimson"
+              style={{ clipPath: 'polygon(22% 0%, 100% 0%, 100% 76%, 78% 100%, 0% 100%, 0% 24%)' }}
+            >
+              <div className="clip-portrait-diagonal bg-studio-surface overflow-hidden aspect-[356/454]">
+                <img
+                  src={perfilImg}
+                  alt="Retrato de graduación de Byron Steve Pineda Luna en Fundación Kinal"
+                  className="clip-portrait-diagonal w-full h-full object-cover object-top block"
+                />
+              </div>
             </div>
           </div>
+
+          <blockquote className="mt-3 max-w-[360px] text-center lg:text-left">
+            <p className="italic text-xs sm:text-sm text-studio-text/90 leading-snug">
+              “Si puedes imaginarlo, puedes programarlo”
+            </p>
+            <footer className="mt-0.5 font-mono text-[11px] text-studio-muted">
+              — Alejandro Taboada Sánchez (1997-2019)
+            </footer>
+          </blockquote>
         </div>
 
-        {/* Name and Title - Clean Solid Color */}
-        <h1 className="text-4xl md:text-7xl font-extrabold text-[#0F172A] dark:text-portfolio-text tracking-tight mb-6">
-          Hola, soy <span className="text-[#991B1B] dark:text-red-500">Byron Pineda</span>
-        </h1>
-        
-        {/* Tagline & Dedication */}
-        <div className="mt-4 flex flex-col items-center justify-center">
-          <p className="text-xl md:text-3xl text-slate-600 dark:text-slate-300 font-medium italic font-serif">
-            "Si puedes imaginarlo, puedes programarlo"
-          </p>
-          <div className="mt-2.5 flex flex-wrap items-center justify-center gap-2 text-xs md:text-sm text-slate-500 dark:text-slate-400 font-semibold tracking-wider uppercase">
-            <span>En memoria de Alejandro Taboada Sánchez</span>
-            <span className="text-slate-300 dark:text-slate-700">|</span>
-            <span>1997 - 2019</span>
-            <span className="inline-block text-xs">🎗️</span>
+        {/* Right column: Oversized condensed headline + crimson bar + Remotion video stage + CTA */}
+        <div className="lg:col-span-7 flex flex-col items-start space-y-3">
+          <div className="w-full">
+            <h1 className="font-display text-4xl sm:text-6xl xl:text-[4.65rem] font-extrabold uppercase tracking-tight leading-[0.88] text-white">
+              BYRON PINEDA
+            </h1>
+            <div className="mt-1.5 px-3 py-1.5 bg-crimson/85 border-l-4 border-crimson-bright inline-block w-full sm:w-auto sm:min-w-[92%]">
+              <p className="font-display text-base sm:text-2xl font-bold uppercase tracking-[0.06em] text-white leading-none">
+                FULL STACK &amp; CÓDIGO EN VIDEO
+              </p>
+            </div>
+          </div>
+
+          <div className="w-full max-w-[600px]">
+            <HeroVideoStage />
+          </div>
+
+          <div className="w-full max-w-[600px] pt-1 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+            <p className="text-xs sm:text-sm text-studio-muted max-w-sm leading-snug">
+              Graduado de Perito en Computación en{' '}
+              <a
+                href="https://www.kinal.org.gt/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-studio-text underline decoration-crimson-bright underline-offset-4 hover:text-white transition-colors"
+              >
+                Fundación Kinal
+              </a>
+              . 7 proyectos reales en código abierto y producción.
+            </p>
+
+            <a
+              href="#proyectos"
+              className="inline-flex items-center justify-center gap-2.5 px-5 py-3 bg-crimson-bright hover:bg-crimson text-white font-semibold text-sm tracking-wide transition-colors shrink-0 shadow-lg shadow-crimson/25"
+            >
+              <span>Explorar Proyectos</span>
+              <FaArrowRight className="w-3.5 h-3.5" />
+            </a>
           </div>
         </div>
+      </div>
 
-        {/* Short Bio */}
-        <p className="mt-6 max-w-2xl mx-auto text-base md:text-xl text-slate-600 dark:text-slate-300 leading-relaxed mb-10">
-          Full Stack Developer & Estudiante en <a href="https://www.kinal.org.gt/" target="_blank" rel="noopener noreferrer" className="font-semibold text-[#991B1B] dark:text-red-400 hover:underline transition-colors decoration-dotted">Kinal</a>. Me apasiona crear aplicaciones web modernas, eficientes y con experiencias de usuario atractivas.
-        </p>
-
-        {/* Call to Action - Botón Principal a Proyectos */}
-        <div className="mt-10 flex justify-center items-center">
+      {/* Bottom stack preview index bar */}
+      <div className="w-full border-t border-studio-border bg-studio-bg/95 relative z-10">
+        <div className="max-w-7xl mx-auto px-5 sm:px-8 lg:px-12 py-3.5 flex flex-wrap items-center justify-between gap-4">
           <a
-            href="#proyectos"
-            className="inline-flex items-center justify-center px-9 py-3.5 border border-transparent text-base font-bold rounded-2xl text-white bg-[#991B1B] hover:bg-[#7F1D1D] shadow-lg shadow-red-950/20 dark:shadow-red-950/40 hover:scale-105 active:scale-95 transition-all group"
+            href="#tecnologias"
+            className="flex flex-wrap items-center gap-3 font-mono text-xs sm:text-sm tracking-[0.16em] text-studio-muted hover:text-white transition-colors"
           >
-            Ver mis Proyectos
-            <ArrowRight className="ml-2 w-5 h-5 transition-transform group-hover:translate-x-1" />
+            <span className="text-studio-text font-semibold">03 / LENGUAJES Y HERRAMIENTAS:</span>
+            <span className="text-white font-bold flex flex-wrap items-center gap-2">
+              {STACK_PREVIEW.map((tech, idx) => (
+                <span key={tech} className="inline-flex items-center gap-2">
+                  <span>{tech}</span>
+                  {idx < STACK_PREVIEW.length - 1 && (
+                    <span className="text-crimson-bright" aria-hidden="true">·</span>
+                  )}
+                </span>
+              ))}
+            </span>
+          </a>
+
+          <a
+            href="#tecnologias"
+            className="font-mono text-[11px] uppercase tracking-[0.2em] text-telemetry hover:underline underline-offset-4 sm:pr-16"
+          >
+            Abrir 23 videos técnicos →
           </a>
         </div>
       </div>
-
-      {/* Feature Highlights Section - Tarjetas Limpias con Iconos Sólidos */}
-      <div className="w-full max-w-5xl mx-auto mt-20 px-4 relative z-10">
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
-          
-          <div className="flex flex-col items-center text-center p-8 bg-white dark:bg-[#181C24] border border-slate-200 dark:border-slate-800 rounded-2xl shadow-xl hover:-translate-y-1 hover:border-[#991B1B]/50 dark:hover:border-red-600/50 transition-all duration-300 group">
-            <div className="p-4 bg-red-50 dark:bg-red-950/40 rounded-2xl mb-5 text-[#991B1B] dark:text-red-400 group-hover:scale-110 transition-transform duration-350">
-              <Code className="w-8 h-8" />
-            </div>
-            <h3 className="text-xl font-bold text-[#0F172A] dark:text-portfolio-text mb-3">Desarrollo Frontend</h3>
-            <p className="text-slate-600 dark:text-slate-400 text-sm leading-relaxed">
-              Creación de interfaces interactivas y responsivas usando React, JavaScript y TailwindCSS con animaciones fluidas.
-            </p>
-          </div>
-          
-          <div className="flex flex-col items-center text-center p-8 bg-white dark:bg-[#181C24] border border-slate-200 dark:border-slate-800 rounded-2xl shadow-xl hover:-translate-y-1 hover:border-slate-400 dark:hover:border-slate-600 transition-all duration-300 group">
-            <div className="p-4 bg-slate-100 dark:bg-slate-800 rounded-2xl mb-5 text-slate-700 dark:text-slate-300 group-hover:scale-110 transition-transform duration-350">
-              <Database className="w-8 h-8" />
-            </div>
-            <h3 className="text-xl font-bold text-[#0F172A] dark:text-portfolio-text mb-3">Desarrollo Backend</h3>
-            <p className="text-slate-600 dark:text-slate-400 text-sm leading-relaxed">
-              Diseño de APIs robustas, seguridad JWT y gestión de bases de datos con Node.js, Express, MongoDB y PostgreSQL.
-            </p>
-          </div>
-          
-          <div className="flex flex-col items-center text-center p-8 bg-white dark:bg-[#181C24] border border-slate-200 dark:border-slate-800 rounded-2xl shadow-xl hover:-translate-y-1 hover:border-slate-400 dark:hover:border-slate-600 transition-all duration-300 group">
-            <div className="p-4 bg-slate-100 dark:bg-slate-800 rounded-2xl mb-5 text-slate-700 dark:text-slate-300 group-hover:scale-110 transition-transform duration-350">
-              <Layout className="w-8 h-8" />
-            </div>
-            <h3 className="text-xl font-bold text-[#0F172A] dark:text-portfolio-text mb-3">Diseño Moderno</h3>
-            <p className="text-slate-600 dark:text-slate-400 text-sm leading-relaxed">
-              Enfoque riguroso en la experiencia de usuario (UX), micro-interacciones pulidas y layouts totalmente responsivos.
-            </p>
-          </div>
-          
-        </div>
-      </div>
-
-      {/* Scroll Down Indicator */}
-      <div className="absolute bottom-6 left-1/2 -translate-x-1/2 flex flex-col items-center gap-1 text-slate-400 dark:text-slate-500 animate-bounce-slow pointer-events-none hidden lg:flex">
-        <span className="text-[10px] font-bold tracking-widest uppercase">Deslizar</span>
-        <FiChevronDown className="w-5 h-5 text-[#991B1B] dark:text-red-400" />
-      </div>
     </section>
   );
-};
-
-export default Home;
+}

@@ -25,3 +25,10 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# Superpowers SDD scratch & Impeccable workspace builds
+.superpowers/
+.worktrees/
+.impeccable/build/
+assets/plates/
+

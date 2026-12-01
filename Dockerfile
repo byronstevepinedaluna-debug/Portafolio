@@ -15,16 +15,12 @@ RUN pnpm install --frozen-lockfile
 COPY . .
 RUN pnpm run build
 
-# Stage 2: Production runtime stage with Node.js
+# Stage 2: Production runtime stage with Node.js (Express only)
 FROM node:22-alpine AS runner
 WORKDIR /app
 
-# Install pnpm
-RUN npm install -g pnpm
-
-# Copy package configuration files and install production dependencies only
-COPY package.json pnpm-lock.yaml ./
-RUN pnpm install --prod --frozen-lockfile
+COPY package.json ./
+RUN npm install --no-save express@5.2.1
 
 # Copy compiled frontend from build stage
 COPY --from=build /app/dist ./dist

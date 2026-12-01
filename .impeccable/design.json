@@ -1,0 +1,46 @@
+{
+  "name": "Portafolio Byron Pineda (ByronSteve.)",
+  "language": "es",
+  "direction": "Architectural Blueprint Dual-Polarity Editorial",
+  "referenceComp": ".impeccable/mocks/decision/dealt-2.png",
+  "fonts": {
+    "display": "Saira Condensed",
+    "sans": "Archivo",
+    "mono": "JetBrains Mono",
+    "selfHostedPath": "public/fonts/"
+  },
+  "tokens": {
+    "dark": {
+      "bg": "#0B0E14",
+      "surface": "#121722",
+      "border": "#1E293B",
+      "text": "#F1F5F9",
+      "muted": "#94A3B8"
+    },
+    "light": {
+      "bg": "#F4F6F8",
+      "surface": "#FFFFFF",
+      "border": "#CBD5E1",
+      "ink": "#0F172A",
+      "muted": "#475569"
+    },
+    "accents": {
+      "crimson": "#991B1B",
+      "crimsonBright": "#DC2626",
+      "telemetry": "#38BDF8"
+    }
+  },
+  "chapters": [
+    { "id": "inicio", "index": "01", "polarity": "dark" },
+    { "id": "sobre-mi", "index": "02", "polarity": "dark" },
+    { "id": "tecnologias", "index": "03", "polarity": "dark" },
+    { "id": "trayectoria", "index": "04", "polarity": "light" },
+    { "id": "proyectos", "index": "05", "polarity": "dark" }
+  ],
+  "media": {
+    "heroVideo": "public/videos/presentacion-byron.mp4",
+    "heroPoster": "public/videos/presentacion-poster.webp",
+    "techAudioCount": 23,
+    "projectsCount": 7
+  }
+}
