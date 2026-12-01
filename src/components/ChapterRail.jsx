@@ -14,7 +14,7 @@ export default function ChapterRail({
       return;
     }
     const target = document.getElementById(id);
-    if (target) {
+    if (target && typeof target.scrollIntoView === 'function') {
       target.scrollIntoView({ behavior: 'smooth', block: 'start' });
     }
   };

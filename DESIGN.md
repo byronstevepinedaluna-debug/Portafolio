@@ -37,6 +37,6 @@ Las fuentes WOFF2 residen en `public/fonts/` sin peticiones externas en tiempo d
 
 ## 4. Sistema de Video Programático y Movimiento
 
-- **Hero Reel (`16:9` pre-renderizado + versión `9:16`):** Compuesto en código Remotion (`WebPresentation16x9.tsx`, `WebHeroPoster.tsx`, `ShortsPresentation9x16.tsx`, `ShortsCoverThumbnail.tsx`) usando `@remotion/paths`, `@remotion/shapes` y narración neuronal `es-MX-JorgeNeural` masterizada a `-14 LUFS`.
+- **Hero Reel (`16:9` pre-renderizado + versión `9:16`):** Compuesto en código Remotion (`WebPresentation16x9.tsx`, `WebHeroPoster.tsx`, `ShortsPresentation9x16.tsx`, `ShortsCoverThumbnail.tsx`, póster `presentacion-poster.webp`) usando `@remotion/paths`, `@remotion/shapes` y narración neuronal `es-MX-JorgeNeural` masterizada a `-14 LUFS`.
 - **Tech Lab en vivo (`@remotion/player`):** `RemotionTechStage.jsx` se carga bajo demanda en chunk diferido (`TechVideoPlayer.jsx`), renderizando `TechExplainerComposition.jsx` para **23 tecnologías** (`5` lenguajes + `18` herramientas) sincronizadas palabra por palabra con `public/audio/tech/*.mp3` y `src/data/techAudioTimestamps.json`.
 - **Accesibilidad de movimiento (`prefers-reduced-motion`):** Envolvente global `<MotionConfig reducedMotion="user">` y hook `usePrefersReducedMotion`; en modo reducido los explicadores técnicos cambian de inmediato sin animación y ofrecen pista `<audio controls>` directa junto al guion escrito.

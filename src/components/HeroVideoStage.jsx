@@ -3,6 +3,7 @@ import { FaPlay, FaPause, FaVolumeUp, FaVolumeMute } from 'react-icons/fa';
 
 export default function HeroVideoStage() {
   const videoRef = useRef(null);
+  const [hasStarted, setHasStarted] = useState(false);
   const [isPlaying, setIsPlaying] = useState(false);
   const [isMuted, setIsMuted] = useState(false);
 
@@ -11,6 +12,7 @@ export default function HeroVideoStage() {
     if (!video) return;
 
     if (video.paused) {
+      setHasStarted(true);
       try {
         await video.play();
         setIsPlaying(true);
@@ -40,13 +42,19 @@ export default function HeroVideoStage() {
 
       <video
         ref={videoRef}
-        poster="/videos/presentacion-poster.png"
+        poster="/videos/presentacion-poster.webp"
         preload="metadata"
         playsInline
-        controls={isPlaying}
-        onPlay={() => setIsPlaying(true)}
+        controls={hasStarted}
+        onPlay={() => {
+          setHasStarted(true);
+          setIsPlaying(true);
+        }}
         onPause={() => setIsPlaying(false)}
-        onEnded={() => setIsPlaying(false)}
+        onEnded={() => {
+          setHasStarted(false);
+          setIsPlaying(false);
+        }}
         aria-label="Video de presentación en código de Byron Pineda por El Profesor Funko Pop"
         className="w-full h-full object-cover"
       >
@@ -54,7 +62,7 @@ export default function HeroVideoStage() {
         Tu navegador no soporta video HTML5.
       </video>
 
-      {!isPlaying && (
+      {!hasStarted && (
         <div className="absolute inset-0 flex flex-col justify-between p-3 sm:p-4 pointer-events-none">
           <div className="flex items-center justify-end">
             <span className="font-mono text-[10px] sm:text-xs text-studio-text/90 bg-studio-bg/80 px-2 py-0.5 border border-studio-border">
@@ -87,14 +95,14 @@ export default function HeroVideoStage() {
         </div>
       )}
 
-      {isPlaying && (
+      {hasStarted && (
         <button
           type="button"
           onClick={togglePlay}
-          aria-label="Pausar presentación"
+          aria-label={isPlaying ? 'Pausar presentación' : 'Reanudar presentación'}
           className="sr-only focus:not-sr-only focus:absolute focus:top-3 focus:right-3 focus:z-30 px-3 py-1.5 bg-studio-bg text-white font-mono text-xs border border-studio-border"
         >
-          <FaPause className="inline w-3 h-3 mr-1.5" /> Pausar
+          <FaPause className="inline w-3 h-3 mr-1.5" /> {isPlaying ? 'Pausar' : 'Reanudar'}
         </button>
       )}
     </div>

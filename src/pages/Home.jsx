@@ -1,29 +1,16 @@
-import React from 'react';
-import { motion } from 'framer-motion';
 import { FaArrowRight } from 'react-icons/fa';
 import perfilImg from '../assets/Perfil.jpeg';
 import HeroVideoStage from '../components/HeroVideoStage';
-import { usePrefersReducedMotion } from '../hooks/usePrefersReducedMotion';
 
 const STACK_PREVIEW = ['JAVA', 'JS', 'SQL', 'PYTHON', 'REACT', 'DOCKER'];
 
 export default function Home() {
-  const prefersReducedMotion = usePrefersReducedMotion();
-
-  const enterProps = prefersReducedMotion
-    ? {}
-    : {
-        initial: { opacity: 0, y: 18 },
-        animate: { opacity: 1, y: 0 },
-        transition: { duration: 0.55, ease: [0.22, 1, 0.36, 1] },
-      };
-
   return (
     <section
       id="inicio"
       data-chapter-id="inicio"
       data-polarity="dark"
-      className="relative w-full min-h-[calc(100vh-64px)] bg-studio-bg text-studio-text blueprint-grid flex flex-col justify-between overflow-hidden"
+      className="relative w-full scroll-mt-16 min-h-[calc(100vh-64px)] bg-studio-bg text-studio-text blueprint-grid flex flex-col justify-between overflow-hidden"
     >
       {/* Exposed horizontal crimson architectural axis behind portrait & stage */}
       <div
@@ -40,10 +27,7 @@ export default function Home() {
       {/* Main focal dual-column architectural stage */}
       <div className="max-w-7xl w-full mx-auto px-5 sm:px-8 lg:px-12 py-4 lg:py-6 relative z-10 grid grid-cols-1 lg:grid-cols-12 gap-5 lg:gap-10 items-center">
         {/* Left column: Diagonal chamfered graduation portrait + memorial tribute */}
-        <motion.div
-          {...enterProps}
-          className="lg:col-span-5 flex flex-col items-center lg:items-start"
-        >
+        <div className="lg:col-span-5 flex flex-col items-center lg:items-start">
           <div className="relative w-full max-w-[188px] sm:max-w-[270px] lg:max-w-[300px] mx-auto lg:mx-0">
             {/* Hairline architectural crosshairs */}
             <span aria-hidden="true" className="hidden sm:block absolute -left-4 top-6 w-8 h-px bg-crimson-bright/80" />
@@ -71,23 +55,20 @@ export default function Home() {
               “Si puedes imaginarlo, puedes programarlo”
             </p>
             <footer className="mt-0.5 font-mono text-[11px] text-studio-muted">
-              — Alejandro Taboada (1997-2019)
+              — Alejandro Taboada Sánchez (1997-2019)
             </footer>
           </blockquote>
-        </motion.div>
+        </div>
 
         {/* Right column: Oversized condensed headline + crimson bar + Remotion video stage + CTA */}
-        <motion.div
-          {...enterProps}
-          className="lg:col-span-7 flex flex-col items-start space-y-3"
-        >
+        <div className="lg:col-span-7 flex flex-col items-start space-y-3">
           <div className="w-full">
             <h1 className="font-display text-4xl sm:text-6xl xl:text-[4.65rem] font-extrabold uppercase tracking-tight leading-[0.88] text-white">
               BYRON PINEDA
             </h1>
             <div className="mt-1.5 px-3 py-1.5 bg-crimson/85 border-l-4 border-crimson-bright inline-block w-full sm:w-auto sm:min-w-[92%]">
               <p className="font-display text-base sm:text-2xl font-bold uppercase tracking-[0.06em] text-white leading-none">
-                FULL STACK Y CÓDIGO EN VIDEO
+                FULL STACK &amp; CÓDIGO EN VIDEO
               </p>
             </div>
           </div>
@@ -118,7 +99,7 @@ export default function Home() {
               <FaArrowRight className="w-3.5 h-3.5" />
             </a>
           </div>
-        </motion.div>
+        </div>
       </div>
 
       {/* Bottom stack preview index bar */}
@@ -131,12 +112,12 @@ export default function Home() {
             <span className="text-studio-text font-semibold">03 / LENGUAJES Y HERRAMIENTAS:</span>
             <span className="text-white font-bold flex flex-wrap items-center gap-2">
               {STACK_PREVIEW.map((tech, idx) => (
-                <React.Fragment key={tech}>
+                <span key={tech} className="inline-flex items-center gap-2">
                   <span>{tech}</span>
                   {idx < STACK_PREVIEW.length - 1 && (
                     <span className="text-crimson-bright" aria-hidden="true">·</span>
                   )}
-                </React.Fragment>
+                </span>
               ))}
             </span>
           </a>

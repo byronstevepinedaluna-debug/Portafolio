@@ -18,7 +18,15 @@ export function App() {
   const [activeTechFilter, setActiveTechFilter] = useState('');
   const polarity = activeChapter?.polarity || 'dark';
 
-  const handleSelectProjectTech = (techSlug) => {
+  const handleSelectProjectTech = (techSlug, targetId) => {
+    if (targetId === 'portafolio') {
+      scrollToChapter('inicio');
+      return;
+    }
+    if (targetId === 'trayectoria') {
+      scrollToChapter('trayectoria');
+      return;
+    }
     setActiveTechFilter(techSlug);
     scrollToChapter('proyectos');
   };
@@ -58,6 +66,7 @@ export function App() {
           activeChapterId={activeChapterId}
           polarity={polarity}
           defaultOpen={false}
+          onNavigate={scrollToChapter}
         />
       </div>
     </MotionConfig>

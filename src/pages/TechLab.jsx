@@ -4,8 +4,15 @@ import { FaArrowRight } from 'react-icons/fa';
 import ChapterSection from '../components/ChapterSection';
 import TechVideoPlayer from '../components/TechVideoPlayer';
 import { TECH_CATEGORIES, TECH_ITEMS } from '../data/techStack';
+import { PROJECT_META_BY_ID } from '../data/projectsData';
 import techAudioTimestamps from '../data/techAudioTimestamps.json';
 import { usePrefersReducedMotion } from '../hooks/usePrefersReducedMotion';
+
+const TARGET_LABELS = {
+  ...PROJECT_META_BY_ID,
+  trayectoria: { name: 'Trayectoria Kinal', href: '#trayectoria' },
+  portafolio: { name: 'Este Portafolio', href: '#inicio' },
+};
 
 export default function TechLab({ onSelectProjectTech }) {
   const [activeCategory, setActiveCategory] = useState('lenguajes');
@@ -37,7 +44,7 @@ export default function TechLab({ onSelectProjectTech }) {
       subtitle="Sin barras de porcentaje ni cajas repetidas: selecciona cualquiera de mis 5 lenguajes o 18 herramientas para reproducir su explicación técnica generada con código Remotion + voz neuronal."
       polarity="dark"
     >
-      {/* Category horizontal ruler */}
+      {/* Category horizontal WAI-ARIA tablist */}
       <div
         role="tablist"
         aria-label="Categorías tecnológicas"
@@ -48,6 +55,10 @@ export default function TechLab({ onSelectProjectTech }) {
           return (
             <button
               key={cat.id}
+              id={`tab-${cat.id}`}
+              role="tab"
+              aria-selected={isSelected}
+              aria-controls="techlab-panel"
               type="button"
               onClick={() => handleCategoryChange(cat.id)}
               className={`px-4 py-2 font-mono text-xs uppercase tracking-[0.15em] border transition-colors cursor-pointer ${
@@ -64,13 +75,18 @@ export default function TechLab({ onSelectProjectTech }) {
       </div>
 
       {/* Technology switcher strip for active category */}
-      <div className="py-5 flex flex-wrap gap-2.5 border-b border-studio-border">
+      <div
+        role="group"
+        aria-label="Tecnologías de la categoría seleccionada"
+        className="py-5 flex flex-wrap gap-2.5 border-b border-studio-border"
+      >
         {categoryItems.map((item) => {
           const isCurrent = item.slug === activeItem.slug;
           return (
             <button
               key={item.slug}
               type="button"
+              aria-pressed={isCurrent}
               onClick={() => setActiveSlug(item.slug)}
               className={`px-3.5 py-2 text-sm font-medium border-b-2 transition-all cursor-pointer ${
                 isCurrent
@@ -84,8 +100,11 @@ export default function TechLab({ onSelectProjectTech }) {
         })}
       </div>
 
-      {/* Main split interactive blueprint stage */}
+      {/* Main split interactive blueprint tabpanel */}
       <motion.div
+        id="techlab-panel"
+        role="tabpanel"
+        aria-labelledby={`tab-${activeCategory}`}
         key={activeItem.slug}
         initial={prefersReducedMotion ? false : { y: 6 }}
         animate={prefersReducedMotion ? undefined : { y: 0 }}
@@ -141,17 +160,25 @@ export default function TechLab({ onSelectProjectTech }) {
             <span className="font-mono text-[11px] uppercase tracking-[0.16em] text-studio-muted">
               Aplicado en:
             </span>
-            {activeItem.relatedProjectIds.map((projId) => (
-              <a
-                key={projId}
-                href="#proyectos"
-                onClick={() => onSelectProjectTech?.(activeItem.slug, projId)}
-                className="inline-flex items-center gap-1.5 px-3 py-1.5 border border-studio-border bg-studio-surface hover:border-crimson-bright font-mono text-xs uppercase text-white transition-colors"
-              >
-                <span>{projId}</span>
-                <FaArrowRight className="w-2.5 h-2.5 text-crimson-bright" />
-              </a>
-            ))}
+            {activeItem.relatedProjectIds.map((targetId) => {
+              const targetMeta = TARGET_LABELS[targetId] || { name: targetId, href: '#proyectos' };
+              return (
+                <a
+                  key={targetId}
+                  href={targetMeta.href}
+                  onClick={(e) => {
+                    if (onSelectProjectTech) {
+                      e.preventDefault();
+                      onSelectProjectTech(activeItem.slug, targetId);
+                    }
+                  }}
+                  className="inline-flex items-center gap-1.5 px-3 py-1.5 border border-studio-border bg-studio-surface hover:border-crimson-bright font-mono text-xs text-white transition-colors"
+                >
+                  <span>{targetMeta.name}</span>
+                  <FaArrowRight className="w-2.5 h-2.5 text-crimson-bright" />
+                </a>
+              );
+            })}
           </div>
         </div>
 

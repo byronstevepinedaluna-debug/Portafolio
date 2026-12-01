@@ -19,14 +19,14 @@ function ProjectRow({ project, index, prefersReducedMotion }) {
       transition={{ duration: 0.35 }}
       className="py-10 border-b border-studio-border grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-start"
     >
-      {/* Interactive screenshot dossier column */}
+      {/* Interactive screenshot dossier column (object-contain prevents cropping wide/tall UI captures) */}
       <div className={`lg:col-span-6 space-y-3 ${reversedOnDesktop ? 'lg:order-2' : ''}`}>
-        <div className="relative aspect-video bg-studio-surface border border-studio-border overflow-hidden">
+        <div className="relative aspect-video bg-studio-bg border border-studio-border overflow-hidden">
           <img
             src={currentImg}
             alt={`Captura ${activeImageIdx + 1} del proyecto ${project.name}`}
             loading="lazy"
-            className="w-full h-full object-cover object-top"
+            className="w-full h-full object-contain object-center"
           />
           <span
             className="absolute top-2.5 left-2.5 px-2.5 py-0.5 bg-studio-bg/90 border border-studio-border font-mono text-[11px] uppercase tracking-wider text-white"
@@ -45,10 +45,10 @@ function ProjectRow({ project, index, prefersReducedMotion }) {
                   type="button"
                   onClick={() => setActiveImageIdx(imgIdx)}
                   aria-label={`Ver captura ${imgIdx + 1} de ${project.name}`}
-                  className={`aspect-video overflow-hidden border transition-all cursor-pointer ${
+                  className={`aspect-video overflow-hidden border bg-studio-surface transition-all cursor-pointer ${
                     selected
                       ? 'border-crimson-bright opacity-100'
-                      : 'border-studio-border opacity-55 hover:opacity-90'
+                      : 'border-studio-border opacity-60 hover:opacity-95'
                   }`}
                 >
                   <img
@@ -188,6 +188,7 @@ export default function Projects({ activeTechFilter = '', onClearFilter }) {
               <button
                 key={filter.id}
                 type="button"
+                aria-pressed={active}
                 onClick={() => handleFilterClick(filter.id)}
                 className={`px-3.5 py-2 font-mono text-xs uppercase tracking-wider border transition-colors cursor-pointer ${
                   active
@@ -216,17 +217,32 @@ export default function Projects({ activeTechFilter = '', onClearFilter }) {
         )}
       </div>
 
-      {/* Hairline-divided alternating showcase */}
-      <div>
-        {filteredProjects.map((project, idx) => (
-          <ProjectRow
-            key={project.id}
-            project={project}
-            index={idx}
-            prefersReducedMotion={prefersReducedMotion}
-          />
-        ))}
-      </div>
+      {/* Hairline-divided alternating showcase or clean recovery state */}
+      {filteredProjects.length === 0 ? (
+        <div className="py-16 border-b border-studio-border text-center space-y-4">
+          <p className="text-base text-studio-muted">
+            No hay proyectos filtrados para la etiqueta técnica seleccionada ({effectiveSlugFilter}).
+          </p>
+          <button
+            type="button"
+            onClick={() => handleFilterClick('all')}
+            className="px-5 py-2.5 bg-crimson-bright hover:bg-crimson text-white font-mono text-xs uppercase tracking-wider cursor-pointer"
+          >
+            Ver todos (7)
+          </button>
+        </div>
+      ) : (
+        <div>
+          {filteredProjects.map((project, idx) => (
+            <ProjectRow
+              key={project.id}
+              project={project}
+              index={idx}
+              prefersReducedMotion={prefersReducedMotion}
+            />
+          ))}
+        </div>
+      )}
     </ChapterSection>
   );
 }

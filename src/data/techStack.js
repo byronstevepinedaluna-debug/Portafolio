@@ -3,31 +3,31 @@ export const TECH_CATEGORIES = [
     id: 'lenguajes',
     index: '01',
     label: 'Lenguajes',
-    description: 'Nucleo de logica, concurrencia, consulta relacional e interfaz web.',
+    description: 'Núcleo de lógica, concurrencia, consulta relacional e interfaz web.',
   },
   {
     id: 'frontend',
     index: '02',
     label: 'Frontend & XR',
-    description: 'Interfaces reactivas, aplicaciones moviles y escenas 3D en navegador.',
+    description: 'Interfaces reactivas, aplicaciones móviles y escenas 3D en navegador.',
   },
   {
     id: 'backend',
     index: '03',
     label: 'Backend & ERP',
-    description: 'APIs REST, reglas de negocio transaccionales y modulos empresariales.',
+    description: 'APIs REST, reglas de negocio transaccionales y módulos empresariales.',
   },
   {
     id: 'datos',
     index: '04',
     label: 'Datos & Seguridad',
-    description: 'Persistencia ACID, esquemas documentales y autenticacion sin estado.',
+    description: 'Persistencia ACID, esquemas documentales y autenticación sin estado.',
   },
   {
     id: 'devops',
     index: '05',
     label: 'DevOps & Video',
-    description: 'Contenedores, control de versiones, redes y video programatico.',
+    description: 'Contenedores, control de versiones, redes y video programático.',
   },
 ];
 
@@ -41,18 +41,16 @@ export const TECH_ITEMS = [
     accentColor: '#F59E0B',
     tagline: 'Tipado fuerte, POO y servicios empresariales',
     whatItIsFor:
-      'Construir backends robustos, aplicaciones de escritorio tipadas y sistemas donde la integridad de tipos evita errores en tiempo de ejecucion.',
+      'Construir backends robustos, aplicaciones de escritorio tipadas y sistemas donde la integridad de tipos evita errores en tiempo de ejecución.',
     whenToUse:
-      'Cuando necesitas logica bancaria o empresarial compleja, contratos claros orientados a objetos o integracion con ecosistemas Java EE y JavaFX.',
+      'Cuando necesitas lógica bancaria o empresarial compleja, contratos claros orientados a objetos o integración con ecosistemas Java EE y JavaFX.',
     whatIKnow: [
-      'Programacion orientada a objetos, patrones MVC, interfaces y manejo estricto de excepciones',
+      'Programación orientada a objetos, patrones MVC, interfaces y manejo estricto de excepciones',
       'Aplicaciones de escritorio con JavaFX conectadas a MySQL mediante JDBC',
-      'Servicios web con Java EE / Jakarta y Servlets en proyectos academicos de Kinal',
+      'Servicios web con Java EE / Jakarta y Servlets en proyectos académicos de Kinal',
     ],
     spokenScript:
-      'Java sirve para construir software empresarial robusto con tipado estricto. Usalo en sistemas complejos y servicios de larga vida. Byron lo domina en programacion orientada a objetos, JavaFX de escritorio y modulos web empresariales.',
-    spokenSpeech:
-      'Java sirve para construir software empresarial robusto con tipado estricto. Úsalo en sistemas complejos y servicios de larga vida. Byron lo domina en programación orientada a objetos, Java FX de escritorio y módulos web empresariales.',
+      'Java sirve para construir software empresarial robusto con tipado estricto. Úsalo en sistemas complejos y servicios de larga vida. Byron lo domina en programación orientada a objetos, JavaFX de escritorio y módulos web empresariales.',
     diagramPreset: 'oop-layers',
     diagramNodes: ['Entidades POO', 'Servicios MVC', 'JDBC / MySQL'],
     relatedProjectIds: ['expokinal'],
@@ -64,20 +62,18 @@ export const TECH_ITEMS = [
     name: 'JavaScript',
     category: 'lenguajes',
     accentColor: '#EAB308',
-    tagline: 'Asincronia Full Stack entre cliente y servidor',
+    tagline: 'Asincronía Full Stack entre cliente y servidor',
     whatItIsFor:
-      'Orquestar interactividad inmediata en el navegador, animaciones de interfaz y APIs asincronas no bloqueantes en Node.js con un mismo lenguaje.',
+      'Orquestar interactividad inmediata en el navegador, animaciones de interfaz y APIs asíncronas no bloqueantes en Node.js con un mismo lenguaje.',
     whenToUse:
       'Cuando construyes aplicaciones web modernas en tiempo real, SPAs con React o servidores Express de alta concurrencia.',
     whatIKnow: [
-      'ES6+, promesas, async/await, manipulacion declarativa de estado y consumo de APIs',
+      'ES6+, promesas, async/await, manipulación declarativa de estado y consumo de APIs',
       'Desarrollo Full Stack unificado compartiendo validaciones entre React y Express',
-      'Control de WebSockets y eventos en tiempo real aplicados en KinalVR y GastroFlow',
+      'Control de eventos asíncronos y comunicación REST aplicados en KinalVR y GastroFlow',
     ],
     spokenScript:
       'JavaScript impulsa tanto la interfaz interactiva en el navegador como el servidor con Node. Úsalo en aplicaciones web modernas y tiempo real. Byron lo aplica Full Stack desde React y WebXR hasta APIs REST en Express.',
-    spokenSpeech:
-      'JavaScript impulsa tanto la interfaz interactiva en el navegador como el servidor con Node. Úsalo en aplicaciones web modernas y tiempo real. Byron lo aplica Full Stack desde React y Web XR hasta APIs REST en Express.',
     diagramPreset: 'event-loop',
     diagramNodes: ['UI Eventos', 'Async / Fetch', 'Express API'],
     relatedProjectIds: ['kinalvr', 'gastroflow', 'nexusbank', 'bloodlink'],
@@ -89,22 +85,20 @@ export const TECH_ITEMS = [
     name: 'Python',
     category: 'lenguajes',
     accentColor: '#38BDF8',
-    tagline: 'Automatizacion, ERP Odoo y pipelines de datos',
+    tagline: 'Automatización, ERP Odoo y pipelines de datos',
     whatItIsFor:
-      'Desarrollar rapidamente logica de negocio limpia, modulos ERP sobre Odoo y scripts de automatizacion multimedia y de datos.',
+      'Desarrollar rápidamente lógica de negocio limpia, módulos ERP sobre Odoo y scripts de automatización multimedia y de datos.',
     whenToUse:
-      'Cuando buscas velocidad de desarrollo legible, extensiones para Odoo ERP, automatizacion con FFmpeg o procesamiento de datos.',
+      'Cuando buscas velocidad de desarrollo legible, extensiones para Odoo ERP, automatización con FFmpeg o procesamiento de datos.',
     whatIKnow: [
       'Modelos ORM, herencia de vistas y reglas de negocio personalizadas en Odoo para MotoGarage',
-      'Scripts de automatizacion, generacion de audio neural TTS y masterizacion FFmpeg',
-      'Estructuras limpias, consumo HTTP e integracion de servicios en contenedores Linux',
+      'Scripts de automatización, generación de audio neural TTS y masterización FFmpeg',
+      'Estructuras limpias, consumo HTTP e integración de servicios en contenedores Linux',
     ],
     spokenScript:
-      'Python destaca por su sintaxis clara, automatizacion y desarrollo de modulos empresariales. Usalo para acelerar entregas en ERP, backend o pipelines de datos. Byron lo utiliza en Odoo para MotoGarage y en herramientas de automatizacion.',
-    spokenSpeech:
       'Python destaca por su sintaxis clara, automatización y desarrollo de módulos empresariales. Úsalo para acelerar entregas en ERP, backend o pipelines de datos. Byron lo utiliza en Odoo para MotoGarage y en herramientas de automatización.',
     diagramPreset: 'pipeline-flow',
-    diagramNodes: ['Modelo Odoo', 'Logica Python', 'PostgreSQL'],
+    diagramNodes: ['Modelo Odoo', 'Lógica Python', 'PostgreSQL'],
     relatedProjectIds: ['motogarage'],
     audioSrc: '/audio/tech/python.mp3',
   },
@@ -114,19 +108,17 @@ export const TECH_ITEMS = [
     name: 'SQL',
     category: 'lenguajes',
     accentColor: '#22C55E',
-    tagline: 'Consultas relacionales y garantias ACID',
+    tagline: 'Consultas relacionales y garantías ACID',
     whatItIsFor:
-      'Definir esquemas normalizados, llaves foraneas y transacciones seguras donde ningun centavo ni registro critico puede quedar inconsistente.',
+      'Definir esquemas normalizados, llaves foráneas y transacciones seguras donde ningún centavo ni registro crítico puede quedar inconsistente.',
     whenToUse:
       'Siempre que tus datos tengan relaciones estrictas, reportes financieros o transacciones que exijan atomicidad y consistencia.',
     whatIKnow: [
-      'Modelado relacional normalizado, joins complejos, indices y constraints de integridad',
+      'Modelado relacional normalizado, joins complejos, índices y restricciones de integridad',
       'Transacciones ACID y control de saldos bancarios implementados en NexusBank',
-      'Administracion y respaldo de esquemas en PostgreSQL y MySQL',
+      'Administración y respaldo de esquemas en PostgreSQL y MySQL',
     ],
     spokenScript:
-      'SQL permite modelar datos relacionales con precision y transacciones seguras. Usalo cuando la consistencia financiera o operativa es critica. Byron implementa joins, llaves foraneas y operaciones ACID en NexusBank y sistemas de escritorio.',
-    spokenSpeech:
       'SQL permite modelar datos relacionales con precisión y transacciones seguras. Úsalo cuando la consistencia financiera o operativa es crítica. Byron implementa joins, llaves foráneas y operaciones ACID en NexusBank y sistemas de escritorio.',
     diagramPreset: 'relational-grid',
     diagramNodes: ['BEGIN TX', 'Saldo / Join', 'COMMIT ACID'],
@@ -139,22 +131,20 @@ export const TECH_ITEMS = [
     name: 'HTML5 & CSS3',
     category: 'lenguajes',
     accentColor: '#DC2626',
-    tagline: 'Semantica, arquitectura Grid/Flex y diseño responsivo',
+    tagline: 'Semántica, arquitectura Grid/Flex y diseño responsivo',
     whatItIsFor:
-      'Estructurar contenido accesible en el DOM y construir layouts responsivos de alta precision sin depender de cajas pesadas.',
+      'Estructurar contenido accesible en el DOM y construir layouts responsivos de alta precisión sin depender de cajas pesadas.',
     whenToUse:
-      'En cada proyecto web donde importen el posicionamiento semantico, el rendimiento nativo, la accesibilidad y el control visual milimetrico.',
+      'En cada proyecto web donde importen el posicionamiento semántico, el rendimiento nativo, la accesibilidad y el control visual milimétrico.',
     whatIKnow: [
-      'HTML5 semantico, landmarks accesibles y jerarquia clara de encabezados',
-      'CSS Grid, Flexbox, clip-path geometrico y animaciones eficientes con GPU',
+      'HTML5 semántico, regiones accesibles y jerarquía clara de encabezados',
+      'CSS Grid, Flexbox, clip-path geométrico y animaciones eficientes con GPU',
       'Diseño responsivo mobile-first validado desde SHOESKI hasta su portafolio actual',
     ],
     spokenScript:
-      'HTML5 y CSS3 son los cimientos de toda web rapida y accesible. Usalos para estructurar el documento con semantica y controlar Grid, Flexbox y transiciones nativas. Byron cuida cada detalle visual desde SHOESKI hasta este portafolio.',
-    spokenSpeech:
-      'HTML5 y CSS3 son los cimientos de toda web rápida y accesible. Úsalos para estructurar el documento con semántica y controlar Grid, Flexbox y transiciones nativas. Byron cuida cada detalle visual desde Shoeski hasta este portafolio.',
+      'HTML5 y CSS3 son los cimientos de toda web rápida y accesible. Úsalos para estructurar el documento con semántica y controlar Grid, Flexbox y transiciones nativas. Byron cuida cada detalle visual desde SHOESKI hasta este portafolio.',
     diagramPreset: 'dom-cascade',
-    diagramNodes: ['DOM Semantico', 'CSS Grid / Clip', 'Render 60fps'],
+    diagramNodes: ['DOM Semántico', 'CSS Grid / Clip', 'Render 60fps'],
     relatedProjectIds: ['shoeski', 'expokinal', 'gastroflow'],
     audioSrc: '/audio/tech/html-css.mp3',
   },
@@ -166,22 +156,20 @@ export const TECH_ITEMS = [
     name: 'React + Vite',
     category: 'frontend',
     accentColor: '#38BDF8',
-    tagline: 'Componentes reutilizables y bundling instantaneo',
+    tagline: 'Componentes reutilizables y compilación instantánea',
     whatItIsFor:
-      'Construir interfaces de usuario declarativas basadas en estado con recarga ultrarrapida en desarrollo y bundles ligeros en produccion.',
+      'Construir interfaces de usuario declarativas basadas en estado con recarga ultrarrápida en desarrollo y paquetes ligeros en producción.',
     whenToUse:
-      'Cuando tu aplicacion web tiene vistas dinamicas, paneles interactivos o multiples flujos de usuario conectados a APIs.',
+      'Cuando tu aplicación web tiene vistas dinámicas, paneles interactivos o múltiples flujos de usuario conectados a APIs.',
     whatIKnow: [
-      'Hooks personalizados, formularios controlados, enrutamiento protegido y estado compartido',
-      'Integracion directa con REST APIs, carga diferida con lazy/Suspense y Vitest',
+      'Hooks personalizados, formularios controlados, composición modular y estado compartido',
+      'Integración directa con REST APIs, carga diferida con lazy/Suspense y Vitest',
       'Arquitectura frontend en KinalVR, GastroFlow, NexusBank, BloodLink y este portafolio',
     ],
     spokenScript:
-      'React junto con Vite permite crear interfaces modulares que responden al instante sin recargar la pagina. Usalo en SPAs complejas y dashboards. Es el motor principal de Byron en Kinal VR, GastroFlow, NexusBank y BloodLink.',
-    spokenSpeech:
-      'React junto con Vite permite crear interfaces modulares que responden al instante sin recargar la página. Úsalo en aplicaciones web complejas y dashboards. Es el motor principal de Byron en Kinal VR, GastroFlow, NexusBank y BloodLink.',
+      'React junto con Vite permite crear interfaces modulares que responden al instante sin recargar la página. Úsalo en aplicaciones web complejas y paneles. Es el motor principal de Byron en KinalVR, GastroFlow, NexusBank y BloodLink.',
     diagramPreset: 'component-tree',
-    diagramNodes: ['State / Hooks', 'Virtual DOM', 'Vite Bundle'],
+    diagramNodes: ['Hooks / Estado', 'DOM Virtual', 'Bundle Vite'],
     relatedProjectIds: ['kinalvr', 'gastroflow', 'nexusbank', 'bloodlink'],
     audioSrc: '/audio/tech/react.mp3',
   },
@@ -191,23 +179,21 @@ export const TECH_ITEMS = [
     name: 'React Native',
     category: 'frontend',
     accentColor: '#0EA5E9',
-    tagline: 'Apps moviles multiplataforma desde codigo React',
+    tagline: 'Apps móviles multiplataforma desde código React',
     whatItIsFor:
-      'Llevar aplicaciones conectadas a servicios REST hacia dispositivos Android e iOS compartiendo logica en JavaScript y componentes nativos.',
+      'Llevar aplicaciones conectadas a servicios REST hacia dispositivos Android e iOS compartiendo lógica en JavaScript y componentes nativos.',
     whenToUse:
-      'Cuando necesitas presencia movil nativa en dos plataformas con un solo equipo frontend que ya domina React.',
+      'Cuando necesitas presencia móvil nativa en dos plataformas con un solo equipo frontend que ya domina React.',
     whatIKnow: [
-      'Navegacion movil entre pantallas, consumo seguro de tokens JWT y formularios tactiles',
-      'Adaptacion de componentes responsivos para pantallas pequeñas y red movil',
-      'Experiencia movil en proyectos integrados durante Sexto Perito en Kinal',
+      'Navegación móvil entre pantallas, consumo seguro de tokens JWT y formularios táctiles',
+      'Adaptación de componentes responsivos para pantallas pequeñas y red móvil',
+      'Experiencia móvil en proyectos integrados durante Sexto Perito en Kinal',
     ],
     spokenScript:
-      'React Native transforma conocimiento de React en aplicaciones moviles multiplataforma reales. Usalo cuando quieras desplegar en Android e iOS con una sola base de codigo. Byron lo integro junto a sus clientes REST en Kinal.',
-    spokenSpeech:
       'React Native transforma conocimiento de React en aplicaciones móviles multiplataforma reales. Úsalo cuando quieras desplegar en Android e iOS con una sola base de código. Byron lo integró junto a sus clientes REST en Kinal.',
     diagramPreset: 'mobile-bridge',
-    diagramNodes: ['JS Thread', 'Native Bridge', 'Android / iOS'],
-    relatedProjectIds: ['kinalvr', 'bloodlink'],
+    diagramNodes: ['Hilo JS', 'Puente Nativo', 'Android / iOS'],
+    relatedProjectIds: ['trayectoria'],
     audioSrc: '/audio/tech/react-native.mp3',
   },
   {
@@ -218,20 +204,18 @@ export const TECH_ITEMS = [
     accentColor: '#06B6D4',
     tagline: 'Sistema de diseño utility-first y tokens limpios',
     whatItIsFor:
-      'Estilizar interfaces consistentes usando utilidades atomicas y tokens de tema sin inflar hojas CSS huerfanas.',
+      'Estilizar interfaces consistentes usando utilidades atómicas y tokens de tema sin inflar hojas CSS huérfanas.',
     whenToUse:
-      'En aplicaciones basadas en componentes donde iterar tipografia, contraste y estados responsivos debe ser rapido y predecible.',
+      'En aplicaciones basadas en componentes donde iterar tipografía, contraste y estados responsivos debe ser rápido y predecible.',
     whatIKnow: [
-      'Configuracion moderna de Tailwind v4 con tema @theme y variables semanticas',
-      'Contraste adaptativo entre capitulos oscuros y claros en un mismo documento',
-      'Construccion agil de tableros e interfaces en GastroFlow, NexusBank y Portafolio',
+      'Configuración moderna de Tailwind v4 con directiva @theme y variables semánticas',
+      'Contraste adaptativo entre capítulos oscuros y claros en un mismo documento',
+      'Construcción ágil de tableros e interfaces en GastroFlow, NexusBank y Portafolio',
     ],
     spokenScript:
-      'Tailwind CSS acelera el diseño manteniendo tokens estrictos de color, espaciado y tipografia. Usalo con librerias de componentes para evitar estilos duplicados. Byron configura Tailwind v4 en sus interfaces mas recientes.',
-    spokenSpeech:
-      'Tailwind CSS acelera el diseño manteniendo tokens estrictos de color, espaciado y tipografía. Úsalo con librerías de componentes para evitar estilos duplicados. Byron configura Tailwind versión cuatro en sus interfaces más recientes.',
+      'Tailwind CSS acelera el diseño manteniendo tokens estrictos de color, espaciado y tipografía. Úsalo con librerías de componentes para evitar estilos duplicados. Byron configura Tailwind v4 en sus interfaces más recientes.',
     diagramPreset: 'utility-tokens',
-    diagramNodes: ['@theme Tokens', 'Purge JIT', 'CSS Minimo'],
+    diagramNodes: ['Tokens @theme', 'Estilos JIT', 'CSS Mínimo'],
     relatedProjectIds: ['gastroflow', 'nexusbank', 'bloodlink', 'kinalvr'],
     audioSrc: '/audio/tech/tailwind.mp3',
   },
@@ -241,22 +225,20 @@ export const TECH_ITEMS = [
     name: 'Motion & WebXR',
     category: 'frontend',
     accentColor: '#A855F7',
-    tagline: 'Coreografias fluidas y recorridos inmersivos 3D',
+    tagline: 'Coreografías fluidas y recorridos inmersivos 3D',
     whatItIsFor:
-      'Dar ritmo fisico a las transiciones de interfaz con Motion y renderizar entornos virtuales interactivos directo en el navegador mediante WebXR.',
+      'Dar ritmo físico a las transiciones de interfaz con Motion y renderizar entornos virtuales interactivos directo en el navegador mediante WebXR.',
     whenToUse:
-      'Cuando la narrativa visual mejora la comprension del usuario o necesitas tours 3D inmersivos sin instalar ejecutables externos.',
+      'Cuando la narrativa visual mejora la comprensión del usuario o necesitas tours 3D inmersivos sin instalar ejecutables externos.',
     whatIKnow: [
-      'Transiciones por capitulo con soporte estricto a prefers-reduced-motion',
-      'Escenas 3D, camaras interactivas y telemetria WebXR aplicadas en KinalVR',
-      'Micro-interacciones sincronizadas al scroll sin sacrificar el rendimiento de Render',
+      'Transiciones por capítulo con soporte estricto a prefers-reduced-motion',
+      'Escenas 3D, cámaras interactivas y telemetría WebXR aplicadas en KinalVR',
+      'Micro-interacciones fluidas sin sacrificar el rendimiento de Render',
     ],
     spokenScript:
-      'Framer Motion y WebXR convierten interfaces estaticas en experiencias vivas e inmersivas dentro del navegador. Usalos para guiar la atencion con fisica natural o recorridos 3D, tal como Byron construyo en KinalVR.',
-    spokenSpeech:
-      'Framer Motion y Web XR convierten interfaces estáticas en experiencias vivas e inmersivas dentro del navegador. Úsalos para guiar la atención con física natural o recorridos tres D, tal como Byron construyó en Kinal VR.',
+      'Framer Motion y WebXR convierten interfaces estáticas en experiencias vivas e inmersivas dentro del navegador. Úsalos para guiar la atención con física natural o recorridos 3D, tal como Byron construyó en KinalVR.',
     diagramPreset: 'spatial-motion',
-    diagramNodes: ['Spring GPU', 'Escena WebXR', 'Reduced Motion'],
+    diagramNodes: ['Motor GPU', 'Escena WebXR', 'Acceso Fluido'],
     relatedProjectIds: ['kinalvr'],
     audioSrc: '/audio/tech/framer-motion.mp3',
   },
@@ -270,20 +252,18 @@ export const TECH_ITEMS = [
     accentColor: '#22C55E',
     tagline: 'Servidores REST escalables y middlewares limpios',
     whatItIsFor:
-      'Crear servidores backend ligeros y rapidos en JavaScript con rutas REST, validacion de entrada, carga de archivos y autenticacion.',
+      'Crear servidores backend ligeros y rápidos en JavaScript con rutas REST, validación de entrada, carga de archivos y autenticación.',
     whenToUse:
-      'Cuando necesitas APIs rapidas de E/S intensiva, integracion directa con SPAs React y despliegue continuo en contenedores o Render.',
+      'Cuando necesitas APIs rápidas de entrada y salida intensiva, integración directa con SPAs React y despliegue continuo en contenedores o Render.',
     whatIKnow: [
       'Arquitectura modular de rutas, controladores, modelos y middlewares en Express 4/5',
-      'Seguridad con bcrypt, validacion de payloads, roles y manejadores de error globales',
-      'Servidores en produccion para KinalVR, GastroFlow, NexusBank y BloodLink',
+      'Seguridad con bcrypt, validación de payloads, roles y manejadores de error globales',
+      'Servidores en producción para KinalVR, GastroFlow, NexusBank y BloodLink',
     ],
     spokenScript:
-      'Node.js con Express es ideal para construir APIs REST veloces y escalables. Usalo en aplicaciones conectadas con React y despliegues ligeros. Byron estructura controladores, rutas y middlewares seguros en cuatro de sus siete proyectos.',
-    spokenSpeech:
-      'Node jota ese con Express es ideal para construir APIs REST veloces y escalables. Úsalo en aplicaciones conectadas con React y despliegues ligeros. Byron estructura controladores, rutas y middlewares seguros en cuatro de sus siete proyectos.',
+      'Node.js con Express es ideal para construir APIs REST veloces y escalables. Úsalo en aplicaciones conectadas con React y despliegues ligeros. Byron estructura controladores, rutas y middlewares seguros en cuatro de sus siete proyectos.',
     diagramPreset: 'api-pipeline',
-    diagramNodes: ['Router HTTP', 'Middleware JWT', 'Controller'],
+    diagramNodes: ['Router HTTP', 'Guardia JWT', 'Controlador'],
     relatedProjectIds: ['kinalvr', 'gastroflow', 'nexusbank', 'bloodlink'],
     audioSrc: '/audio/tech/nodejs.mp3',
   },
@@ -295,18 +275,16 @@ export const TECH_ITEMS = [
     accentColor: '#EA580C',
     tagline: 'Arquitectura web multicapa y Servlets corporativos',
     whatItIsFor:
-      'Construir aplicaciones web del lado del servidor bajo estandares corporativos Java con controladores, filtros HTTP y vistas JSP.',
+      'Construir aplicaciones web del lado del servidor bajo estándares corporativos Java con controladores, filtros HTTP y vistas JSP.',
     whenToUse:
-      'En entornos bancarios o institucionales basados en JVM que requieren estabilidad a largo plazo y estandares Jakarta EE.',
+      'En entornos bancarios o institucionales basados en JVM que requieren estabilidad a largo plazo y estándares Jakarta EE.',
     whatIKnow: [
-      'Servlets, paginas JSP con JSTL y separacion estricta entre DAO, modelo y vista',
-      'Conexion segura con bases de datos MySQL y administracion de sesiones HTTP',
-      'Base solida adquirida en proyectos empresariales de Quinto Perito en Kinal',
+      'Servlets, páginas JSP con JSTL y separación estricta entre DAO, modelo y vista',
+      'Conexión segura con bases de datos MySQL y administración de sesiones HTTP',
+      'Base sólida adquirida en proyectos empresariales de Quinto Perito en Kinal',
     ],
     spokenScript:
-      'Java EE y Jakarta estandarizan aplicaciones web corporativas sobre la maquina virtual de Java. Usalo en sistemas institucionales robustos. Byron lo domino con Servlets, JSP y patrones DAO durante su formacion en Kinal.',
-    spokenSpeech:
-      'Java E E y Jakarta estandarizan aplicaciones web corporativas sobre la máquina virtual de Java. Úsalo en sistemas institucionales robustos. Byron lo dominó con Servlets, J S P y patrones DAO durante su formación en Kinal.',
+      'Java EE y Jakarta estandarizan aplicaciones web corporativas sobre la máquina virtual de Java. Úsalo en sistemas institucionales robustos. Byron lo dominó con Servlets, JSP y patrones DAO durante su formación en Kinal.',
     diagramPreset: 'mvc-enterprise',
     diagramNodes: ['Servlet HTTP', 'Capa DAO', 'Vista JSP'],
     relatedProjectIds: ['expokinal'],
@@ -320,7 +298,7 @@ export const TECH_ITEMS = [
     accentColor: '#F97316',
     tagline: 'Clientes de escritorio nativos con FXML y MVC',
     whatItIsFor:
-      'Desarrollar aplicaciones de escritorio rapidas con interfaz grafica rica, validaciones locales y comunicacion directa a base de datos.',
+      'Desarrollar aplicaciones de escritorio rápidas con interfaz gráfica rica, validaciones locales y comunicación directa a base de datos.',
     whenToUse:
       'Para puntos de venta locales, herramientas administrativas internas o software escolar que corre sin navegador.',
     whatIKnow: [
@@ -329,11 +307,9 @@ export const TECH_ITEMS = [
       'Controladores MVC limpios desarrollados en el proyecto ExpoKinal',
     ],
     spokenScript:
-      'JavaFX permite crear aplicaciones de escritorio modernas usando vistas FXML y controladores Java limpios. Usalo en puntos de venta o sistemas internos locales, tal como Byron implemento en su proyecto ExpoKinal.',
-    spokenSpeech:
-      'Java F X permite crear aplicaciones de escritorio modernas usando vistas F X M L y controladores Java limpios. Úsalo en puntos de venta o sistemas internos locales, tal como Byron implementó en su proyecto ExpoKinal.',
+      'JavaFX permite crear aplicaciones de escritorio modernas usando vistas FXML y controladores Java limpios. Úsalo en puntos de venta o sistemas internos locales, tal como Byron implementó en su proyecto ExpoKinal.',
     diagramPreset: 'desktop-mvc',
-    diagramNodes: ['Vista FXML', 'Controller', 'JDBC Pool'],
+    diagramNodes: ['Vista FXML', 'Controlador', 'Pool JDBC'],
     relatedProjectIds: ['expokinal'],
     audioSrc: '/audio/tech/javafx.mp3',
   },
@@ -343,22 +319,20 @@ export const TECH_ITEMS = [
     name: 'Odoo ERP',
     category: 'backend',
     accentColor: '#8B5CF6',
-    tagline: 'Modulos empresariales en Python, ORM y talleres',
+    tagline: 'Módulos empresariales en Python, ORM y talleres',
     whatItIsFor:
-      'Extender un ERP completo con modulos propios para inventario, facturacion, ordenes de servicio y flujos operativos empresariales.',
+      'Extender un ERP completo con módulos propios para inventario, facturación, órdenes de servicio y flujos operativos empresariales.',
     whenToUse:
-      'Cuando una empresa necesita gestionar ordenes reales, clientes e inventarios sobre una plataforma probada sin reinventar el nucleo ERP.',
+      'Cuando una empresa necesita gestionar órdenes reales, clientes e inventarios sobre una plataforma probada sin reinventar el núcleo ERP.',
     whatIKnow: [
-      'Creacion de modulos custom con modelos Odoo ORM, vistas kanban, arbol y formulario',
-      'Reglas de seguridad por grupos de usuarios y logica computada en Python',
-      'Implementacion completa del sistema de taller mecanico MotoGarage sobre Docker',
+      'Creación de módulos propios con modelos Odoo ORM, vistas Kanban, árbol y formulario',
+      'Reglas de seguridad por grupos de usuarios y lógica computada en Python',
+      'Implementación completa del sistema de taller mecánico MotoGarage sobre Docker',
     ],
     spokenScript:
-      'Odoo ERP unifica inventarios, facturacion y operaciones empresariales bajo Python. Usalo cuando necesites software de gestion real adaptable a empresas. Byron construyo el modulo MotoGarage integrando flujos de taller y kanban.',
-    spokenSpeech:
-      'Odoo E R P unifica inventarios, facturación y operaciones empresariales bajo Python. Úsalo cuando necesites software de gestión real adaptable a empresas. Byron construyó el módulo MotoGarage integrando flujos de taller y kanban.',
+      'Odoo ERP unifica inventarios, facturación y operaciones empresariales bajo Python. Úsalo cuando necesites software de gestión real adaptable a empresas. Byron construyó el módulo MotoGarage integrando flujos de taller y Kanban.',
     diagramPreset: 'erp-modules',
-    diagramNodes: ['Modulo Custom', 'Odoo ORM', 'Vistas Kanban'],
+    diagramNodes: ['Módulo Custom', 'Odoo ORM', 'Vistas Kanban'],
     relatedProjectIds: ['motogarage'],
     audioSrc: '/audio/tech/odoo.mp3',
   },
@@ -372,20 +346,18 @@ export const TECH_ITEMS = [
     accentColor: '#38BDF8',
     tagline: 'Motor relacional avanzado y transacciones ACID',
     whatItIsFor:
-      'Almacenar datos criticos con soporte robusto de transacciones concurrentes, tipos avanzados, integridad referencial y alto rendimiento.',
+      'Almacenar datos críticos con soporte robusto de transacciones concurrentes, tipos avanzados, integridad referencial y alto rendimiento.',
     whenToUse:
       'En sistemas financieros, plataformas ERP como Odoo y cualquier API donde la consistencia estricta no sea negociable.',
     whatIKnow: [
-      'Diseño de esquemas normalizados, restricciones CHECK, llaves foraneas e indices',
-      'Transacciones atomicas para transferencias y cuentas en NexusBank',
+      'Diseño de esquemas normalizados, restricciones CHECK, llaves foráneas e índices',
+      'Transacciones atómicas para transferencias y cuentas en NexusBank',
       'Persistencia principal tanto para MotoGarage en Odoo como para servicios Node',
     ],
     spokenScript:
-      'PostgreSQL es uno de los motores SQL mas confiables del mundo. Usalo en sistemas financieros, ERPs y datos con alta exigencia ACID. Byron lo implementa como nucleo en NexusBank y en su arquitectura Docker de MotoGarage.',
-    spokenSpeech:
-      'Postgre S Q L es uno de los motores S Q L más confiables del mundo. Úsalo en sistemas financieros, ERPs y datos con alta exigencia ACID. Byron lo implementa como núcleo en NexusBank y en su arquitectura Docker de MotoGarage.',
+      'PostgreSQL es uno de los motores SQL más confiables del mundo. Úsalo en sistemas financieros, ERPs y datos con alta exigencia ACID. Byron lo implementa como núcleo en NexusBank y en su arquitectura Docker de MotoGarage.',
     diagramPreset: 'relational-grid',
-    diagramNodes: ['Schema Estricto', 'Locking MVCC', 'Backup Seguro'],
+    diagramNodes: ['Esquema SQL', 'Bloqueo MVCC', 'Respaldo'],
     relatedProjectIds: ['nexusbank', 'motogarage'],
     audioSrc: '/audio/tech/postgresql.mp3',
   },
@@ -397,20 +369,18 @@ export const TECH_ITEMS = [
     accentColor: '#0284C7',
     tagline: 'Relacional veloz para aplicaciones web y escritorio',
     whatItIsFor:
-      'Gestionar bases de datos relacionales confiables y ligeras con excelente integracion en ecosistemas Java y servidores web.',
+      'Gestionar bases de datos relacionales confiables y ligeras con excelente integración en ecosistemas Java y servidores web.',
     whenToUse:
-      'En proyectos web clasicos, aplicaciones JavaFX con JDBC y sistemas que priorizan lectura rapida y administracion sencilla.',
+      'En proyectos web clásicos, aplicaciones JavaFX con JDBC y sistemas que priorizan lectura rápida y administración sencilla.',
     whatIKnow: [
-      'Creacion de procedimientos almacenados, vistas SQL y relaciones uno a muchos',
-      'Conectividad directa via JDBC PreparedStatement evitando inyeccion SQL',
-      'Base de datos empleada en ExpoKinal y multiples laboratorios practicos',
+      'Creación de procedimientos almacenados, vistas SQL y relaciones uno a muchos',
+      'Conectividad directa vía JDBC PreparedStatement evitando inyección SQL',
+      'Base de datos empleada en ExpoKinal y múltiples laboratorios prácticos',
     ],
     spokenScript:
-      'MySQL ofrece velocidad y simplicidad probada para sistemas web y de escritorio. Usalo con conexiones preparadas en backends Java o Node para consultas rapidas. Byron lo domino desde sus primeros sistemas relacionales en Kinal.',
-    spokenSpeech:
-      'My S Q L ofrece velocidad y simplicidad probada para sistemas web y de escritorio. Úsalo con conexiones preparadas en backends Java o Node para consultas rápidas. Byron lo dominó desde sus primeros sistemas relacionales en Kinal.',
+      'MySQL ofrece velocidad y simplicidad probada para sistemas web y de escritorio. Úsalo con conexiones preparadas en backends Java o Node para consultas rápidas. Byron lo dominó desde sus primeros sistemas relacionales en Kinal.',
     diagramPreset: 'relational-grid',
-    diagramNodes: ['Tablas Relacionales', 'PreparedStmt', 'ResultSet'],
+    diagramNodes: ['Tablas SQL', 'PreparedStmt', 'ResultSet'],
     relatedProjectIds: ['expokinal'],
     audioSrc: '/audio/tech/mysql.mp3',
   },
@@ -422,20 +392,18 @@ export const TECH_ITEMS = [
     accentColor: '#16A34A',
     tagline: 'Documentos JSON flexibles y Mongoose ODM',
     whatItIsFor:
-      'Persistir documentos JSON con esquemas agiles cuando los pedidos, catalogos o metadatos cambian rapido junto a la aplicacion.',
+      'Persistir documentos JSON con esquemas ágiles cuando los pedidos, catálogos o metadatos cambian rápido junto a la aplicación.',
     whenToUse:
-      'Cuando tus estructuras de datos son jerarquicas o evolutivas, como comandas de restaurantes, catalogos y perfiles en APIs Node.js.',
+      'Cuando tus estructuras de datos son jerárquicas o evolutivas, como comandas de restaurantes, catálogos y perfiles en APIs Node.js.',
     whatIKnow: [
-      'Definicion de esquemas validados con Mongoose, populates y virtuals limpios',
-      'Consultas de agregacion y filtrado rapido para pedidos en GastroFlow',
-      'Persistencia en tiempo real en servidor para KinalVR y gestion de donantes BloodLink',
+      'Definición de esquemas validados con Mongoose, populates y virtuals limpios',
+      'Consultas de agregación y filtrado rápido para pedidos en GastroFlow',
+      'Persistencia en la nube para KinalVR y gestión de donantes en BloodLink',
     ],
     spokenScript:
-      'MongoDB almacena documentos flexibles tipo JSON ideales para iterar rapido junto a Node.js. Usalo en catalogos dinamicos y pedidos web. Byron estructura esquemas seguros con Mongoose en GastroFlow, BloodLink y Kinal VR.',
-    spokenSpeech:
-      'MongoDB almacena documentos flexibles tipo JSON ideales para iterar rápido junto a Node jota ese. Úsalo en catálogos dinámicos y pedidos web. Byron estructura esquemas seguros con Mongoose en GastroFlow, BloodLink y Kinal VR.',
+      'MongoDB almacena documentos flexibles tipo JSON ideales para iterar rápido junto a Node.js. Úsalo en catálogos dinámicos y pedidos web. Byron estructura esquemas seguros con Mongoose en GastroFlow, BloodLink y KinalVR.',
     diagramPreset: 'document-store',
-    diagramNodes: ['Documento BSON', 'Mongoose Schema', 'Rest API JSON'],
+    diagramNodes: ['Documento JSON', 'Esquema ODM', 'REST API'],
     relatedProjectIds: ['gastroflow', 'kinalvr', 'bloodlink'],
     audioSrc: '/audio/tech/mongodb.mp3',
   },
@@ -445,22 +413,20 @@ export const TECH_ITEMS = [
     name: 'JWT & Seguridad',
     category: 'datos',
     accentColor: '#DC2626',
-    tagline: 'Tokens firmados, RBAC y proteccion de rutas',
+    tagline: 'Tokens firmados, RBAC y protección de rutas',
     whatItIsFor:
-      'Autenticar usuarios entre cliente y servidor sin estado en memoria y restringir acciones sensibles segun roles verificados.',
+      'Autenticar usuarios entre cliente y servidor sin estado en memoria y restringir acciones sensibles según roles verificados.',
     whenToUse:
-      'En toda API REST moderna, plataforma bancaria o app movil donde cada peticion deba validar identidad y permisos.',
+      'En toda API REST moderna, plataforma bancaria o app móvil donde cada petición deba validar identidad y permisos.',
     whatIKnow: [
-      'Generacion y verificacion de JSON Web Tokens con expiracion y hashing bcrypt',
-      'Middlewares protect y roleGuard por perfil en Express',
+      'Generación y verificación de JSON Web Tokens con expiración y hashing bcrypt',
+      'Middlewares protect y control de acceso por perfil en Express',
       'Aislamiento de operaciones bancarias en NexusBank y paneles administrativos',
     ],
     spokenScript:
-      'JWT protege las APIs modernas mediante tokens firmados criptograficamente sin mantener sesiones en memoria. Usalo junto a hashing bcrypt y control por roles. Byron implementa esta capa de seguridad en NexusBank y sus backends REST.',
-    spokenSpeech:
-      'J W T protege las APIs modernas mediante tokens firmados criptográficamente sin mantener sesiones en memoria. Úsalo junto a hashing bcrypt y control por roles. Byron implementa esta capa de seguridad en NexusBank y sus backends REST.',
+      'JWT protege las APIs modernas mediante tokens firmados criptográficamente sin mantener sesiones en memoria. Úsalo junto a hashing bcrypt y control por roles. Byron implementa esta capa de seguridad en NexusBank y sus backends REST.',
     diagramPreset: 'auth-tokens',
-    diagramNodes: ['Hash bcrypt', 'Token Firmado', 'Role Guard'],
+    diagramNodes: ['Hash bcrypt', 'Token Firmado', 'Control Rol'],
     relatedProjectIds: ['nexusbank', 'gastroflow', 'bloodlink'],
     audioSrc: '/audio/tech/jwt-auth.mp3',
   },
@@ -472,22 +438,20 @@ export const TECH_ITEMS = [
     name: 'Git & GitHub',
     category: 'devops',
     accentColor: '#F1F5F9',
-    tagline: 'Versionado atomico, ramas limpias y colaboracion',
+    tagline: 'Versionado atómico, ramas limpias y colaboración',
     whatItIsFor:
-      'Registrar cada cambio tecnico con trazabilidad exacta, aislar nuevas funcionalidades en ramas y colaborar sin sobrescribir trabajo.',
+      'Registrar cada cambio técnico con trazabilidad exacta, aislar nuevas funcionalidades en ramas y colaborar sin sobrescribir trabajo.',
     whenToUse:
-      'Desde el minuto uno de cualquier proyecto profesional, ya sea individual o en equipos de desarrollo agil.',
+      'Desde el minuto uno de cualquier proyecto profesional, ya sea individual o en equipos de desarrollo ágil.',
     whatIKnow: [
-      'Flujos con ramas feature, resolucion limpia de conflictos y commits descriptivos',
-      'Publicacion y documentacion de los siete proyectos reales en GitHub',
+      'Flujos con ramas feature, resolución limpia de conflictos y commits descriptivos',
+      'Publicación y documentación de los siete proyectos reales en GitHub',
       'Despliegue continuo conectado hacia servicios en la nube como Render',
     ],
     spokenScript:
-      'Git y GitHub permiten trabajar en equipo con historial auditable y ramas aisladas sin riesgo de perder codigo. Usalos en cada proyecto desde el inicio. Byron mantiene todos sus repositorios documentados y listos para produccion.',
-    spokenSpeech:
       'Git y GitHub permiten trabajar en equipo con historial auditable y ramas aisladas sin riesgo de perder código. Úsalos en cada proyecto desde el inicio. Byron mantiene todos sus repositorios documentados y listos para producción.',
     diagramPreset: 'branch-flow',
-    diagramNodes: ['Branch Feature', 'Merge Limpio', 'Deploy Auto'],
+    diagramNodes: ['Rama Feature', 'Merge Limpio', 'Deploy Auto'],
     relatedProjectIds: ['kinalvr', 'motogarage', 'nexusbank', 'shoeski'],
     audioSrc: '/audio/tech/git.mp3',
   },
@@ -499,21 +463,19 @@ export const TECH_ITEMS = [
     accentColor: '#2563EB',
     tagline: 'Entornos reproducibles multi-contenedor',
     whatItIsFor:
-      'Empaquetar aplicaciones, dependencias y bases de datos en contenedores aislados para que corran identico en desarrollo y produccion.',
+      'Empaquetar aplicaciones, dependencias y bases de datos en contenedores aislados para que corran idéntico en desarrollo y producción.',
     whenToUse:
-      'Cuando despliegas servidores complejos como Odoo mas PostgreSQL o aplicaciones Express listas para nube con Dockerfile.',
+      'Cuando despliegas servidores complejos como Odoo más PostgreSQL o aplicaciones Express listas para nube con Dockerfile.',
     whatIKnow: [
-      'Dockerfiles optimizados en Node Alpine y orquestacion multi-servicio con Docker Compose',
+      'Dockerfiles optimizados en Node Alpine y orquestación multi-servicio con Docker Compose',
       'Despliegue contenerizado del ecosistema Odoo + PostgreSQL en MotoGarage',
       'Portabilidad garantizada del propio portafolio Full Stack con Express 5',
     ],
     spokenScript:
-      'Docker elimina el clasico en mi maquina si funciona empaquetando app y dependencias en contenedores reproducibles. Usalo para orquestar servicios o desplegar en la nube. Byron dockerizo Odoo en MotoGarage y este mismo portafolio.',
-    spokenSpeech:
       'Docker elimina el clásico en mi máquina sí funciona empaquetando aplicación y dependencias en contenedores reproducibles. Úsalo para orquestar servicios o desplegar en la nube. Byron dockerizó Odoo en MotoGarage y este mismo portafolio.',
     diagramPreset: 'container-stack',
-    diagramNodes: ['Dockerfile', 'Compose Net', 'Cloud Alpine'],
-    relatedProjectIds: ['motogarage', 'kinalvr'],
+    diagramNodes: ['Dockerfile', 'Red Compose', 'Nube Alpine'],
+    relatedProjectIds: ['motogarage', 'portafolio'],
     audioSrc: '/audio/tech/docker.mp3',
   },
   {
@@ -524,20 +486,18 @@ export const TECH_ITEMS = [
     accentColor: '#EA580C',
     tagline: 'Pruebas de contratos HTTP, headers y payloads',
     whatItIsFor:
-      'Validar endpoints, cabeceras Bearer, codigos de estado y contratos JSON antes de conectar la interfaz frontend.',
+      'Validar endpoints, cabeceras Bearer, códigos de estado y contratos JSON antes de conectar la interfaz frontend.',
     whenToUse:
-      'Durante el diseño y depuracion de cualquier API REST para detectar errores de autorizacion o formato antes de tiempo.',
+      'Durante el diseño y depuración de cualquier API REST para detectar errores de autorización o formato antes de tiempo.',
     whatIKnow: [
-      'Colecciones organizadas por modulo con variables de entorno local y produccion',
-      'Pruebas de flujos completos de login JWT, roles y manejo de errores 4xx/5xx',
-      'Verificacion continua de endpoints para NexusBank, GastroFlow y BloodLink',
+      'Colecciones organizadas por módulo con variables de entorno local y producción',
+      'Pruebas de flujos completos de inicio de sesión JWT, roles y manejo de errores 4xx/5xx',
+      'Verificación continua de endpoints para NexusBank, GastroFlow y BloodLink',
     ],
     spokenScript:
-      'Postman permite probar cada endpoint HTTP, token y payload JSON antes de conectar la pantalla React. Usalo para validar contratos y depurar APIs rapidamente. Byron organiza colecciones completas desde Quinto Perito en Kinal.',
-    spokenSpeech:
-      'Postman permite probar cada endpoint H T T P, token y payload JSON antes de conectar la pantalla React. Úsalo para validar contratos y depurar APIs rápidamente. Byron organiza colecciones completas desde Quinto Perito en Kinal.',
+      'Postman permite probar cada endpoint HTTP, token y payload JSON antes de conectar la pantalla React. Úsalo para validar contratos y depurar APIs rápidamente. Byron organiza colecciones completas desde Quinto Perito en Kinal.',
     diagramPreset: 'http-inspector',
-    diagramNodes: ['POST /auth', 'Bearer Header', '200 JSON OK'],
+    diagramNodes: ['POST /auth', 'Token Bearer', '200 JSON OK'],
     relatedProjectIds: ['nexusbank', 'gastroflow', 'bloodlink'],
     audioSrc: '/audio/tech/postman.mp3',
   },
@@ -549,21 +509,19 @@ export const TECH_ITEMS = [
     accentColor: '#0EA5E9',
     tagline: 'Fundamentos de switching, routing y subredes IP',
     whatItIsFor:
-      'Comprender como viajan los paquetes TCP/IP a nivel de red, direccionamiento IPv4, VLANs y reglas de conectividad entre servidores.',
+      'Comprender cómo viajan los paquetes TCP/IP a nivel de red, direccionamiento IPv4, VLANs y reglas de conectividad entre servidores.',
     whenToUse:
-      'Al diagnosticar latencias, configurar firewalls, puertos de contenedores Docker o desplegar servicios en red.',
+      'Al diagnosticar latencias, configurar cortafuegos, puertos de contenedores Docker o desplegar servicios en red.',
     whatIKnow: [
-      'Subnetting IPv4, modelo OSI, TCP/IP y configuracion practica de VLANs y rutas',
-      'Diagnostico de conectividad de red, DNS y exposicion segura de puertos',
-      'Formacion certificable Cisco CCNA integrada en el pensum tecnico de Kinal',
+      'Subnetting IPv4, modelo OSI, TCP/IP y configuración práctica de VLANs y rutas',
+      'Diagnóstico de conectividad de red, DNS y exposición segura de puertos',
+      'Formación certificable Cisco CCNA integrada en el pensum técnico de Kinal',
     ],
     spokenScript:
-      'La formacion Cisco CCNA brinda bases solidas sobre TCP/IP, subredes, VLANs y enrutamiento de paquetes. Usala para diagnosticar despliegues en red y configurar servidores con criterio tecnico. Byron curso esta ruta dentro de Kinal.',
-    spokenSpeech:
-      'La formación Cisco C C N A brinda bases sólidas sobre T C P I P, subredes, V L A N y enrutamiento de paquetes. Úsala para diagnosticar despliegues en red y configurar servidores con criterio técnico. Byron cursó esta ruta dentro de Kinal.',
+      'La formación Cisco CCNA brinda bases sólidas sobre TCP/IP, subredes, VLANs y enrutamiento de paquetes. Úsala para diagnosticar despliegues en red y configurar servidores con criterio técnico. Byron cursó esta ruta dentro de Kinal.',
     diagramPreset: 'packet-routing',
-    diagramNodes: ['Subnetting IP', 'VLAN Switch', 'TCP / Puerto'],
-    relatedProjectIds: ['motogarage', 'kinalvr'],
+    diagramNodes: ['Subredes IP', 'Switch VLAN', 'Puertos TCP'],
+    relatedProjectIds: ['trayectoria'],
     audioSrc: '/audio/tech/cisco-ccna.mp3',
   },
   {
@@ -572,22 +530,20 @@ export const TECH_ITEMS = [
     name: 'Cloudinary & Media',
     category: 'devops',
     accentColor: '#6366F1',
-    tagline: 'Optimizacion CDN de imagenes y carga segura',
+    tagline: 'Optimización CDN de imágenes y carga segura',
     whatItIsFor:
-      'Almacenar, transformar a WebP y servir imagenes de usuarios desde un CDN global sin saturar la base de datos ni el disco del servidor.',
+      'Almacenar, transformar a WebP y servir imágenes de usuarios desde un CDN global sin saturar la base de datos ni el disco del servidor.',
     whenToUse:
-      'En plataformas web que reciben fotos de productos, platillos o perfiles y necesitan tiempos de carga minimos.',
+      'En plataformas web que reciben fotos de productos, platillos o perfiles y necesitan tiempos de carga mínimos.',
     whatIKnow: [
       'Flujos de subida desde Express mediante streams y URLs seguras firmadas',
-      'Compresion automatica y formatos WebP adaptativos para mantener LCP veloz',
-      'Gestion multimedia aplicada en catalogos reales como GastroFlow y BloodLink',
+      'Compresión automática y formatos WebP adaptativos para mantener carga veloz',
+      'Gestión multimedia aplicada en catálogos reales como GastroFlow y BloodLink',
     ],
     spokenScript:
-      'Cloudinary desacopla las imagenes de tu servidor optimizando peso y entrega global en WebP mediante CDN. Usalo cuando tu app suba catalogos o avatares desde React y Express, tal como Byron integro en sus plataformas web.',
-    spokenSpeech:
-      'Cloudinary desacopla las imágenes de tu servidor optimizando peso y entrega global en WebP mediante C D N. Úsalo cuando tu app suba catálogos o avatares desde React y Express, tal como Byron integró en sus plataformas web.',
+      'Cloudinary desacopla las imágenes de tu servidor optimizando peso y entrega global en WebP mediante CDN. Úsalo cuando tu app suba catálogos o avatares desde React y Express, tal como Byron integró en sus plataformas web.',
     diagramPreset: 'cdn-pipeline',
-    diagramNodes: ['Stream Upload', 'Resize WebP', 'CDN Rapido'],
+    diagramNodes: ['Subida Stream', 'Compresión WebP', 'CDN Rápido'],
     relatedProjectIds: ['gastroflow', 'bloodlink'],
     audioSrc: '/audio/tech/cloudinary.mp3',
   },
@@ -597,23 +553,21 @@ export const TECH_ITEMS = [
     name: 'Remotion & Video',
     category: 'devops',
     accentColor: '#DC2626',
-    tagline: 'Video programatico en React sincronizado con audio',
+    tagline: 'Video programático en React sincronizado con audio',
     whatItIsFor:
-      'Programar videos y animaciones deterministas por fotograma directamente con codigo React, SVG, voz neuronal y subtitulos sincronizados.',
+      'Programar videos y animaciones deterministas por fotograma directamente con código React, SVG, voz neuronal y subtítulos sincronizados.',
     whenToUse:
-      'Cuando necesitas explicaciones tecnicas dinámicas, videos automatizados por datos o reproductores interactivos dentro de una web.',
+      'Cuando necesitas explicaciones técnicas dinámicas, videos automatizados por datos o reproductores interactivos dentro de una web.',
     whatIKnow: [
       'Composiciones @remotion/player en tiempo real y renders MP4 con FFmpeg a -14 LUFS',
-      'Sincronizacion de habla y subtitulos por palabra desde JSON generado por script',
-      'Tecnologia que impulsa tanto el reel de presentacion como las 23 demos de este Tech Lab',
+      'Sincronización de habla y subtítulos por palabra desde JSON generado por script',
+      'Tecnología que impulsa tanto el reel de presentación como las 23 demos de este Tech Lab',
     ],
     spokenScript:
-      'Remotion convierte codigo React y trazos SVG en videos reales sincronizados cuadro por cuadro con voz neuronal. Usalo para generar explicaciones dinamicas o video automatizado: es literalmente la ingenieria detras de este laboratorio.',
-    spokenSpeech:
-      'Remotion convierte código React y trazos S V G en videos reales sincronizados cuadro por cuadro con voz neuronal. Úsalo para generar explicaciones dinámicas o video automatizado: es literalmente la ingeniería detrás de este laboratorio.',
+      'Remotion convierte código React y trazos SVG en videos reales sincronizados cuadro por cuadro con voz neuronal. Úsalo para generar explicaciones dinámicas o video automatizado: es literalmente la ingeniería detrás de este laboratorio.',
     diagramPreset: 'frame-timeline',
-    diagramNodes: ['Frame 0..N', 'React + SVG', 'TTS + FFmpeg'],
-    relatedProjectIds: ['kinalvr'],
+    diagramNodes: ['Cuadros 0..N', 'React + SVG', 'TTS + FFmpeg'],
+    relatedProjectIds: ['portafolio'],
     audioSrc: '/audio/tech/remotion.mp3',
   },
 ];

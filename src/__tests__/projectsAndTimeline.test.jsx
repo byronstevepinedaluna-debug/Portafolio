@@ -7,8 +7,7 @@ import Projects from '../pages/Projects';
 describe('Light-paper Kinal chronicle & 7-project showcase with SHOESKI', () => {
   it('defines all 7 verified projects including SHOESKI with real screenshots and GitHub URLs', () => {
     expect(PROJECTS).toHaveLength(7);
-    const ids = PROJECTS.map((p) => p.id);
-    expect(ids).toEqual([
+    expect(PROJECTS.map((p) => p.id)).toEqual([
       'kinalvr',
       'motogarage',
       'gastroflow',
@@ -34,19 +33,24 @@ describe('Light-paper Kinal chronicle & 7-project showcase with SHOESKI', () => 
     expect(screen.getAllByText(/Quinto Perito/i).length).toBeGreaterThanOrEqual(1);
   });
 
-  it('filters unified project showcase across all 7 projects including SHOESKI without cards', () => {
+  it('renders uncropped object-contain screenshots, switches captures, supports external stack filter & empty-state recovery', () => {
     const onClearFilter = vi.fn();
-    render(<Projects activeTechFilter="" onClearFilter={onClearFilter} />);
+    const { rerender } = render(<Projects activeTechFilter="" onClearFilter={onClearFilter} />);
 
     expect(screen.getAllByTestId('project-entry')).toHaveLength(7);
-    expect(screen.getByRole('heading', { name: /SHOESKI/i })).toBeInTheDocument();
-    expect(screen.getByRole('heading', { name: /KinalVR/i })).toBeInTheDocument();
+    const firstImg = screen.getByRole('img', { name: /Captura 1 del proyecto KinalVR/i });
+    expect(firstImg.className).toContain('object-contain');
+
+    fireEvent.click(screen.getByRole('button', { name: /Ver captura 2 de KinalVR/i }));
+    expect(screen.getByRole('img', { name: /Captura 2 del proyecto KinalVR/i })).toBeInTheDocument();
 
     fireEvent.click(screen.getByRole('button', { name: /Python/i }));
     expect(screen.getAllByTestId('project-entry')).toHaveLength(1);
     expect(screen.getByRole('heading', { name: /MotoGarage/i })).toBeInTheDocument();
 
-    fireEvent.click(screen.getByRole('button', { name: /Todos \(7\)/i }));
-    expect(screen.getAllByTestId('project-entry')).toHaveLength(7);
+    rerender(<Projects activeTechFilter="unknown-tech" onClearFilter={onClearFilter} />);
+    expect(screen.getByText(/No hay proyectos filtrados/i)).toBeInTheDocument();
+    fireEvent.click(screen.getByRole('button', { name: /Ver todos \(7\)/i }));
+    expect(onClearFilter).toHaveBeenCalled();
   });
 });

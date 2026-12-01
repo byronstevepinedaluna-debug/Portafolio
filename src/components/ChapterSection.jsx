@@ -19,7 +19,7 @@ export default function ChapterSection({
       id={id}
       data-chapter-id={id}
       data-polarity={polarity}
-      className={`relative w-full transition-colors duration-500 ${
+      className={`relative w-full scroll-mt-16 transition-colors duration-500 ${
         isLight
           ? 'bg-paper-bg text-paper-ink paper-grid border-y border-paper-border'
           : 'bg-studio-bg text-studio-text blueprint-grid'

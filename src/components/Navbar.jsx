@@ -1,4 +1,4 @@
-import { useState } from 'react';
+import { useEffect, useState } from 'react';
 import { FaGithub, FaLinkedin, FaEnvelope, FaBars, FaTimes } from 'react-icons/fa';
 import { CHAPTERS } from '../data/chapters';
 
@@ -9,6 +9,17 @@ export default function Navbar({
 }) {
   const [mobileOpen, setMobileOpen] = useState(false);
   const isLight = polarity === 'light';
+
+  useEffect(() => {
+    if (!mobileOpen) return undefined;
+    const handleKeyDown = (event) => {
+      if (event.key === 'Escape') {
+        setMobileOpen(false);
+      }
+    };
+    window.addEventListener('keydown', handleKeyDown);
+    return () => window.removeEventListener('keydown', handleKeyDown);
+  }, [mobileOpen]);
 
   const handleLinkClick = (event, id) => {
     setMobileOpen(false);
@@ -48,7 +59,7 @@ export default function Navbar({
                 key={chapter.id}
                 href={`#${chapter.id}`}
                 onClick={(e) => handleLinkClick(e, chapter.id)}
-                aria-current={isActive ? 'page' : undefined}
+                aria-current={isActive ? 'location' : undefined}
                 className={`relative py-1 text-sm font-medium tracking-wide transition-colors ${
                   isActive
                     ? isLight
@@ -115,6 +126,7 @@ export default function Navbar({
             onClick={() => setMobileOpen((prev) => !prev)}
             aria-label={mobileOpen ? 'Cerrar menú' : 'Abrir menú'}
             aria-expanded={mobileOpen}
+            aria-controls="mobile-nav-drawer"
             className={`md:hidden p-2 border transition-colors ${
               isLight
                 ? 'border-paper-border text-paper-ink'
@@ -128,6 +140,7 @@ export default function Navbar({
 
       {mobileOpen && (
         <div
+          id="mobile-nav-drawer"
           className={`md:hidden border-t px-5 py-4 space-y-2 ${
             isLight
               ? 'bg-paper-bg border-paper-border text-paper-ink'
@@ -141,6 +154,7 @@ export default function Navbar({
                 key={chapter.id}
                 href={`#${chapter.id}`}
                 onClick={(e) => handleLinkClick(e, chapter.id)}
+                aria-current={isActive ? 'location' : undefined}
                 className={`flex items-center justify-between py-2 border-b text-sm ${
                   isLight ? 'border-paper-border/60' : 'border-studio-border/60'
                 } ${isActive ? 'text-crimson-bright font-semibold' : ''}`}

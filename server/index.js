@@ -5,28 +5,47 @@ import { fileURLToPath } from 'url';
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
 
-const app = express();
-const PORT = process.env.PORT || 80;
-const HOST = '0.0.0.0';
+const STATIC_ASSET_PREFIXES = ['/assets/', '/audio/', '/videos/', '/fonts/'];
 
-// Configurar trust proxy para Render (obtener la IP real del cliente)
-app.set('trust proxy', 1);
+export function createApp(customDistPath) {
+  const app = express();
+  const distPath = customDistPath || path.join(__dirname, '..', 'dist');
 
-// Middleware para parsear JSON
-app.use(express.json());
+  app.disable('x-powered-by');
+  app.set('trust proxy', 1);
 
-// Servir Frontend Estático y SPA
-const distPath = path.join(__dirname, '..', 'dist');
+  app.use(express.static(distPath, { maxAge: '1d' }));
 
-// Servir archivos estáticos generados por Vite
-app.use(express.static(distPath));
+  // Solo redirigir rutas GET de navegación SPA hacia index.html;
+  // peticiones no-GET o archivos estáticos inexistentes devuelven 404 real.
+  app.use((req, res, next) => {
+    if (req.method !== 'GET' && req.method !== 'HEAD') {
+      return next();
+    }
+    const isAssetRequest =
+      STATIC_ASSET_PREFIXES.some((prefix) => req.path.startsWith(prefix)) ||
+      Boolean(path.extname(req.path));
+    if (isAssetRequest) {
+      return next();
+    }
+    return res.sendFile('index.html', { root: distPath });
+  });
 
-// Redirigir cualquier otra petición a index.html (SPA routing compatible con Express 5)
-app.use((req, res) => {
-  res.sendFile('index.html', { root: distPath });
-});
+  app.use((req, res) => {
+    res.status(404).type('text/plain').send('Recurso no encontrado');
+  });
 
-// Iniciar servidor
-app.listen(PORT, HOST, () => {
-  console.log(`[INFO] Servidor corriendo exitosamente en http://${HOST}:${PORT}`);
-});
+  return app;
+}
+
+const isDirectEntry =
+  Boolean(process.argv[1]) && path.resolve(process.argv[1]) === __filename;
+
+if (isDirectEntry) {
+  const PORT = process.env.PORT || 80;
+  const HOST = '0.0.0.0';
+  const app = createApp();
+  app.listen(PORT, HOST, () => {
+    console.log(`[INFO] Servidor corriendo exitosamente en http://${HOST}:${PORT}`);
+  });
+}

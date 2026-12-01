@@ -3,31 +3,31 @@ import kinalVr2 from '../assets/KinalVr/Captura de pantalla 2026-06-07 154546.we
 import kinalVr3 from '../assets/KinalVr/Captura de pantalla 2026-06-07 154551.webp';
 import kinalVr4 from '../assets/KinalVr/Captura de pantalla 2026-06-07 154605.webp';
 
-import motoDash from '../assets/MotoGarage/Captura_motogarage_dashboard.png';
-import motoServicios from '../assets/MotoGarage/Captura_motogarage_motos_servicios.png';
-import motoDetalle from '../assets/MotoGarage/Captura_motogarage_orden_detalle.png';
+import motoDash from '../assets/MotoGarage/Captura_motogarage_dashboard.webp';
+import motoServicios from '../assets/MotoGarage/Captura_motogarage_motos_servicios.webp';
+import motoDetalle from '../assets/MotoGarage/Captura_motogarage_orden_detalle.webp';
 
 import gastro1 from '../assets/GastroFlow/Captura de pantalla 2026-06-07 153001.webp';
-import gastro2 from '../assets/GastroFlow/Captura de pantalla 2026-06-07 153044.png';
-import gastro3 from '../assets/GastroFlow/Captura de pantalla 2026-06-07 153056.png';
+import gastro2 from '../assets/GastroFlow/Captura de pantalla 2026-06-07 153044.webp';
+import gastro3 from '../assets/GastroFlow/Captura de pantalla 2026-06-07 153056.webp';
 
 import nexus1 from '../assets/Nexusbank/Captura de pantalla 2026-06-07 153228.webp';
 import nexus2 from '../assets/Nexusbank/Captura de pantalla 2026-06-07 153259.webp';
 import nexus3 from '../assets/Nexusbank/Captura de pantalla 2026-06-07 153310.webp';
 
-import blood1 from '../assets/blolink/Captura de pantalla 2026-06-07 154123.png';
-import blood2 from '../assets/blolink/Captura de pantalla 2026-06-07 154146.png';
-import blood3 from '../assets/blolink/Captura de pantalla 2026-06-07 154201.png';
-import blood4 from '../assets/blolink/Captura de pantalla 2026-06-07 154218.png';
+import blood1 from '../assets/blolink/Captura de pantalla 2026-06-07 154123.webp';
+import blood2 from '../assets/blolink/Captura de pantalla 2026-06-07 154146.webp';
+import blood3 from '../assets/blolink/Captura de pantalla 2026-06-07 154201.webp';
+import blood4 from '../assets/blolink/Captura de pantalla 2026-06-07 154218.webp';
 
-import expo1 from '../assets/Proyecto ExpoKinal/Captura de pantalla 2026-06-07 152723.png';
-import expo2 from '../assets/Proyecto ExpoKinal/Captura de pantalla 2026-06-07 152739.png';
-import expo3 from '../assets/Proyecto ExpoKinal/Captura de pantalla 2026-06-07 152814.png';
+import expo1 from '../assets/Proyecto ExpoKinal/Captura de pantalla 2026-06-07 152723.webp';
+import expo2 from '../assets/Proyecto ExpoKinal/Captura de pantalla 2026-06-07 152739.webp';
+import expo3 from '../assets/Proyecto ExpoKinal/Captura de pantalla 2026-06-07 152814.webp';
 
 import shoe1 from '../assets/SHOESKI/Foto1.webp';
-import shoe2 from '../assets/SHOESKI/Captura de pantalla 2026-06-07 152529.png';
+import shoe2 from '../assets/SHOESKI/Captura de pantalla 2026-06-07 152529.webp';
 import shoe3 from '../assets/SHOESKI/Captura de pantalla 2026-06-07 152554.webp';
-import shoe4 from '../assets/SHOESKI/Captura de pantalla 2026-06-07 152610.png';
+import shoe4 from '../assets/SHOESKI/Captura de pantalla 2026-06-07 152610.webp';
 
 export const PROJECTS = [
   {
@@ -45,8 +45,8 @@ export const PROJECTS = [
       'Desacoplamiento limpio entre cliente React/Vite y API Node.js/Express',
       'Despliegue continuo en la nube listo para demostración pública',
     ],
-    techLabels: ['React', 'JavaScript', 'Node.js', 'MongoDB', 'WebXR', 'Tailwind CSS'],
-    techSlugs: ['react', 'javascript', 'nodejs', 'mongodb', 'framer-motion', 'tailwind'],
+    techLabels: ['React', 'JavaScript', 'Node.js', 'MongoDB', 'WebXR', 'Tailwind CSS', 'Git'],
+    techSlugs: ['react', 'javascript', 'nodejs', 'mongodb', 'framer-motion', 'tailwind', 'git'],
     githubUrl: 'https://github.com/byronstevepinedaluna-debug/KinalVR-Client',
     secondaryRepoUrl: 'https://github.com/byronstevepinedaluna-debug/KinalVR-Server',
     liveUrl: 'https://kinalvr-client.onrender.com',
@@ -67,7 +67,7 @@ export const PROJECTS = [
       'Reglas de acceso por roles entre administrador general y mecánicos',
       'Infraestructura reproducible Docker + Docker Compose + PostgreSQL',
     ],
-    techLabels: ['Python', 'Odoo ERP', 'PostgreSQL', 'Docker', 'SQL'],
+    techLabels: ['Python', 'Odoo ERP', 'PostgreSQL', 'Docker', 'SQL', 'Git'],
     techSlugs: ['python', 'odoo', 'postgresql', 'docker', 'sql', 'git'],
     githubUrl: 'https://github.com/byronstevepinedaluna-debug/taller-mecanico',
     liveUrl: null,
@@ -89,7 +89,17 @@ export const PROJECTS = [
       'Validación estricta de API con Express y persistencia en MongoDB',
     ],
     techLabels: ['React', 'Node.js', 'Express', 'MongoDB', 'Cloudinary', 'JWT'],
-    techSlugs: ['react', 'javascript', 'nodejs', 'mongodb', 'cloudinary', 'jwt-auth', 'tailwind'],
+    techSlugs: [
+      'react',
+      'javascript',
+      'nodejs',
+      'mongodb',
+      'cloudinary',
+      'jwt-auth',
+      'tailwind',
+      'html-css',
+      'postman',
+    ],
     githubUrl: 'https://github.com/byronstevepinedaluna-debug/GastroFlow',
     liveUrl: 'https://gastroflow.onrender.com',
     images: [gastro1, gastro2, gastro3],
@@ -110,7 +120,7 @@ export const PROJECTS = [
       'Cobertura completa de endpoints validados con colecciones Postman',
     ],
     techLabels: ['PostgreSQL', 'Node.js', 'JWT', 'React', 'SQL', 'Postman'],
-    techSlugs: ['postgresql', 'sql', 'nodejs', 'jwt-auth', 'react', 'javascript', 'postman'],
+    techSlugs: ['postgresql', 'sql', 'nodejs', 'jwt-auth', 'react', 'javascript', 'postman', 'tailwind', 'git'],
     githubUrl: 'https://github.com/byronstevepinedaluna-debug/Sistema-bancario-NexusBank',
     liveUrl: 'https://sistema-bancario-nexusbank.onrender.com/',
     images: [nexus1, nexus2, nexus3],
@@ -131,7 +141,7 @@ export const PROJECTS = [
       'Interfaz responsiva diseñada para respuesta ágil desde móvil y escritorio',
     ],
     techLabels: ['React', 'Node.js', 'MongoDB', 'JWT', 'Cloudinary', 'Tailwind CSS'],
-    techSlugs: ['react', 'javascript', 'nodejs', 'mongodb', 'jwt-auth', 'cloudinary', 'tailwind'],
+    techSlugs: ['react', 'javascript', 'nodejs', 'mongodb', 'jwt-auth', 'cloudinary', 'tailwind', 'postman'],
     githubUrl: 'https://github.com/byronstevepinedaluna-debug/BloodLink',
     liveUrl: 'https://bloodlink-web-pgq0.onrender.com/',
     images: [blood1, blood2, blood3, blood4],
@@ -179,6 +189,10 @@ export const PROJECTS = [
     images: [shoe1, shoe2, shoe3, shoe4],
   },
 ];
+
+export const PROJECT_META_BY_ID = Object.fromEntries(
+  PROJECTS.map((project) => [project.id, { name: project.name, href: '#proyectos' }])
+);
 
 export const PROJECT_FILTERS = [
   { id: 'all', label: 'Todos (7)', slugs: null },

@@ -26,7 +26,9 @@ dist-ssr
 *.sln
 *.sw?
 
-# Superpowers SDD scratch
+# Superpowers SDD scratch & Impeccable workspace builds
 .superpowers/
 .worktrees/
+.impeccable/build/
+assets/plates/
 

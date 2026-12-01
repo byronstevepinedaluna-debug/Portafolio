@@ -1,10 +1,6 @@
 import dukeImg from '../assets/duke.png';
-import { usePrefersReducedMotion } from '../hooks/usePrefersReducedMotion';
 
 export default function SnowTotoroBackground() {
-  const prefersReducedMotion = usePrefersReducedMotion();
-  if (prefersReducedMotion) return null;
-
   return (
     <div
       aria-hidden="true"
