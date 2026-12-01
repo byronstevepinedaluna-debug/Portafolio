@@ -1,120 +1,46 @@
-import { useMemo } from 'react';
+import React from 'react';
 import dukeImg from '../assets/duke.png';
+import { usePrefersReducedMotion } from '../hooks/usePrefersReducedMotion';
 
-// Partícula de Duke (Mascota Java) cayendo como copos de nieve
-const DukeParticle = ({ size = 28, opacity = 0.6 }) => (
-  <img
-    src={dukeImg}
-    alt="Duke Snowflake Particle"
-    width={size}
-    height={size}
-    className="pointer-events-none object-contain drop-shadow-sm select-none"
-    style={{ opacity }}
-  />
-);
+const PARTICLES = [
+  { id: 1, left: '6%', duration: '18s', delay: '-2s', size: 22 },
+  { id: 2, left: '19%', duration: '24s', delay: '-9s', size: 16 },
+  { id: 3, left: '37%', duration: '21s', delay: '-5s', size: 20 },
+  { id: 4, left: '61%', duration: '26s', delay: '-11s', size: 18 },
+  { id: 5, left: '83%', duration: '19s', delay: '-4s', size: 22 },
+  { id: 6, left: '93%', duration: '23s', delay: '-14s', size: 16 },
+];
 
-// Copo de nieve cristalino sólido
-const SnowflakeParticle = ({ size = 14, color, opacity = 0.5 }) => (
-  <svg
-    width={size}
-    height={size}
-    viewBox="0 0 24 24"
-    fill="currentColor"
-    style={{ color, opacity }}
-    className="pointer-events-none"
-  >
-    <path d="M12,0 L12,24 M0,12 L24,12 M3.5,3.5 L20.5,20.5 M3.5,20.5 L20.5,3.5" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" />
-  </svg>
-);
-
-const SnowTotoroBackground = () => {
-  const particles = useMemo(() => {
-    // Paleta de nieve cristalina y toques característicos
-    const snowColors = [
-      '#FFFFFF', // Blanco puro
-      '#E2E8F0', // Pizarra muy clara
-      '#CBD5E1', // Acero plateado
-      '#94A3B8', // Pizarra media
-      '#991B1B', // Carmesí oscuro característico
-    ];
-
-    const count = 28;
-    const items = [];
-
-    for (let i = 0; i < count; i++) {
-      const isSnow = i % 4 === 0;
-      const left = Math.floor((i / count) * 96 + ((i * 19) % 4));
-      const duration = 12 + ((i * 37) % 14); // 12s a 26s
-      const delay = -((i * 43) % 25);
-      const sway = -30 + ((i * 59) % 60);
-      const rotation = -20 + ((i * 47) % 40);
-      const color = snowColors[i % snowColors.length];
-      const size = isSnow ? 14 + ((i * 7) % 8) : 26 + ((i * 11) % 14);
-      const opacity = 0.3 + (((i * 13) % 35) / 100);
-
-      items.push({
-        id: i,
-        isSnow,
-        left,
-        duration,
-        delay,
-        sway,
-        rotation,
-        color,
-        size,
-        opacity,
-      });
-    }
-
-    return items;
-  }, []);
+export default function SnowTotoroBackground() {
+  const prefersReducedMotion = usePrefersReducedMotion();
+  if (prefersReducedMotion) return null;
 
   return (
     <div
       aria-hidden="true"
-      className="fixed inset-0 pointer-events-none overflow-hidden z-0 select-none"
+      className="pointer-events-none fixed inset-0 overflow-hidden z-0 opacity-[0.09] select-none"
     >
       <style>{`
-        @keyframes dukeSnowFall {
-          0% {
-            transform: translateY(-80px) translateX(0) rotate(0deg);
-            opacity: 0;
-          }
-          10% {
-            opacity: var(--snow-op, 0.5);
-          }
-          85% {
-            opacity: var(--snow-op, 0.5);
-          }
-          100% {
-            transform: translateY(calc(100vh + 90px)) translateX(var(--snow-sway, 25px)) rotate(var(--snow-rot, 20deg));
-            opacity: 0;
-          }
+        @keyframes dukeFall {
+          0% { transform: translate3d(0, -10vh, 0) rotate(0deg); }
+          100% { transform: translate3d(18px, 110vh, 0) rotate(24deg); }
         }
       `}</style>
-
-      {particles.map((p) => (
-        <div
+      {PARTICLES.map((p) => (
+        <img
           key={p.id}
-          className="absolute top-0 will-change-transform"
+          src={dukeImg}
+          alt=""
           style={{
-            left: `${p.left}%`,
-            animation: `dukeSnowFall ${p.duration}s linear infinite`,
-            animationDelay: `${p.delay}s`,
-            '--snow-op': p.opacity,
-            '--snow-sway': `${p.sway}px`,
-            '--snow-rot': `${p.rotation}deg`,
+            position: 'absolute',
+            top: 0,
+            left: p.left,
+            width: p.size,
+            height: 'auto',
+            animation: `dukeFall ${p.duration} linear ${p.delay} infinite`,
           }}
-        >
-          {p.isSnow ? (
-            <SnowflakeParticle size={p.size} color={p.color} opacity={p.opacity} />
-          ) : (
-            <DukeParticle size={p.size} opacity={p.opacity} />
-          )}
-        </div>
+        />
       ))}
     </div>
   );
-};
-
-export default SnowTotoroBackground;
+}
