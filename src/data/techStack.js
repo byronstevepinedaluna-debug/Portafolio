@@ -605,13 +605,13 @@ export const TECH_ITEMS = [
     whatIKnow: [
       'Composiciones @remotion/player en tiempo real y renders MP4 con FFmpeg a -14 LUFS',
       'Sincronización de habla y subtítulos por palabra desde JSON generado por script',
-      'Tecnología que impulsa tanto el reel de presentación como las 24 demos de este Tech Lab',
+      'Tecnología que impulsa tanto el reel de presentación como las 27 demos de este Tech Lab',
     ],
     spokenScript:
       'Remotion convierte código React y trazos SVG en videos reales sincronizados cuadro por cuadro con voz neuronal. Úsalo para generar explicaciones dinámicas o video automatizado: es literalmente la ingeniería detrás de este laboratorio.',
     diagramPreset: 'frame-timeline',
     diagramNodes: ['Cuadros 0..N', 'React + SVG', 'TTS + FFmpeg'],
-    connectsWith: ['react', 'gemini-ai', 'python', 'javascript'],
+    connectsWith: ['react', 'gemini-ai', 'ffmpeg', 'edge-tts', 'whisper-sync', 'javascript'],
     whatCanBeBuilt: 'Reels automatizados por código, reproductores explicativos en vivo y cápsulas educativas con subtítulos',
     relatedProjectIds: ['portafolio'],
     audioSrc: '/audio/tech/remotion.mp3',
@@ -624,22 +624,97 @@ export const TECH_ITEMS = [
     accentColor: '#38BDF8',
     tagline: 'IA multimodal de Google integrada por API y código',
     whatItIsFor:
-      'Integrar inteligencia artificial multimodal de Google Gemini en aplicaciones web, flujos de automatización, generación asistida de código, análisis documental y respuestas JSON estructuradas.',
+      'Integrar inteligencia artificial multimodal de Google Gemini en aplicaciones web, guiones técnicos estructurados, análisis documental y respuestas JSON deterministas.',
     whenToUse:
-      'Cuando tu aplicación necesita razonamiento en lenguaje natural, asistentes contextuales, clasificación inteligente de datos o generación multimedia conectada por API REST.',
+      'Cuando tu aplicación necesita razonamiento en lenguaje natural, asistentes contextuales, clasificación inteligente de datos o generación de guiones conectados al pipeline de video.',
     whatIKnow: [
       'Diseño de prompts estructurados, salidas JSON deterministas y flujos multimodales texto e imagen',
       'Integración de la API de Gemini junto a backends Node.js/Express y scripts Python',
-      'Aplicación práctica en ingeniería asistida, pruebas automatizadas y contenido en video con Remotion',
+      'Generación y revisión técnica de guiones, metadatos y contenido en video junto a Remotion',
     ],
     spokenScript:
-      'Gemini IA integra inteligencia artificial multimodal de Google directamente en tus aplicaciones mediante API. Úsalo para crear asistentes inteligentes, analizar documentos o estructurar respuestas JSON en tiempo real. Byron lo aplica junto a Node.js, Python y automatización con Remotion.',
+      'Gemini IA integra inteligencia artificial multimodal de Google directamente en tus aplicaciones mediante API. Úsalo para crear asistentes inteligentes, analizar documentos o generar guiones estructurados en JSON. Byron lo conecta con Node.js, Python y su fábrica de videos con Remotion.',
     diagramPreset: 'pipeline-flow',
-    diagramNodes: ['Prompt / Imagen', 'API Gemini IA', 'JSON / UI Viva'],
-    connectsWith: ['nodejs', 'python', 'react', 'remotion'],
-    whatCanBeBuilt: 'Asistentes inteligentes para aplicaciones web, clasificación automática de datos y videos programáticos con IA',
+    diagramNodes: ['Prompt / Imagen', 'API Gemini IA', 'JSON / Video'],
+    connectsWith: ['nodejs', 'python', 'react', 'remotion', 'edge-tts'],
+    whatCanBeBuilt: 'Asistentes inteligentes para aplicaciones web, clasificación automática de datos y guiones técnicos para video con IA',
     relatedProjectIds: ['portafolio'],
     audioSrc: '/audio/tech/gemini-ai.mp3',
+  },
+  {
+    id: 'ffmpeg',
+    slug: 'ffmpeg',
+    name: 'FFmpeg',
+    category: 'devops',
+    accentColor: '#22C55E',
+    tagline: 'Masterización de audio -14 LUFS y transcodificación de video',
+    whatItIsFor:
+      'Procesar señales de audio y video por CLI: eliminar silencios muertos, ecualizar voz, normalizar volumen a -14 LUFS y comprimir MP4 o WebP optimizados para web y redes.',
+    whenToUse:
+      'Siempre que necesites nivelar locuciones antes de sincronizarlas, generar clips H.264 compatibles en todo navegador o reducir peso de capturas sin perder claridad.',
+    whatIKnow: [
+      'Cadenas de filtros con silenceremove calibrado a 0.32s, ecualización vocal y loudnorm único a -14 LUFS',
+      'Transcodificación libx264 con pixel format yuv420p y faststart para streaming inmediato en web',
+      'Automatización por script Python con imageio-ffmpeg en el pipeline de Remotion',
+    ],
+    spokenScript:
+      'FFmpeg es el motor multimedia que automatiza masterización de audio y compresión de video desde consola o scripts. Úsalo para recortar silencios, normalizar la voz a menos catorce LUFS y exportar MP4 ligeros y universales en producción.',
+    diagramPreset: 'pipeline-flow',
+    diagramNodes: ['Silenceremove 0.32s', 'Loudnorm -14 LUFS', 'MP4 H.264 / Web'],
+    connectsWith: ['remotion', 'edge-tts', 'whisper-sync', 'python'],
+    whatCanBeBuilt: 'Audio con volumen profesional de estudio (-14 LUFS), clips H.264 optimizados y conversión masiva a WebP',
+    relatedProjectIds: ['portafolio'],
+    audioSrc: '/audio/tech/ffmpeg.mp3',
+  },
+  {
+    id: 'edge-tts',
+    slug: 'edge-tts',
+    name: 'Edge-TTS',
+    category: 'devops',
+    accentColor: '#06B6D4',
+    tagline: 'Locución neuronal en español automatizada por código',
+    whatItIsFor:
+      'Sintetizar narraciones neuronales naturales y consistentes en español desde guiones generados con IA, controlando velocidad, tono y caché por segmento.',
+    whenToUse:
+      'Cuando necesitas generar docenas de locuciones reproducibles para explicadores interactivos, Shorts o interfaces accesibles sin regrabar manualmente cada cambio de texto.',
+    whatIKnow: [
+      'Síntesis neural en español con control de cadencia (+6% rate) y timbre (-2Hz pitch)',
+      'Sistema de caché determinista por hash SHA-256 para regenerar únicamente escenas modificadas',
+      'Integración directa desde Node.js y Python antes de pasar cada voz a masterización en FFmpeg',
+    ],
+    spokenScript:
+      'Edge TTS transforma guiones escritos en código en locuciones neuronales claras en español con ajuste preciso de velocidad y tono. Úsalo junto a Gemini IA y FFmpeg para producir narraciones deterministas a escala, tal como las veintisiete pistas de este laboratorio.',
+    diagramPreset: 'event-loop',
+    diagramNodes: ['Guion / JSON', 'Voz Neural ES', 'Caché SHA-256'],
+    connectsWith: ['gemini-ai', 'ffmpeg', 'whisper-sync', 'remotion', 'nodejs'],
+    whatCanBeBuilt: 'Fábricas automáticas de locución para reels educativos, guías web y demos interactivas multitema',
+    relatedProjectIds: ['portafolio'],
+    audioSrc: '/audio/tech/edge-tts.mp3',
+  },
+  {
+    id: 'whisper-sync',
+    slug: 'whisper-sync',
+    name: 'Whisper Sync',
+    category: 'devops',
+    accentColor: '#A855F7',
+    tagline: 'Timestamps por palabra para lip-sync y subtítulos dinámicos',
+    whatItIsFor:
+      'Alinear la voz ya masterizada con el texto original para generar marcas de tiempo exactas por palabra, impulsando subtítulos karaoke y apertura bucal sincronizada.',
+    whenToUse:
+      'Justo después de masterizar el audio con FFmpeg, para evitar cualquier desfase acumulado entre audio, animaciones del personaje y subtítulos cuadro por cuadro.',
+    whatIKnow: [
+      'Extracción de timestamps por palabra tras silenceremove para garantizar cero desfase',
+      'Mapeo a fotogramas @ 30fps en JSON para animar la boca de El Profesor Funko',
+      'Sincronización de bloques de subtítulos de alto contraste en composiciones Remotion',
+    ],
+    spokenScript:
+      'Whisper Sync alinea la pista de voz ya masterizada contra el guion para calcular el inicio y fin exacto de cada palabra. Úsalo después de FFmpeg para lograr sincronización labial y subtítulos dinámicos sin desfase cuadro por cuadro.',
+    diagramPreset: 'frame-timeline',
+    diagramNodes: ['Audio Master', 'Alineación Palabra', 'Lip-Sync + Karaoke'],
+    connectsWith: ['edge-tts', 'ffmpeg', 'remotion', 'python', 'javascript'],
+    whatCanBeBuilt: 'Subtítulos karaoke precisos al milisegundo y avatares 2D con lip-sync automatizado',
+    relatedProjectIds: ['portafolio'],
+    audioSrc: '/audio/tech/whisper-sync.mp3',
   },
 ];
 

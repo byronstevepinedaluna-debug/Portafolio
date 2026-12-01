@@ -38,10 +38,13 @@ describe('Live @remotion/player Interactive Tech Lab & Connection Matrix', () =>
     expect(screen.getByText('Cuándo usarlo')).toBeInTheDocument();
     expect(screen.getByText('Lo que Byron domina')).toBeInTheDocument();
 
-    // Connection table connects languages + Gemini IA with usable systems & tools
+    // Connection table connects languages + Gemini IA + video tools with usable systems
     const matrixTable = screen.getByRole('table', { name: /Tabla de conexiones tecnológicas/i });
     expect(matrixTable).toBeInTheDocument();
     expect(within(matrixTable).getAllByText(/Gemini IA/i).length).toBeGreaterThanOrEqual(2);
+    expect(within(matrixTable).getAllByText(/FFmpeg/i).length).toBeGreaterThanOrEqual(2);
+    expect(within(matrixTable).getAllByText(/Edge-TTS/i).length).toBeGreaterThanOrEqual(2);
+    expect(within(matrixTable).getAllByText(/Whisper Sync/i).length).toBeGreaterThanOrEqual(2);
     expect(within(matrixTable).getByText(/Asistentes inteligentes para aplicaciones web/i)).toBeInTheDocument();
 
     // Clicking Gemini IA row inside the table switches the active Remotion video & sheet

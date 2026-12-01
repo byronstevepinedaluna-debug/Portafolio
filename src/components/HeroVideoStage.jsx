@@ -66,7 +66,7 @@ export default function HeroVideoStage() {
         <div className="absolute inset-0 flex flex-col justify-between p-3 sm:p-4 pointer-events-none">
           <div className="flex items-center justify-end">
             <span className="font-mono text-[10px] sm:text-xs text-studio-text/90 bg-studio-bg/80 px-2 py-0.5 border border-studio-border">
-              Remotion 4 · 00:40
+              Remotion 4 · 00:42
             </span>
           </div>
 

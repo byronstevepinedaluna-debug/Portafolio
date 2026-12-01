@@ -39,7 +39,7 @@ const SOFT_SKILLS = [
     index: '05',
     name: 'Aprendizaje Rápido',
     detail: 'Adopción ágil de nuevos frameworks como WebXR, Odoo ERP y Remotion.',
-    example: 'Implementación de 24 videos técnicos programáticos en código React.',
+    example: 'Implementación de 27 videos técnicos programáticos en código React.',
   },
   {
     index: '06',
@@ -47,10 +47,62 @@ const SOFT_SKILLS = [
     detail: 'Iniciativa para automatizar flujos, documentar y desplegar en la nube.',
     example: 'Despliegues continuos reales en Render y pipelines FFmpeg/Edge-TTS.',
   },
+  {
+    index: '07',
+    name: 'Ingeniería con IA (Gemini)',
+    detail: 'Integración de Google Gemini en flujos web, guiones y datos JSON.',
+    example: 'Diseño de prompts estructurados con salidas JSON deterministas y validación técnica vía API en Node.js y Python.',
+  },
+  {
+    index: '08',
+    name: 'Producción de Video en Código',
+    detail: 'Creación automatizada de reels y explicadores con React y audio maestro.',
+    example: 'Orquestación completa desde el guion con Gemini hasta voz neuronal Edge-TTS, masterización FFmpeg y render Remotion.',
+  },
+];
+
+const AI_VIDEO_PIPELINE = [
+  {
+    step: '01 · Guion y prompts Gemini IA',
+    tag: 'GEMINI API',
+    summary:
+      'Estructuro guiones técnicos breves, metadatos y esquemas JSON deterministas con Gemini IA para conectar lógica de negocio, asistentes web y narración sin relleno.',
+    tool: 'Gemini IA + Python / Node.js',
+  },
+  {
+    step: '02 · Locución Edge-TTS',
+    tag: 'VOZ NEURAL',
+    summary:
+      'Convierto cada bloque del guion en voz neuronal en español latino (+6% cadencia, -2Hz timbre) con caché SHA-256 por segmento para regenerar solo cambios reales.',
+    tool: 'Edge-TTS (es-MX-JorgeNeural)',
+  },
+  {
+    step: '03 · Masterización FFmpeg',
+    tag: 'AUDIO -14 LUFS',
+    summary:
+      'Aplico cadena silenceremove calibrado a 0.32s, ecualización vocal y loudnorm único a -14 LUFS / TP -1.5 para lograr volumen constante de estudio en web y redes.',
+    tool: 'FFmpeg CLI + H.264 Web',
+  },
+  {
+    step: '04 · Alineación Whisper Sync',
+    tag: 'LIP-SYNC',
+    summary:
+      'Extraigo marcas de tiempo exactas por palabra sobre el audio ya masterizado, impulsando la apertura bucal del personaje y subtítulos karaoke sin desfase.',
+    tool: 'Timestamps JSON @ 30fps',
+  },
+  {
+    step: '05 · Render SVG Remotion 4',
+    tag: 'VIDEO EN CÓDIGO',
+    summary:
+      'Renderizo composiciones React/SVG cuadro por cuadro con cámara 2.5D, efectos SFX sincronizados y compresión MP4 ligera lista para web o YouTube Shorts.',
+    tool: 'Remotion 4 + @remotion/player',
+  },
 ];
 
 export default function IdentitySection() {
   const [activeSkillIndex, setActiveSkillIndex] = useState('01');
+  const [activePipelineIdx, setActivePipelineIdx] = useState(0);
+  const activePipeline = AI_VIDEO_PIPELINE[activePipelineIdx];
 
   return (
     <ChapterSection
@@ -109,10 +161,10 @@ export default function IdentitySection() {
           </dl>
         </div>
 
-        {/* Right column: Interactive numbered architectural ledger of 6 soft skills */}
+        {/* Right column: Interactive numbered architectural ledger of 8 habilidades */}
         <div className="lg:col-span-5 lg:border-l lg:border-studio-border lg:pl-10">
           <div className="font-mono text-xs uppercase tracking-[0.2em] text-crimson-bright font-bold mb-6">
-            06 PILARES DE TRABAJO · HAZ CLIC PARA EVIDENCIA
+            08 HABILIDADES Y ESPECIALIDADES · HAZ CLIC PARA EVIDENCIA
           </div>
 
           <ol className="divide-y divide-studio-border border-y border-studio-border">
@@ -124,7 +176,7 @@ export default function IdentitySection() {
                     type="button"
                     onClick={() => setActiveSkillIndex(skill.index)}
                     aria-expanded={isExpanded}
-                    className="w-full py-4 flex items-baseline gap-4 text-left group cursor-pointer"
+                    className="w-full py-3.5 flex items-baseline gap-4 text-left group cursor-pointer"
                   >
                     <span className="font-mono text-xs text-crimson-bright font-bold tabular-nums shrink-0">
                       {skill.index}
@@ -151,6 +203,58 @@ export default function IdentitySection() {
               );
             })}
           </ol>
+        </div>
+      </div>
+
+      {/* Open-canvas interactive workflow explaining Gemini AI usage & Code Video Generation */}
+      <div className="mt-14 pt-10 border-t border-studio-border space-y-6">
+        <div className="flex flex-col md:flex-row md:items-end justify-between gap-4">
+          <div>
+            <div className="font-mono text-xs uppercase tracking-[0.2em] text-telemetry font-bold">
+              FLUJO DE INGENIERÍA · IA + VIDEO PROGRAMÁTICO
+            </div>
+            <h3 className="mt-1 font-display text-2xl sm:text-3xl font-extrabold uppercase tracking-tight text-white">
+              Cómo uso IA Gemini y genero videos con código
+            </h3>
+          </div>
+          <a
+            href="#tecnologias"
+            className="font-mono text-xs uppercase tracking-[0.16em] text-crimson-bright hover:text-telemetry transition-colors"
+          >
+            Probar las 27 demos en vivo →
+          </a>
+        </div>
+
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
+          <div className="lg:col-span-7 flex flex-wrap gap-2">
+            {AI_VIDEO_PIPELINE.map((item, idx) => {
+              const isSelected = idx === activePipelineIdx;
+              return (
+                <button
+                  key={item.step}
+                  type="button"
+                  aria-pressed={isSelected}
+                  onClick={() => setActivePipelineIdx(idx)}
+                  className={`px-3.5 py-2.5 text-left font-mono text-xs border transition-colors cursor-pointer ${
+                    isSelected
+                      ? 'bg-crimson-bright border-crimson-bright text-white font-bold'
+                      : 'bg-studio-surface/60 border-studio-border text-studio-text hover:border-telemetry hover:text-telemetry'
+                  }`}
+                >
+                  {item.step}
+                </button>
+              );
+            })}
+          </div>
+
+          <div className="lg:col-span-5 lg:border-l lg:border-studio-border lg:pl-6 space-y-2">
+            <div className="font-mono text-[11px] uppercase tracking-[0.18em] text-telemetry">
+              {activePipeline.tag} · {activePipeline.tool}
+            </div>
+            <p className="text-sm sm:text-base text-studio-text leading-relaxed">
+              {activePipeline.summary}
+            </p>
+          </div>
         </div>
       </div>
     </ChapterSection>

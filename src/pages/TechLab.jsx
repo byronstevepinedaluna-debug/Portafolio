@@ -14,6 +14,14 @@ const TARGET_LABELS = {
   portafolio: { name: 'Este Portafolio', href: '#inicio' },
 };
 
+const CORE_AI_VIDEO_SLUGS = new Set([
+  'gemini-ai',
+  'remotion',
+  'ffmpeg',
+  'edge-tts',
+  'whisper-sync',
+]);
+
 export default function TechLab({ onSelectProjectTech }) {
   const [activeCategory, setActiveCategory] = useState('lenguajes');
   const [activeSlug, setActiveSlug] = useState('java');
@@ -34,7 +42,7 @@ export default function TechLab({ onSelectProjectTech }) {
     if (matrixScope === 'all') return TECH_ITEMS;
     if (matrixScope === 'category') return categoryItems;
     return TECH_ITEMS.filter(
-      (item) => item.category === 'lenguajes' || item.slug === 'gemini-ai'
+      (item) => item.category === 'lenguajes' || CORE_AI_VIDEO_SLUGS.has(item.slug)
     );
   }, [matrixScope, categoryItems]);
 
@@ -56,7 +64,7 @@ export default function TechLab({ onSelectProjectTech }) {
       index="03"
       kicker="LABORATORIO DE TECNOLOGÍAS"
       title="LENGUAJES, IA Y HERRAMIENTAS EN VIVO"
-      subtitle="Sin barras de porcentaje ni cajas repetidas: selecciona cualquiera de mis 5 lenguajes o 19 herramientas (incluyendo Gemini IA) para reproducir su explicación en Remotion y explorar cómo se conectan entre sí."
+      subtitle="Sin barras de porcentaje ni cajas repetidas: selecciona cualquiera de mis 5 lenguajes o 22 herramientas (incluyendo Gemini IA, Remotion, FFmpeg, Edge-TTS y Whisper Sync) para reproducir su explicación en código y explorar cómo se conectan entre sí."
       polarity="dark"
     >
       {/* Category horizontal WAI-ARIA tablist */}
@@ -220,7 +228,7 @@ export default function TechLab({ onSelectProjectTech }) {
 
           <div className="flex flex-wrap gap-2">
             {[
-              { id: 'core', label: 'Lenguajes + Gemini IA (6)' },
+              { id: 'core', label: 'Lenguajes + IA & Video (10)' },
               { id: 'category', label: 'Categoría activa' },
               { id: 'all', label: `Matriz completa (${TECH_ITEMS.length})` },
             ].map((option) => (

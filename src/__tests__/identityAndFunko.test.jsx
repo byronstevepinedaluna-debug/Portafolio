@@ -19,12 +19,23 @@ describe('Open-canvas Identity & interactive Profesor Funko guide', () => {
       'Resolución de Problemas',
       'Aprendizaje Rápido',
       'Proactividad',
+      'Ingeniería con IA (Gemini)',
+      'Producción de Video en Código',
     ]) {
       expect(screen.getByText(skill)).toBeInTheDocument();
     }
 
     fireEvent.click(screen.getByRole('button', { name: /Aprendizaje Rápido/i }));
-    expect(screen.getByText(/24 videos técnicos programáticos/i)).toBeInTheDocument();
+    expect(screen.getByText(/27 videos técnicos programáticos/i)).toBeInTheDocument();
+
+    fireEvent.click(screen.getByRole('button', { name: /Ingeniería con IA \(Gemini\)/i }));
+    expect(screen.getByText(/salidas JSON deterministas/i)).toBeInTheDocument();
+
+    expect(
+      screen.getByRole('heading', { name: /Cómo uso IA Gemini y genero videos con código/i })
+    ).toBeInTheDocument();
+    fireEvent.click(screen.getByRole('button', { name: /03 · Masterización FFmpeg/i }));
+    expect(screen.getByText(/silenceremove calibrado a 0\.32s/i)).toBeInTheDocument();
   });
 
   it('adapts ProfesorFunkoAvatar pose, polarity, aria-expanded, and quick jump links', () => {

@@ -17,6 +17,7 @@ describe('Architectural Blueprint Hero and Diagonal Portrait', () => {
     expect(screen.getByText(/FULL STACK & CÓDIGO EN VIDEO/i)).toBeInTheDocument();
     expect(screen.getByRole('link', { name: /Explorar Proyectos/i })).toHaveAttribute('href', '#proyectos');
     expect(screen.getByText(/03 \/ LENGUAJES Y HERRAMIENTAS/i)).toBeInTheDocument();
+    expect(screen.getByRole('link', { name: /Abrir 27 videos técnicos/i })).toHaveAttribute('href', '#tecnologias');
   });
 
   it('mounts HeroVideoStage with WebP poster, persistent controls after pause, and mute toggle', async () => {

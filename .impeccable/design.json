@@ -40,7 +40,7 @@
   "media": {
     "heroVideo": "public/videos/presentacion-byron.mp4",
     "heroPoster": "public/videos/presentacion-poster.webp",
-    "techAudioCount": 24,
+    "techAudioCount": 27,
     "projectsCount": 7
   }
 }

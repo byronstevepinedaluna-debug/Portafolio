@@ -7,17 +7,17 @@ import techAudioTimestamps from '../data/techAudioTimestamps.json';
 
 const rootDir = path.resolve(import.meta.dirname, '../..');
 
-describe('Tech stack knowledge base, Gemini IA & Edge-TTS audio parity', () => {
-  it('defines 5 languages and 19 tools (including Gemini IA) with connection matrix metadata', () => {
+describe('Tech stack knowledge base, Gemini IA, video pipeline & Edge-TTS audio parity', () => {
+  it('defines 5 languages and 22 tools (including Gemini IA + FFmpeg + Edge-TTS + Whisper Sync)', () => {
     expect(TECH_CATEGORIES.length).toBe(5);
     const langs = TECH_ITEMS.filter((item) => item.category === 'lenguajes');
     const tools = TECH_ITEMS.filter((item) => item.category !== 'lenguajes');
     expect(langs).toHaveLength(5);
-    expect(tools).toHaveLength(19);
+    expect(tools).toHaveLength(22);
 
-    const gemini = TECH_ITEMS.find((item) => item.slug === 'gemini-ai');
-    expect(gemini).toBeDefined();
-    expect(gemini.name).toMatch(/Gemini/i);
+    for (const requiredSlug of ['gemini-ai', 'remotion', 'ffmpeg', 'edge-tts', 'whisper-sync']) {
+      expect(TECH_ITEMS.find((item) => item.slug === requiredSlug), `Missing ${requiredSlug}`).toBeDefined();
+    }
 
     const allSlugs = new Set(TECH_ITEMS.map((item) => item.slug));
     const projectById = new Map(PROJECTS.map((p) => [p.id, p]));
