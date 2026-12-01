@@ -98,7 +98,7 @@ const AI_VIDEO_PIPELINE = [
   },
 ];
 
-export default function IdentitySection() {
+export default function IdentitySection({ onNavigate }) {
   const [activeSkillIndex, setActiveSkillIndex] = useState('01');
   const [activePipelineIdx, setActivePipelineIdx] = useState(0);
   const activePipeline = AI_VIDEO_PIPELINE[activePipelineIdx];
@@ -218,6 +218,12 @@ export default function IdentitySection() {
           </div>
           <a
             href="#tecnologias"
+            onClick={(e) => {
+              if (onNavigate) {
+                e.preventDefault();
+                onNavigate('tecnologias');
+              }
+            }}
             className="font-mono text-xs uppercase tracking-[0.16em] text-crimson-bright hover:text-telemetry transition-colors"
           >
             Probar las 27 demos en vivo →

@@ -6,7 +6,7 @@ export const CHAPTERS = [
     shortLabel: 'INICIO',
     polarity: 'dark',
     funkoPose: 'waving',
-    funkoTip: '¡Hola! Mira mi video de presentación en código arriba.',
+    funkoTip: '¡Hola! Mira mi video en 1.ª persona y avanza por capítulos.',
   },
   {
     id: 'sobre-mi',
@@ -15,7 +15,7 @@ export const CHAPTERS = [
     shortLabel: 'IDENTIDAD',
     polarity: 'dark',
     funkoPose: 'gesture',
-    funkoTip: 'Graduado de Perito en Computación en Kinal, listo para construir.',
+    funkoTip: 'Aquí explico mis pilares de ingeniería, uso de Gemini IA y creación de videos.',
   },
   {
     id: 'tecnologias',
@@ -24,7 +24,7 @@ export const CHAPTERS = [
     shortLabel: 'LAB TECH',
     polarity: 'dark',
     funkoPose: 'idea',
-    funkoTip: 'Elige cualquier lenguaje o herramienta para ver su video explicativo.',
+    funkoTip: 'Explora 27 tecnologías en código vivo y su matriz de conexiones reales.',
   },
   {
     id: 'trayectoria',
@@ -33,7 +33,7 @@ export const CHAPTERS = [
     shortLabel: 'KINAL',
     polarity: 'light',
     funkoPose: 'pointer',
-    funkoTip: 'De Quinto Perito a KinalVR y mi graduación en noviembre de 2026.',
+    funkoTip: 'Mi evolución en Fundación Kinal hasta noviembre de 2026.',
   },
   {
     id: 'proyectos',
@@ -42,7 +42,16 @@ export const CHAPTERS = [
     shortLabel: 'PROYECTOS',
     polarity: 'dark',
     funkoPose: 'clasped',
-    funkoTip: '7 sistemas reales con código abierto y despliegues en producción.',
+    funkoTip: '7 sistemas reales con código abierto y capturas interactivas.',
+  },
+  {
+    id: 'contacto',
+    index: '06',
+    label: 'Contacto',
+    shortLabel: 'CONTACTO',
+    polarity: 'dark',
+    funkoPose: 'waving',
+    funkoTip: 'Copia mis datos o arma tu mensaje directo por WhatsApp y correo en segundos.',
   },
 ];
 

@@ -42,7 +42,7 @@ export default function HeroVideoStage() {
 
       <video
         ref={videoRef}
-        poster="/videos/presentacion-poster.webp"
+        poster="/videos/presentacion-poster-v3.webp"
         preload="metadata"
         playsInline
         controls={hasStarted}
@@ -55,10 +55,10 @@ export default function HeroVideoStage() {
           setHasStarted(false);
           setIsPlaying(false);
         }}
-        aria-label="Video de presentación en código de Byron Pineda por El Profesor Funko Pop"
+        aria-label="Video de presentación de Byron Pineda en primera persona"
         className="w-full h-full object-cover"
       >
-        <source src="/videos/presentacion-byron.mp4" type="video/mp4" />
+        <source src="/videos/presentacion-byron-v3.mp4" type="video/mp4" />
         Tu navegador no soporta video HTML5.
       </video>
 

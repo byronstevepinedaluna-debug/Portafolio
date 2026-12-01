@@ -14,6 +14,16 @@ export function createApp(customDistPath) {
   app.disable('x-powered-by');
   app.set('trust proxy', 1);
 
+  app.use(
+    '/videos',
+    express.static(path.join(distPath, 'videos'), {
+      maxAge: 0,
+      setHeaders: (res) => {
+        res.setHeader('Cache-Control', 'no-cache');
+      },
+    })
+  );
+
   app.use(express.static(distPath, { maxAge: '1d' }));
 
   // Solo redirigir rutas GET de navegación SPA hacia index.html;

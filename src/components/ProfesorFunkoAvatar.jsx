@@ -94,7 +94,8 @@ export default function ProfesorFunkoAvatar({
             </a>
             <span aria-hidden="true">·</span>
             <a
-              href="mailto:byronstevepinedaluna@gmail.com"
+              href="#contacto"
+              onClick={(e) => handleQuickJump(e, 'contacto')}
               className={isLight ? 'text-paper-ink hover:underline' : 'text-white hover:underline'}
             >
               Contactar
