@@ -7,14 +7,19 @@ import techAudioTimestamps from '../data/techAudioTimestamps.json';
 
 const rootDir = path.resolve(import.meta.dirname, '../..');
 
-describe('Tech stack knowledge base and Edge-TTS audio parity', () => {
-  it('defines 5 languages and 18 tools across 5 structured categories with proper Spanish diacritics', () => {
+describe('Tech stack knowledge base, Gemini IA & Edge-TTS audio parity', () => {
+  it('defines 5 languages and 19 tools (including Gemini IA) with connection matrix metadata', () => {
     expect(TECH_CATEGORIES.length).toBe(5);
     const langs = TECH_ITEMS.filter((item) => item.category === 'lenguajes');
     const tools = TECH_ITEMS.filter((item) => item.category !== 'lenguajes');
     expect(langs).toHaveLength(5);
-    expect(tools).toHaveLength(18);
+    expect(tools).toHaveLength(19);
 
+    const gemini = TECH_ITEMS.find((item) => item.slug === 'gemini-ai');
+    expect(gemini).toBeDefined();
+    expect(gemini.name).toMatch(/Gemini/i);
+
+    const allSlugs = new Set(TECH_ITEMS.map((item) => item.slug));
     const projectById = new Map(PROJECTS.map((p) => [p.id, p]));
     const internalTargets = new Set(['portafolio', 'trayectoria']);
 
@@ -24,9 +29,14 @@ describe('Tech stack knowledge base and Edge-TTS audio parity', () => {
       expect(item.whatItIsFor.length).toBeGreaterThan(20);
       expect(item.whenToUse.length).toBeGreaterThan(20);
       expect(item.spokenScript.length).toBeGreaterThan(30);
+      expect(item.connectsWith?.length).toBeGreaterThanOrEqual(2);
+      expect(item.whatCanBeBuilt?.length).toBeGreaterThan(15);
       expect(item.relatedProjectIds.length).toBeGreaterThanOrEqual(1);
 
-      // Check bidirectional TechLab <-> Projects consistency
+      for (const connSlug of item.connectsWith) {
+        expect(allSlugs.has(connSlug), `${item.slug} connectsWith unknown ${connSlug}`).toBe(true);
+      }
+
       for (const relId of item.relatedProjectIds) {
         if (internalTargets.has(relId)) continue;
         const proj = projectById.get(relId);
@@ -38,7 +48,6 @@ describe('Tech stack knowledge base and Edge-TTS audio parity', () => {
       }
     }
 
-    // Spot check restored Spanish diacritics
     expect(TECH_ITEMS[0].spokenScript).toMatch(/Úsalo|programación|módulos/i);
   });
 

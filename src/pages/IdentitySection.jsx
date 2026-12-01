@@ -39,7 +39,7 @@ const SOFT_SKILLS = [
     index: '05',
     name: 'Aprendizaje Rápido',
     detail: 'Adopción ágil de nuevos frameworks como WebXR, Odoo ERP y Remotion.',
-    example: 'Implementación de 23 videos técnicos programáticos en código React.',
+    example: 'Implementación de 24 videos técnicos programáticos en código React.',
   },
   {
     index: '06',

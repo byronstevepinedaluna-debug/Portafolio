@@ -21,8 +21,8 @@ describe('End-to-end App chapter integration and Express 5 routing', () => {
     expect(screen.getAllByTestId('project-entry')).toHaveLength(7);
 
     // Trigger Python -> MotoGarage link from TechLab into Projects
-    fireEvent.click(screen.getByRole('button', { name: /^Python$/i }));
-    fireEvent.click(screen.getByRole('link', { name: /MotoGarage/i }));
+    fireEvent.click(screen.getAllByRole('button', { name: /^Python$/i })[0]);
+    fireEvent.click(screen.getAllByRole('link', { name: /MotoGarage/i })[0]);
 
     expect(screen.getByRole('button', { name: /Filtro Stack: python/i })).toBeInTheDocument();
     expect(screen.getAllByTestId('project-entry')).toHaveLength(1);

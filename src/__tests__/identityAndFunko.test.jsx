@@ -24,7 +24,7 @@ describe('Open-canvas Identity & interactive Profesor Funko guide', () => {
     }
 
     fireEvent.click(screen.getByRole('button', { name: /Aprendizaje Rápido/i }));
-    expect(screen.getByText(/23 videos técnicos programáticos/i)).toBeInTheDocument();
+    expect(screen.getByText(/24 videos técnicos programáticos/i)).toBeInTheDocument();
   });
 
   it('adapts ProfesorFunkoAvatar pose, polarity, aria-expanded, and quick jump links', () => {
