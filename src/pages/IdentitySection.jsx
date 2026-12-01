@@ -1,4 +1,3 @@
-import React from 'react';
 import { motion } from 'framer-motion';
 import ChapterSection from '../components/ChapterSection';
 import { usePrefersReducedMotion } from '../hooks/usePrefersReducedMotion';

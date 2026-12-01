@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import { useState } from 'react';
 import { motion } from 'framer-motion';
 import { FaTimes, FaCommentDots } from 'react-icons/fa';
 import { getChapterById } from '../data/chapters';

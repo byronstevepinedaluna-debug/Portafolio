@@ -1,10 +1,7 @@
-import React, { Suspense, lazy } from 'react';
-import TechExplainerComposition from '../remotion/TechExplainerComposition';
+import { Suspense, lazy } from 'react';
 import { usePrefersReducedMotion } from '../hooks/usePrefersReducedMotion';
 
-const LazyRemotionPlayer = lazy(() =>
-  import('@remotion/player').then((mod) => ({ default: mod.Player }))
-);
+const LazyRemotionStage = lazy(() => import('./RemotionTechStage'));
 
 export default function TechVideoPlayer({ item, timestampEntry }) {
   const prefersReducedMotion = usePrefersReducedMotion();
@@ -37,18 +34,10 @@ export default function TechVideoPlayer({ item, timestampEntry }) {
               </div>
             }
           >
-            <LazyRemotionPlayer
-              component={TechExplainerComposition}
-              inputProps={{ item, words }}
+            <LazyRemotionStage
+              item={item}
+              words={words}
               durationInFrames={durationInFrames}
-              compositionWidth={1280}
-              compositionHeight={720}
-              fps={30}
-              controls
-              showVolumeControls
-              loop={false}
-              acknowledgeRemotionLicense
-              style={{ width: '100%', height: '100%' }}
             />
           </Suspense>
         </div>

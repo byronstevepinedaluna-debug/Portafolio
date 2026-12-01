@@ -19,7 +19,7 @@ describe('Architectural Blueprint Hero and Diagonal Portrait', () => {
     expect(screen.getByText(/03 \/ LENGUAJES Y HERRAMIENTAS/i)).toBeInTheDocument();
   });
 
-  it('mounts HeroVideoStage pointing to the 16:9 Remotion MP4 and poster with Spanish controls', () => {
+  it('mounts HeroVideoStage pointing to the 16:9 Remotion MP4 and poster with Spanish controls', async () => {
     const playMock = vi.spyOn(HTMLMediaElement.prototype, 'play').mockImplementation(() => Promise.resolve());
     const pauseMock = vi.spyOn(HTMLMediaElement.prototype, 'pause').mockImplementation(() => {});
 

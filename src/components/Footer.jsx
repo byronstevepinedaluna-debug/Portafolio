@@ -1,4 +1,3 @@
-import React from 'react';
 import { FaGithub, FaLinkedin, FaEnvelope, FaPhoneAlt, FaBriefcase } from 'react-icons/fa';
 import { CHAPTERS } from '../data/chapters';
 

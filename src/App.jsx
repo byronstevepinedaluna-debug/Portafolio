@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import { useState } from 'react';
 import { MotionConfig } from 'framer-motion';
 import { CHAPTERS } from './data/chapters';
 import { useActiveChapter } from './hooks/useActiveChapter';

@@ -1,19 +1,19 @@
-import kinalVr1 from '../assets/KinalVr/Captura de pantalla 2026-06-07 154516.png';
-import kinalVr2 from '../assets/KinalVr/Captura de pantalla 2026-06-07 154546.png';
-import kinalVr3 from '../assets/KinalVr/Captura de pantalla 2026-06-07 154551.png';
-import kinalVr4 from '../assets/KinalVr/Captura de pantalla 2026-06-07 154605.png';
+import kinalVr1 from '../assets/KinalVr/Captura de pantalla 2026-06-07 154516.webp';
+import kinalVr2 from '../assets/KinalVr/Captura de pantalla 2026-06-07 154546.webp';
+import kinalVr3 from '../assets/KinalVr/Captura de pantalla 2026-06-07 154551.webp';
+import kinalVr4 from '../assets/KinalVr/Captura de pantalla 2026-06-07 154605.webp';
 
 import motoDash from '../assets/MotoGarage/Captura_motogarage_dashboard.png';
 import motoServicios from '../assets/MotoGarage/Captura_motogarage_motos_servicios.png';
 import motoDetalle from '../assets/MotoGarage/Captura_motogarage_orden_detalle.png';
 
-import gastro1 from '../assets/GastroFlow/Captura de pantalla 2026-06-07 153001.png';
+import gastro1 from '../assets/GastroFlow/Captura de pantalla 2026-06-07 153001.webp';
 import gastro2 from '../assets/GastroFlow/Captura de pantalla 2026-06-07 153044.png';
 import gastro3 from '../assets/GastroFlow/Captura de pantalla 2026-06-07 153056.png';
 
-import nexus1 from '../assets/Nexusbank/Captura de pantalla 2026-06-07 153228.png';
-import nexus2 from '../assets/Nexusbank/Captura de pantalla 2026-06-07 153259.png';
-import nexus3 from '../assets/Nexusbank/Captura de pantalla 2026-06-07 153310.png';
+import nexus1 from '../assets/Nexusbank/Captura de pantalla 2026-06-07 153228.webp';
+import nexus2 from '../assets/Nexusbank/Captura de pantalla 2026-06-07 153259.webp';
+import nexus3 from '../assets/Nexusbank/Captura de pantalla 2026-06-07 153310.webp';
 
 import blood1 from '../assets/blolink/Captura de pantalla 2026-06-07 154123.png';
 import blood2 from '../assets/blolink/Captura de pantalla 2026-06-07 154146.png';
@@ -24,9 +24,9 @@ import expo1 from '../assets/Proyecto ExpoKinal/Captura de pantalla 2026-06-07 1
 import expo2 from '../assets/Proyecto ExpoKinal/Captura de pantalla 2026-06-07 152739.png';
 import expo3 from '../assets/Proyecto ExpoKinal/Captura de pantalla 2026-06-07 152814.png';
 
-import shoe1 from '../assets/SHOESKI/Foto1.png';
+import shoe1 from '../assets/SHOESKI/Foto1.webp';
 import shoe2 from '../assets/SHOESKI/Captura de pantalla 2026-06-07 152529.png';
-import shoe3 from '../assets/SHOESKI/Captura de pantalla 2026-06-07 152554.png';
+import shoe3 from '../assets/SHOESKI/Captura de pantalla 2026-06-07 152554.webp';
 import shoe4 from '../assets/SHOESKI/Captura de pantalla 2026-06-07 152610.png';
 
 export const PROJECTS = [

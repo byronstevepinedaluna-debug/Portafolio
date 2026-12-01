@@ -1,4 +1,3 @@
-import React from 'react';
 import dukeImg from '../assets/duke.png';
 import { usePrefersReducedMotion } from '../hooks/usePrefersReducedMotion';
 
