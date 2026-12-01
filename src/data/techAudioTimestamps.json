@@ -1,0 +1,4076 @@
+{
+  "java": {
+    "provider": "edge-tts",
+    "voice": "es-MX-JorgeNeural",
+    "duration": 13.535,
+    "durationInFrames": 421,
+    "words": [
+      {
+        "word": "Java",
+        "start": 0.0,
+        "end": 0.27
+      },
+      {
+        "word": "sirve",
+        "start": 0.27,
+        "end": 0.61
+      },
+      {
+        "word": "para",
+        "start": 0.61,
+        "end": 0.88
+      },
+      {
+        "word": "construir",
+        "start": 0.88,
+        "end": 1.49
+      },
+      {
+        "word": "software",
+        "start": 1.49,
+        "end": 2.03
+      },
+      {
+        "word": "empresarial",
+        "start": 2.03,
+        "end": 2.77
+      },
+      {
+        "word": "robusto",
+        "start": 2.77,
+        "end": 3.25
+      },
+      {
+        "word": "con",
+        "start": 3.25,
+        "end": 3.45
+      },
+      {
+        "word": "tipado",
+        "start": 3.45,
+        "end": 3.86
+      },
+      {
+        "word": "estricto.",
+        "start": 3.86,
+        "end": 4.47
+      },
+      {
+        "word": "Usalo",
+        "start": 4.47,
+        "end": 4.8
+      },
+      {
+        "word": "en",
+        "start": 4.8,
+        "end": 4.94
+      },
+      {
+        "word": "sistemas",
+        "start": 4.94,
+        "end": 5.48
+      },
+      {
+        "word": "complejos",
+        "start": 5.48,
+        "end": 6.09
+      },
+      {
+        "word": "y",
+        "start": 6.09,
+        "end": 6.19
+      },
+      {
+        "word": "servicios",
+        "start": 6.19,
+        "end": 6.8
+      },
+      {
+        "word": "de",
+        "start": 6.8,
+        "end": 6.94
+      },
+      {
+        "word": "larga",
+        "start": 6.94,
+        "end": 7.27
+      },
+      {
+        "word": "vida.",
+        "start": 7.27,
+        "end": 7.61
+      },
+      {
+        "word": "Byron",
+        "start": 7.61,
+        "end": 7.95
+      },
+      {
+        "word": "lo",
+        "start": 7.95,
+        "end": 8.09
+      },
+      {
+        "word": "domina",
+        "start": 8.09,
+        "end": 8.49
+      },
+      {
+        "word": "en",
+        "start": 8.49,
+        "end": 8.63
+      },
+      {
+        "word": "programacion",
+        "start": 8.63,
+        "end": 9.44
+      },
+      {
+        "word": "orientada",
+        "start": 9.44,
+        "end": 10.05
+      },
+      {
+        "word": "a",
+        "start": 10.05,
+        "end": 10.15
+      },
+      {
+        "word": "objetos,",
+        "start": 10.15,
+        "end": 10.69
+      },
+      {
+        "word": "JavaFX",
+        "start": 10.69,
+        "end": 11.1
+      },
+      {
+        "word": "de",
+        "start": 11.1,
+        "end": 11.23
+      },
+      {
+        "word": "escritorio",
+        "start": 11.23,
+        "end": 11.91
+      },
+      {
+        "word": "y",
+        "start": 11.91,
+        "end": 12.01
+      },
+      {
+        "word": "modulos",
+        "start": 12.01,
+        "end": 12.48
+      },
+      {
+        "word": "web",
+        "start": 12.48,
+        "end": 12.68
+      },
+      {
+        "word": "empresariales.",
+        "start": 12.68,
+        "end": 13.53
+      }
+    ]
+  },
+  "javascript": {
+    "provider": "edge-tts",
+    "voice": "es-MX-JorgeNeural",
+    "duration": 12.373,
+    "durationInFrames": 386,
+    "words": [
+      {
+        "word": "JavaScript",
+        "start": 0.0,
+        "end": 0.68
+      },
+      {
+        "word": "impulsa",
+        "start": 0.68,
+        "end": 1.16
+      },
+      {
+        "word": "tanto",
+        "start": 1.16,
+        "end": 1.5
+      },
+      {
+        "word": "la",
+        "start": 1.5,
+        "end": 1.64
+      },
+      {
+        "word": "interfaz",
+        "start": 1.64,
+        "end": 2.19
+      },
+      {
+        "word": "interactiva",
+        "start": 2.19,
+        "end": 2.94
+      },
+      {
+        "word": "en",
+        "start": 2.94,
+        "end": 3.08
+      },
+      {
+        "word": "el",
+        "start": 3.08,
+        "end": 3.21
+      },
+      {
+        "word": "navegador",
+        "start": 3.21,
+        "end": 3.83
+      },
+      {
+        "word": "como",
+        "start": 3.83,
+        "end": 4.1
+      },
+      {
+        "word": "el",
+        "start": 4.1,
+        "end": 4.24
+      },
+      {
+        "word": "servidor",
+        "start": 4.24,
+        "end": 4.79
+      },
+      {
+        "word": "con",
+        "start": 4.79,
+        "end": 4.99
+      },
+      {
+        "word": "Node.",
+        "start": 4.99,
+        "end": 5.33
+      },
+      {
+        "word": "Úsalo",
+        "start": 5.33,
+        "end": 5.67
+      },
+      {
+        "word": "en",
+        "start": 5.67,
+        "end": 5.81
+      },
+      {
+        "word": "aplicaciones",
+        "start": 5.81,
+        "end": 6.63
+      },
+      {
+        "word": "web",
+        "start": 6.63,
+        "end": 6.84
+      },
+      {
+        "word": "modernas",
+        "start": 6.84,
+        "end": 7.38
+      },
+      {
+        "word": "y",
+        "start": 7.38,
+        "end": 7.48
+      },
+      {
+        "word": "tiempo",
+        "start": 7.48,
+        "end": 7.89
+      },
+      {
+        "word": "real.",
+        "start": 7.89,
+        "end": 8.23
+      },
+      {
+        "word": "Byron",
+        "start": 8.23,
+        "end": 8.58
+      },
+      {
+        "word": "lo",
+        "start": 8.58,
+        "end": 8.71
+      },
+      {
+        "word": "aplica",
+        "start": 8.71,
+        "end": 9.12
+      },
+      {
+        "word": "Full",
+        "start": 9.12,
+        "end": 9.4
+      },
+      {
+        "word": "Stack",
+        "start": 9.4,
+        "end": 9.74
+      },
+      {
+        "word": "desde",
+        "start": 9.74,
+        "end": 10.08
+      },
+      {
+        "word": "React",
+        "start": 10.08,
+        "end": 10.42
+      },
+      {
+        "word": "y",
+        "start": 10.42,
+        "end": 10.52
+      },
+      {
+        "word": "WebXR",
+        "start": 10.52,
+        "end": 10.86
+      },
+      {
+        "word": "hasta",
+        "start": 10.86,
+        "end": 11.21
+      },
+      {
+        "word": "APIs",
+        "start": 11.21,
+        "end": 11.48
+      },
+      {
+        "word": "REST",
+        "start": 11.48,
+        "end": 11.75
+      },
+      {
+        "word": "en",
+        "start": 11.75,
+        "end": 11.89
+      },
+      {
+        "word": "Express.",
+        "start": 11.89,
+        "end": 12.37
+      }
+    ]
+  },
+  "python": {
+    "provider": "edge-tts",
+    "voice": "es-MX-JorgeNeural",
+    "duration": 14.13,
+    "durationInFrames": 439,
+    "words": [
+      {
+        "word": "Python",
+        "start": 0.0,
+        "end": 0.42
+      },
+      {
+        "word": "destaca",
+        "start": 0.42,
+        "end": 0.91
+      },
+      {
+        "word": "por",
+        "start": 0.91,
+        "end": 1.12
+      },
+      {
+        "word": "su",
+        "start": 1.12,
+        "end": 1.26
+      },
+      {
+        "word": "sintaxis",
+        "start": 1.26,
+        "end": 1.82
+      },
+      {
+        "word": "clara,",
+        "start": 1.82,
+        "end": 2.24
+      },
+      {
+        "word": "automatizacion",
+        "start": 2.24,
+        "end": 3.22
+      },
+      {
+        "word": "y",
+        "start": 3.22,
+        "end": 3.32
+      },
+      {
+        "word": "desarrollo",
+        "start": 3.32,
+        "end": 4.02
+      },
+      {
+        "word": "de",
+        "start": 4.02,
+        "end": 4.16
+      },
+      {
+        "word": "modulos",
+        "start": 4.16,
+        "end": 4.65
+      },
+      {
+        "word": "empresariales.",
+        "start": 4.65,
+        "end": 5.63
+      },
+      {
+        "word": "Usalo",
+        "start": 5.63,
+        "end": 5.98
+      },
+      {
+        "word": "para",
+        "start": 5.98,
+        "end": 6.26
+      },
+      {
+        "word": "acelerar",
+        "start": 6.26,
+        "end": 6.82
+      },
+      {
+        "word": "entregas",
+        "start": 6.82,
+        "end": 7.37
+      },
+      {
+        "word": "en",
+        "start": 7.37,
+        "end": 7.51
+      },
+      {
+        "word": "ERP,",
+        "start": 7.51,
+        "end": 7.79
+      },
+      {
+        "word": "backend",
+        "start": 7.79,
+        "end": 8.28
+      },
+      {
+        "word": "o",
+        "start": 8.28,
+        "end": 8.38
+      },
+      {
+        "word": "pipelines",
+        "start": 8.38,
+        "end": 9.01
+      },
+      {
+        "word": "de",
+        "start": 9.01,
+        "end": 9.15
+      },
+      {
+        "word": "datos.",
+        "start": 9.15,
+        "end": 9.57
+      },
+      {
+        "word": "Byron",
+        "start": 9.57,
+        "end": 9.92
+      },
+      {
+        "word": "lo",
+        "start": 9.92,
+        "end": 10.06
+      },
+      {
+        "word": "utiliza",
+        "start": 10.06,
+        "end": 10.55
+      },
+      {
+        "word": "en",
+        "start": 10.55,
+        "end": 10.69
+      },
+      {
+        "word": "Odoo",
+        "start": 10.69,
+        "end": 10.97
+      },
+      {
+        "word": "para",
+        "start": 10.97,
+        "end": 11.25
+      },
+      {
+        "word": "MotoGarage",
+        "start": 11.25,
+        "end": 11.95
+      },
+      {
+        "word": "y",
+        "start": 11.95,
+        "end": 12.05
+      },
+      {
+        "word": "en",
+        "start": 12.05,
+        "end": 12.19
+      },
+      {
+        "word": "herramientas",
+        "start": 12.19,
+        "end": 13.03
+      },
+      {
+        "word": "de",
+        "start": 13.03,
+        "end": 13.17
+      },
+      {
+        "word": "automatizacion.",
+        "start": 13.17,
+        "end": 14.13
+      }
+    ]
+  },
+  "sql": {
+    "provider": "edge-tts",
+    "voice": "es-MX-JorgeNeural",
+    "duration": 14.307,
+    "durationInFrames": 444,
+    "words": [
+      {
+        "word": "SQL",
+        "start": 0.0,
+        "end": 0.21
+      },
+      {
+        "word": "permite",
+        "start": 0.21,
+        "end": 0.69
+      },
+      {
+        "word": "modelar",
+        "start": 0.69,
+        "end": 1.17
+      },
+      {
+        "word": "datos",
+        "start": 1.17,
+        "end": 1.52
+      },
+      {
+        "word": "relacionales",
+        "start": 1.52,
+        "end": 2.35
+      },
+      {
+        "word": "con",
+        "start": 2.35,
+        "end": 2.56
+      },
+      {
+        "word": "precision",
+        "start": 2.56,
+        "end": 3.18
+      },
+      {
+        "word": "y",
+        "start": 3.18,
+        "end": 3.28
+      },
+      {
+        "word": "transacciones",
+        "start": 3.28,
+        "end": 4.18
+      },
+      {
+        "word": "seguras.",
+        "start": 4.18,
+        "end": 4.73
+      },
+      {
+        "word": "Usalo",
+        "start": 4.73,
+        "end": 5.08
+      },
+      {
+        "word": "cuando",
+        "start": 5.08,
+        "end": 5.49
+      },
+      {
+        "word": "la",
+        "start": 5.49,
+        "end": 5.63
+      },
+      {
+        "word": "consistencia",
+        "start": 5.63,
+        "end": 6.46
+      },
+      {
+        "word": "financiera",
+        "start": 6.46,
+        "end": 7.15
+      },
+      {
+        "word": "o",
+        "start": 7.15,
+        "end": 7.25
+      },
+      {
+        "word": "operativa",
+        "start": 7.25,
+        "end": 7.87
+      },
+      {
+        "word": "es",
+        "start": 7.87,
+        "end": 8.01
+      },
+      {
+        "word": "critica.",
+        "start": 8.01,
+        "end": 8.56
+      },
+      {
+        "word": "Byron",
+        "start": 8.56,
+        "end": 8.91
+      },
+      {
+        "word": "implementa",
+        "start": 8.91,
+        "end": 9.6
+      },
+      {
+        "word": "joins,",
+        "start": 9.6,
+        "end": 10.01
+      },
+      {
+        "word": "llaves",
+        "start": 10.01,
+        "end": 10.43
+      },
+      {
+        "word": "foraneas",
+        "start": 10.43,
+        "end": 10.98
+      },
+      {
+        "word": "y",
+        "start": 10.98,
+        "end": 11.08
+      },
+      {
+        "word": "operaciones",
+        "start": 11.08,
+        "end": 11.84
+      },
+      {
+        "word": "ACID",
+        "start": 11.84,
+        "end": 12.12
+      },
+      {
+        "word": "en",
+        "start": 12.12,
+        "end": 12.26
+      },
+      {
+        "word": "NexusBank",
+        "start": 12.26,
+        "end": 12.88
+      },
+      {
+        "word": "y",
+        "start": 12.88,
+        "end": 12.98
+      },
+      {
+        "word": "sistemas",
+        "start": 12.98,
+        "end": 13.53
+      },
+      {
+        "word": "de",
+        "start": 13.53,
+        "end": 13.67
+      },
+      {
+        "word": "escritorio.",
+        "start": 13.67,
+        "end": 14.31
+      }
+    ]
+  },
+  "html-css": {
+    "provider": "edge-tts",
+    "voice": "es-MX-JorgeNeural",
+    "duration": 14.986,
+    "durationInFrames": 465,
+    "words": [
+      {
+        "word": "HTML5",
+        "start": 0.0,
+        "end": 0.38
+      },
+      {
+        "word": "y",
+        "start": 0.38,
+        "end": 0.48
+      },
+      {
+        "word": "CSS3",
+        "start": 0.48,
+        "end": 0.78
+      },
+      {
+        "word": "son",
+        "start": 0.78,
+        "end": 1.01
+      },
+      {
+        "word": "los",
+        "start": 1.01,
+        "end": 1.24
+      },
+      {
+        "word": "cimientos",
+        "start": 1.24,
+        "end": 1.93
+      },
+      {
+        "word": "de",
+        "start": 1.93,
+        "end": 2.08
+      },
+      {
+        "word": "toda",
+        "start": 2.08,
+        "end": 2.38
+      },
+      {
+        "word": "web",
+        "start": 2.38,
+        "end": 2.61
+      },
+      {
+        "word": "rapida",
+        "start": 2.61,
+        "end": 3.07
+      },
+      {
+        "word": "y",
+        "start": 3.07,
+        "end": 3.17
+      },
+      {
+        "word": "accesible.",
+        "start": 3.17,
+        "end": 3.93
+      },
+      {
+        "word": "Usalos",
+        "start": 3.93,
+        "end": 4.38
+      },
+      {
+        "word": "para",
+        "start": 4.38,
+        "end": 4.69
+      },
+      {
+        "word": "estructurar",
+        "start": 4.69,
+        "end": 5.52
+      },
+      {
+        "word": "el",
+        "start": 5.52,
+        "end": 5.68
+      },
+      {
+        "word": "documento",
+        "start": 5.68,
+        "end": 6.36
+      },
+      {
+        "word": "con",
+        "start": 6.36,
+        "end": 6.59
+      },
+      {
+        "word": "semantica",
+        "start": 6.59,
+        "end": 7.27
+      },
+      {
+        "word": "y",
+        "start": 7.27,
+        "end": 7.37
+      },
+      {
+        "word": "controlar",
+        "start": 7.37,
+        "end": 8.06
+      },
+      {
+        "word": "Grid,",
+        "start": 8.06,
+        "end": 8.44
+      },
+      {
+        "word": "Flexbox",
+        "start": 8.44,
+        "end": 8.97
+      },
+      {
+        "word": "y",
+        "start": 8.97,
+        "end": 9.07
+      },
+      {
+        "word": "transiciones",
+        "start": 9.07,
+        "end": 9.98
+      },
+      {
+        "word": "nativas.",
+        "start": 9.98,
+        "end": 10.59
+      },
+      {
+        "word": "Byron",
+        "start": 10.59,
+        "end": 10.97
+      },
+      {
+        "word": "cuida",
+        "start": 10.97,
+        "end": 11.35
+      },
+      {
+        "word": "cada",
+        "start": 11.35,
+        "end": 11.66
+      },
+      {
+        "word": "detalle",
+        "start": 11.66,
+        "end": 12.19
+      },
+      {
+        "word": "visual",
+        "start": 12.19,
+        "end": 12.65
+      },
+      {
+        "word": "desde",
+        "start": 12.65,
+        "end": 13.03
+      },
+      {
+        "word": "SHOESKI",
+        "start": 13.03,
+        "end": 13.56
+      },
+      {
+        "word": "hasta",
+        "start": 13.56,
+        "end": 13.94
+      },
+      {
+        "word": "este",
+        "start": 13.94,
+        "end": 14.24
+      },
+      {
+        "word": "portafolio.",
+        "start": 14.24,
+        "end": 14.99
+      }
+    ]
+  },
+  "react": {
+    "provider": "edge-tts",
+    "voice": "es-MX-JorgeNeural",
+    "duration": 14.455,
+    "durationInFrames": 449,
+    "words": [
+      {
+        "word": "React",
+        "start": 0.0,
+        "end": 0.38
+      },
+      {
+        "word": "junto",
+        "start": 0.38,
+        "end": 0.77
+      },
+      {
+        "word": "con",
+        "start": 0.77,
+        "end": 1.0
+      },
+      {
+        "word": "Vite",
+        "start": 1.0,
+        "end": 1.31
+      },
+      {
+        "word": "permite",
+        "start": 1.31,
+        "end": 1.85
+      },
+      {
+        "word": "crear",
+        "start": 1.85,
+        "end": 2.23
+      },
+      {
+        "word": "interfaces",
+        "start": 2.23,
+        "end": 3.0
+      },
+      {
+        "word": "modulares",
+        "start": 3.0,
+        "end": 3.69
+      },
+      {
+        "word": "que",
+        "start": 3.69,
+        "end": 3.92
+      },
+      {
+        "word": "responden",
+        "start": 3.92,
+        "end": 4.61
+      },
+      {
+        "word": "al",
+        "start": 4.61,
+        "end": 4.77
+      },
+      {
+        "word": "instante",
+        "start": 4.77,
+        "end": 5.38
+      },
+      {
+        "word": "sin",
+        "start": 5.38,
+        "end": 5.61
+      },
+      {
+        "word": "recargar",
+        "start": 5.61,
+        "end": 6.23
+      },
+      {
+        "word": "la",
+        "start": 6.23,
+        "end": 6.38
+      },
+      {
+        "word": "pagina.",
+        "start": 6.38,
+        "end": 6.92
+      },
+      {
+        "word": "Usalo",
+        "start": 6.92,
+        "end": 7.3
+      },
+      {
+        "word": "en",
+        "start": 7.3,
+        "end": 7.46
+      },
+      {
+        "word": "SPAs",
+        "start": 7.46,
+        "end": 7.77
+      },
+      {
+        "word": "complejas",
+        "start": 7.77,
+        "end": 8.46
+      },
+      {
+        "word": "y",
+        "start": 8.46,
+        "end": 8.56
+      },
+      {
+        "word": "dashboards.",
+        "start": 8.56,
+        "end": 9.4
+      },
+      {
+        "word": "Es",
+        "start": 9.4,
+        "end": 9.56
+      },
+      {
+        "word": "el",
+        "start": 9.56,
+        "end": 9.71
+      },
+      {
+        "word": "motor",
+        "start": 9.71,
+        "end": 10.1
+      },
+      {
+        "word": "principal",
+        "start": 10.1,
+        "end": 10.79
+      },
+      {
+        "word": "de",
+        "start": 10.79,
+        "end": 10.94
+      },
+      {
+        "word": "Byron",
+        "start": 10.94,
+        "end": 11.33
+      },
+      {
+        "word": "en",
+        "start": 11.33,
+        "end": 11.48
+      },
+      {
+        "word": "Kinal",
+        "start": 11.48,
+        "end": 11.86
+      },
+      {
+        "word": "VR,",
+        "start": 11.86,
+        "end": 12.09
+      },
+      {
+        "word": "GastroFlow,",
+        "start": 12.09,
+        "end": 12.94
+      },
+      {
+        "word": "NexusBank",
+        "start": 12.94,
+        "end": 13.63
+      },
+      {
+        "word": "y",
+        "start": 13.63,
+        "end": 13.73
+      },
+      {
+        "word": "BloodLink.",
+        "start": 13.73,
+        "end": 14.46
+      }
+    ]
+  },
+  "react-native": {
+    "provider": "edge-tts",
+    "voice": "es-MX-JorgeNeural",
+    "duration": 12.478,
+    "durationInFrames": 389,
+    "words": [
+      {
+        "word": "React",
+        "start": 0.0,
+        "end": 0.33
+      },
+      {
+        "word": "Native",
+        "start": 0.33,
+        "end": 0.73
+      },
+      {
+        "word": "transforma",
+        "start": 0.73,
+        "end": 1.39
+      },
+      {
+        "word": "conocimiento",
+        "start": 1.39,
+        "end": 2.18
+      },
+      {
+        "word": "de",
+        "start": 2.18,
+        "end": 2.31
+      },
+      {
+        "word": "React",
+        "start": 2.31,
+        "end": 2.64
+      },
+      {
+        "word": "en",
+        "start": 2.64,
+        "end": 2.77
+      },
+      {
+        "word": "aplicaciones",
+        "start": 2.77,
+        "end": 3.57
+      },
+      {
+        "word": "moviles",
+        "start": 3.57,
+        "end": 4.03
+      },
+      {
+        "word": "multiplataforma",
+        "start": 4.03,
+        "end": 5.02
+      },
+      {
+        "word": "reales.",
+        "start": 5.02,
+        "end": 5.48
+      },
+      {
+        "word": "Usalo",
+        "start": 5.48,
+        "end": 5.81
+      },
+      {
+        "word": "cuando",
+        "start": 5.81,
+        "end": 6.21
+      },
+      {
+        "word": "quieras",
+        "start": 6.21,
+        "end": 6.67
+      },
+      {
+        "word": "desplegar",
+        "start": 6.67,
+        "end": 7.26
+      },
+      {
+        "word": "en",
+        "start": 7.26,
+        "end": 7.39
+      },
+      {
+        "word": "Android",
+        "start": 7.39,
+        "end": 7.86
+      },
+      {
+        "word": "e",
+        "start": 7.86,
+        "end": 7.96
+      },
+      {
+        "word": "iOS",
+        "start": 7.96,
+        "end": 8.15
+      },
+      {
+        "word": "con",
+        "start": 8.15,
+        "end": 8.35
+      },
+      {
+        "word": "una",
+        "start": 8.35,
+        "end": 8.55
+      },
+      {
+        "word": "sola",
+        "start": 8.55,
+        "end": 8.81
+      },
+      {
+        "word": "base",
+        "start": 8.81,
+        "end": 9.08
+      },
+      {
+        "word": "de",
+        "start": 9.08,
+        "end": 9.21
+      },
+      {
+        "word": "codigo.",
+        "start": 9.21,
+        "end": 9.67
+      },
+      {
+        "word": "Byron",
+        "start": 9.67,
+        "end": 10.0
+      },
+      {
+        "word": "lo",
+        "start": 10.0,
+        "end": 10.13
+      },
+      {
+        "word": "integro",
+        "start": 10.13,
+        "end": 10.6
+      },
+      {
+        "word": "junto",
+        "start": 10.6,
+        "end": 10.93
+      },
+      {
+        "word": "a",
+        "start": 10.93,
+        "end": 11.03
+      },
+      {
+        "word": "sus",
+        "start": 11.03,
+        "end": 11.23
+      },
+      {
+        "word": "clientes",
+        "start": 11.23,
+        "end": 11.75
+      },
+      {
+        "word": "REST",
+        "start": 11.75,
+        "end": 12.02
+      },
+      {
+        "word": "en",
+        "start": 12.02,
+        "end": 12.15
+      },
+      {
+        "word": "Kinal.",
+        "start": 12.15,
+        "end": 12.48
+      }
+    ]
+  },
+  "tailwind": {
+    "provider": "edge-tts",
+    "voice": "es-MX-JorgeNeural",
+    "duration": 13.761,
+    "durationInFrames": 428,
+    "words": [
+      {
+        "word": "Tailwind",
+        "start": 0.0,
+        "end": 0.58
+      },
+      {
+        "word": "CSS",
+        "start": 0.58,
+        "end": 0.79
+      },
+      {
+        "word": "acelera",
+        "start": 0.79,
+        "end": 1.3
+      },
+      {
+        "word": "el",
+        "start": 1.3,
+        "end": 1.44
+      },
+      {
+        "word": "diseño",
+        "start": 1.44,
+        "end": 1.87
+      },
+      {
+        "word": "manteniendo",
+        "start": 1.87,
+        "end": 2.67
+      },
+      {
+        "word": "tokens",
+        "start": 2.67,
+        "end": 3.1
+      },
+      {
+        "word": "estrictos",
+        "start": 3.1,
+        "end": 3.75
+      },
+      {
+        "word": "de",
+        "start": 3.75,
+        "end": 3.89
+      },
+      {
+        "word": "color,",
+        "start": 3.89,
+        "end": 4.32
+      },
+      {
+        "word": "espaciado",
+        "start": 4.32,
+        "end": 4.97
+      },
+      {
+        "word": "y",
+        "start": 4.97,
+        "end": 5.07
+      },
+      {
+        "word": "tipografia.",
+        "start": 5.07,
+        "end": 5.86
+      },
+      {
+        "word": "Usalo",
+        "start": 5.86,
+        "end": 6.22
+      },
+      {
+        "word": "con",
+        "start": 6.22,
+        "end": 6.44
+      },
+      {
+        "word": "librerias",
+        "start": 6.44,
+        "end": 7.09
+      },
+      {
+        "word": "de",
+        "start": 7.09,
+        "end": 7.23
+      },
+      {
+        "word": "componentes",
+        "start": 7.23,
+        "end": 8.03
+      },
+      {
+        "word": "para",
+        "start": 8.03,
+        "end": 8.31
+      },
+      {
+        "word": "evitar",
+        "start": 8.31,
+        "end": 8.75
+      },
+      {
+        "word": "estilos",
+        "start": 8.75,
+        "end": 9.25
+      },
+      {
+        "word": "duplicados.",
+        "start": 9.25,
+        "end": 10.04
+      },
+      {
+        "word": "Byron",
+        "start": 10.04,
+        "end": 10.4
+      },
+      {
+        "word": "configura",
+        "start": 10.4,
+        "end": 11.05
+      },
+      {
+        "word": "Tailwind",
+        "start": 11.05,
+        "end": 11.63
+      },
+      {
+        "word": "v4",
+        "start": 11.63,
+        "end": 11.77
+      },
+      {
+        "word": "en",
+        "start": 11.77,
+        "end": 11.92
+      },
+      {
+        "word": "sus",
+        "start": 11.92,
+        "end": 12.13
+      },
+      {
+        "word": "interfaces",
+        "start": 12.13,
+        "end": 12.85
+      },
+      {
+        "word": "mas",
+        "start": 12.85,
+        "end": 13.07
+      },
+      {
+        "word": "recientes.",
+        "start": 13.07,
+        "end": 13.76
+      }
+    ]
+  },
+  "framer-motion": {
+    "provider": "edge-tts",
+    "voice": "es-MX-JorgeNeural",
+    "duration": 12.433,
+    "durationInFrames": 388,
+    "words": [
+      {
+        "word": "Framer",
+        "start": 0.0,
+        "end": 0.41
+      },
+      {
+        "word": "Motion",
+        "start": 0.41,
+        "end": 0.82
+      },
+      {
+        "word": "y",
+        "start": 0.82,
+        "end": 0.92
+      },
+      {
+        "word": "WebXR",
+        "start": 0.92,
+        "end": 1.26
+      },
+      {
+        "word": "convierten",
+        "start": 1.26,
+        "end": 1.94
+      },
+      {
+        "word": "interfaces",
+        "start": 1.94,
+        "end": 2.63
+      },
+      {
+        "word": "estaticas",
+        "start": 2.63,
+        "end": 3.24
+      },
+      {
+        "word": "en",
+        "start": 3.24,
+        "end": 3.38
+      },
+      {
+        "word": "experiencias",
+        "start": 3.38,
+        "end": 4.2
+      },
+      {
+        "word": "vivas",
+        "start": 4.2,
+        "end": 4.54
+      },
+      {
+        "word": "e",
+        "start": 4.54,
+        "end": 4.64
+      },
+      {
+        "word": "inmersivas",
+        "start": 4.64,
+        "end": 5.32
+      },
+      {
+        "word": "dentro",
+        "start": 5.32,
+        "end": 5.73
+      },
+      {
+        "word": "del",
+        "start": 5.73,
+        "end": 5.94
+      },
+      {
+        "word": "navegador.",
+        "start": 5.94,
+        "end": 6.62
+      },
+      {
+        "word": "Usalos",
+        "start": 6.62,
+        "end": 7.03
+      },
+      {
+        "word": "para",
+        "start": 7.03,
+        "end": 7.3
+      },
+      {
+        "word": "guiar",
+        "start": 7.3,
+        "end": 7.65
+      },
+      {
+        "word": "la",
+        "start": 7.65,
+        "end": 7.78
+      },
+      {
+        "word": "atencion",
+        "start": 7.78,
+        "end": 8.33
+      },
+      {
+        "word": "con",
+        "start": 8.33,
+        "end": 8.53
+      },
+      {
+        "word": "fisica",
+        "start": 8.53,
+        "end": 8.94
+      },
+      {
+        "word": "natural",
+        "start": 8.94,
+        "end": 9.42
+      },
+      {
+        "word": "o",
+        "start": 9.42,
+        "end": 9.52
+      },
+      {
+        "word": "recorridos",
+        "start": 9.52,
+        "end": 10.21
+      },
+      {
+        "word": "3D,",
+        "start": 10.21,
+        "end": 10.41
+      },
+      {
+        "word": "tal",
+        "start": 10.41,
+        "end": 10.62
+      },
+      {
+        "word": "como",
+        "start": 10.62,
+        "end": 10.89
+      },
+      {
+        "word": "Byron",
+        "start": 10.89,
+        "end": 11.23
+      },
+      {
+        "word": "construyo",
+        "start": 11.23,
+        "end": 11.84
+      },
+      {
+        "word": "en",
+        "start": 11.84,
+        "end": 11.98
+      },
+      {
+        "word": "KinalVR.",
+        "start": 11.98,
+        "end": 12.43
+      }
+    ]
+  },
+  "nodejs": {
+    "provider": "edge-tts",
+    "voice": "es-MX-JorgeNeural",
+    "duration": 13.809,
+    "durationInFrames": 429,
+    "words": [
+      {
+        "word": "Node.js",
+        "start": 0.0,
+        "end": 0.48
+      },
+      {
+        "word": "con",
+        "start": 0.48,
+        "end": 0.68
+      },
+      {
+        "word": "Express",
+        "start": 0.68,
+        "end": 1.16
+      },
+      {
+        "word": "es",
+        "start": 1.16,
+        "end": 1.3
+      },
+      {
+        "word": "ideal",
+        "start": 1.3,
+        "end": 1.64
+      },
+      {
+        "word": "para",
+        "start": 1.64,
+        "end": 1.91
+      },
+      {
+        "word": "construir",
+        "start": 1.91,
+        "end": 2.53
+      },
+      {
+        "word": "APIs",
+        "start": 2.53,
+        "end": 2.8
+      },
+      {
+        "word": "REST",
+        "start": 2.8,
+        "end": 3.08
+      },
+      {
+        "word": "veloces",
+        "start": 3.08,
+        "end": 3.55
+      },
+      {
+        "word": "y",
+        "start": 3.55,
+        "end": 3.65
+      },
+      {
+        "word": "escalables.",
+        "start": 3.65,
+        "end": 4.41
+      },
+      {
+        "word": "Usalo",
+        "start": 4.41,
+        "end": 4.75
+      },
+      {
+        "word": "en",
+        "start": 4.75,
+        "end": 4.89
+      },
+      {
+        "word": "aplicaciones",
+        "start": 4.89,
+        "end": 5.71
+      },
+      {
+        "word": "conectadas",
+        "start": 5.71,
+        "end": 6.39
+      },
+      {
+        "word": "con",
+        "start": 6.39,
+        "end": 6.59
+      },
+      {
+        "word": "React",
+        "start": 6.59,
+        "end": 6.94
+      },
+      {
+        "word": "y",
+        "start": 6.94,
+        "end": 7.04
+      },
+      {
+        "word": "despliegues",
+        "start": 7.04,
+        "end": 7.79
+      },
+      {
+        "word": "ligeros.",
+        "start": 7.79,
+        "end": 8.34
+      },
+      {
+        "word": "Byron",
+        "start": 8.34,
+        "end": 8.68
+      },
+      {
+        "word": "estructura",
+        "start": 8.68,
+        "end": 9.36
+      },
+      {
+        "word": "controladores,",
+        "start": 9.36,
+        "end": 10.32
+      },
+      {
+        "word": "rutas",
+        "start": 10.32,
+        "end": 10.66
+      },
+      {
+        "word": "y",
+        "start": 10.66,
+        "end": 10.76
+      },
+      {
+        "word": "middlewares",
+        "start": 10.76,
+        "end": 11.51
+      },
+      {
+        "word": "seguros",
+        "start": 11.51,
+        "end": 11.99
+      },
+      {
+        "word": "en",
+        "start": 11.99,
+        "end": 12.13
+      },
+      {
+        "word": "cuatro",
+        "start": 12.13,
+        "end": 12.54
+      },
+      {
+        "word": "de",
+        "start": 12.54,
+        "end": 12.67
+      },
+      {
+        "word": "sus",
+        "start": 12.67,
+        "end": 12.88
+      },
+      {
+        "word": "siete",
+        "start": 12.88,
+        "end": 13.22
+      },
+      {
+        "word": "proyectos.",
+        "start": 13.22,
+        "end": 13.81
+      }
+    ]
+  },
+  "java-ee": {
+    "provider": "edge-tts",
+    "voice": "es-MX-JorgeNeural",
+    "duration": 13.515,
+    "durationInFrames": 420,
+    "words": [
+      {
+        "word": "Java",
+        "start": 0.0,
+        "end": 0.29
+      },
+      {
+        "word": "EE",
+        "start": 0.29,
+        "end": 0.44
+      },
+      {
+        "word": "y",
+        "start": 0.44,
+        "end": 0.54
+      },
+      {
+        "word": "Jakarta",
+        "start": 0.54,
+        "end": 1.04
+      },
+      {
+        "word": "estandarizan",
+        "start": 1.04,
+        "end": 1.92
+      },
+      {
+        "word": "aplicaciones",
+        "start": 1.92,
+        "end": 2.79
+      },
+      {
+        "word": "web",
+        "start": 2.79,
+        "end": 3.01
+      },
+      {
+        "word": "corporativas",
+        "start": 3.01,
+        "end": 3.88
+      },
+      {
+        "word": "sobre",
+        "start": 3.88,
+        "end": 4.24
+      },
+      {
+        "word": "la",
+        "start": 4.24,
+        "end": 4.39
+      },
+      {
+        "word": "maquina",
+        "start": 4.39,
+        "end": 4.9
+      },
+      {
+        "word": "virtual",
+        "start": 4.9,
+        "end": 5.4
+      },
+      {
+        "word": "de",
+        "start": 5.4,
+        "end": 5.55
+      },
+      {
+        "word": "Java.",
+        "start": 5.55,
+        "end": 5.91
+      },
+      {
+        "word": "Usalo",
+        "start": 5.91,
+        "end": 6.28
+      },
+      {
+        "word": "en",
+        "start": 6.28,
+        "end": 6.42
+      },
+      {
+        "word": "sistemas",
+        "start": 6.42,
+        "end": 7.0
+      },
+      {
+        "word": "institucionales",
+        "start": 7.0,
+        "end": 8.09
+      },
+      {
+        "word": "robustos.",
+        "start": 8.09,
+        "end": 8.75
+      },
+      {
+        "word": "Byron",
+        "start": 8.75,
+        "end": 9.11
+      },
+      {
+        "word": "lo",
+        "start": 9.11,
+        "end": 9.26
+      },
+      {
+        "word": "domino",
+        "start": 9.26,
+        "end": 9.69
+      },
+      {
+        "word": "con",
+        "start": 9.69,
+        "end": 9.91
+      },
+      {
+        "word": "Servlets,",
+        "start": 9.91,
+        "end": 10.56
+      },
+      {
+        "word": "JSP",
+        "start": 10.56,
+        "end": 10.78
+      },
+      {
+        "word": "y",
+        "start": 10.78,
+        "end": 10.88
+      },
+      {
+        "word": "patrones",
+        "start": 10.88,
+        "end": 11.46
+      },
+      {
+        "word": "DAO",
+        "start": 11.46,
+        "end": 11.68
+      },
+      {
+        "word": "durante",
+        "start": 11.68,
+        "end": 12.19
+      },
+      {
+        "word": "su",
+        "start": 12.19,
+        "end": 12.33
+      },
+      {
+        "word": "formacion",
+        "start": 12.33,
+        "end": 12.99
+      },
+      {
+        "word": "en",
+        "start": 12.99,
+        "end": 13.13
+      },
+      {
+        "word": "Kinal.",
+        "start": 13.13,
+        "end": 13.52
+      }
+    ]
+  },
+  "javafx": {
+    "provider": "edge-tts",
+    "voice": "es-MX-JorgeNeural",
+    "duration": 13.336,
+    "durationInFrames": 415,
+    "words": [
+      {
+        "word": "JavaFX",
+        "start": 0.0,
+        "end": 0.44
+      },
+      {
+        "word": "permite",
+        "start": 0.44,
+        "end": 0.96
+      },
+      {
+        "word": "crear",
+        "start": 0.96,
+        "end": 1.33
+      },
+      {
+        "word": "aplicaciones",
+        "start": 1.33,
+        "end": 2.21
+      },
+      {
+        "word": "de",
+        "start": 2.21,
+        "end": 2.36
+      },
+      {
+        "word": "escritorio",
+        "start": 2.36,
+        "end": 3.09
+      },
+      {
+        "word": "modernas",
+        "start": 3.09,
+        "end": 3.68
+      },
+      {
+        "word": "usando",
+        "start": 3.68,
+        "end": 4.13
+      },
+      {
+        "word": "vistas",
+        "start": 4.13,
+        "end": 4.57
+      },
+      {
+        "word": "FXML",
+        "start": 4.57,
+        "end": 4.86
+      },
+      {
+        "word": "y",
+        "start": 4.86,
+        "end": 4.96
+      },
+      {
+        "word": "controladores",
+        "start": 4.96,
+        "end": 5.92
+      },
+      {
+        "word": "Java",
+        "start": 5.92,
+        "end": 6.22
+      },
+      {
+        "word": "limpios.",
+        "start": 6.22,
+        "end": 6.81
+      },
+      {
+        "word": "Usalo",
+        "start": 6.81,
+        "end": 7.17
+      },
+      {
+        "word": "en",
+        "start": 7.17,
+        "end": 7.32
+      },
+      {
+        "word": "puntos",
+        "start": 7.32,
+        "end": 7.76
+      },
+      {
+        "word": "de",
+        "start": 7.76,
+        "end": 7.91
+      },
+      {
+        "word": "venta",
+        "start": 7.91,
+        "end": 8.28
+      },
+      {
+        "word": "o",
+        "start": 8.28,
+        "end": 8.38
+      },
+      {
+        "word": "sistemas",
+        "start": 8.38,
+        "end": 8.97
+      },
+      {
+        "word": "internos",
+        "start": 8.97,
+        "end": 9.56
+      },
+      {
+        "word": "locales,",
+        "start": 9.56,
+        "end": 10.15
+      },
+      {
+        "word": "tal",
+        "start": 10.15,
+        "end": 10.37
+      },
+      {
+        "word": "como",
+        "start": 10.37,
+        "end": 10.66
+      },
+      {
+        "word": "Byron",
+        "start": 10.66,
+        "end": 11.03
+      },
+      {
+        "word": "implemento",
+        "start": 11.03,
+        "end": 11.77
+      },
+      {
+        "word": "en",
+        "start": 11.77,
+        "end": 11.92
+      },
+      {
+        "word": "su",
+        "start": 11.92,
+        "end": 12.06
+      },
+      {
+        "word": "proyecto",
+        "start": 12.06,
+        "end": 12.65
+      },
+      {
+        "word": "ExpoKinal.",
+        "start": 12.65,
+        "end": 13.34
+      }
+    ]
+  },
+  "odoo": {
+    "provider": "edge-tts",
+    "voice": "es-MX-JorgeNeural",
+    "duration": 13.433,
+    "durationInFrames": 418,
+    "words": [
+      {
+        "word": "Odoo",
+        "start": 0.0,
+        "end": 0.27
+      },
+      {
+        "word": "ERP",
+        "start": 0.27,
+        "end": 0.48
+      },
+      {
+        "word": "unifica",
+        "start": 0.48,
+        "end": 0.95
+      },
+      {
+        "word": "inventarios,",
+        "start": 0.95,
+        "end": 1.77
+      },
+      {
+        "word": "facturacion",
+        "start": 1.77,
+        "end": 2.52
+      },
+      {
+        "word": "y",
+        "start": 2.52,
+        "end": 2.62
+      },
+      {
+        "word": "operaciones",
+        "start": 2.62,
+        "end": 3.37
+      },
+      {
+        "word": "empresariales",
+        "start": 3.37,
+        "end": 4.26
+      },
+      {
+        "word": "bajo",
+        "start": 4.26,
+        "end": 4.53
+      },
+      {
+        "word": "Python.",
+        "start": 4.53,
+        "end": 5.01
+      },
+      {
+        "word": "Usalo",
+        "start": 5.01,
+        "end": 5.35
+      },
+      {
+        "word": "cuando",
+        "start": 5.35,
+        "end": 5.76
+      },
+      {
+        "word": "necesites",
+        "start": 5.76,
+        "end": 6.37
+      },
+      {
+        "word": "software",
+        "start": 6.37,
+        "end": 6.92
+      },
+      {
+        "word": "de",
+        "start": 6.92,
+        "end": 7.05
+      },
+      {
+        "word": "gestion",
+        "start": 7.05,
+        "end": 7.53
+      },
+      {
+        "word": "real",
+        "start": 7.53,
+        "end": 7.8
+      },
+      {
+        "word": "adaptable",
+        "start": 7.8,
+        "end": 8.42
+      },
+      {
+        "word": "a",
+        "start": 8.42,
+        "end": 8.52
+      },
+      {
+        "word": "empresas.",
+        "start": 8.52,
+        "end": 9.13
+      },
+      {
+        "word": "Byron",
+        "start": 9.13,
+        "end": 9.47
+      },
+      {
+        "word": "construyo",
+        "start": 9.47,
+        "end": 10.09
+      },
+      {
+        "word": "el",
+        "start": 10.09,
+        "end": 10.22
+      },
+      {
+        "word": "modulo",
+        "start": 10.22,
+        "end": 10.63
+      },
+      {
+        "word": "MotoGarage",
+        "start": 10.63,
+        "end": 11.31
+      },
+      {
+        "word": "integrando",
+        "start": 11.31,
+        "end": 12.0
+      },
+      {
+        "word": "flujos",
+        "start": 12.0,
+        "end": 12.41
+      },
+      {
+        "word": "de",
+        "start": 12.41,
+        "end": 12.54
+      },
+      {
+        "word": "taller",
+        "start": 12.54,
+        "end": 12.95
+      },
+      {
+        "word": "y",
+        "start": 12.95,
+        "end": 13.05
+      },
+      {
+        "word": "kanban.",
+        "start": 13.05,
+        "end": 13.43
+      }
+    ]
+  },
+  "postgresql": {
+    "provider": "edge-tts",
+    "voice": "es-MX-JorgeNeural",
+    "duration": 13.839,
+    "durationInFrames": 430,
+    "words": [
+      {
+        "word": "PostgreSQL",
+        "start": 0.0,
+        "end": 0.75
+      },
+      {
+        "word": "es",
+        "start": 0.75,
+        "end": 0.9
+      },
+      {
+        "word": "uno",
+        "start": 0.9,
+        "end": 1.13
+      },
+      {
+        "word": "de",
+        "start": 1.13,
+        "end": 1.28
+      },
+      {
+        "word": "los",
+        "start": 1.28,
+        "end": 1.5
+      },
+      {
+        "word": "motores",
+        "start": 1.5,
+        "end": 2.03
+      },
+      {
+        "word": "SQL",
+        "start": 2.03,
+        "end": 2.26
+      },
+      {
+        "word": "mas",
+        "start": 2.26,
+        "end": 2.48
+      },
+      {
+        "word": "confiables",
+        "start": 2.48,
+        "end": 3.23
+      },
+      {
+        "word": "del",
+        "start": 3.23,
+        "end": 3.46
+      },
+      {
+        "word": "mundo.",
+        "start": 3.46,
+        "end": 3.91
+      },
+      {
+        "word": "Usalo",
+        "start": 3.91,
+        "end": 4.29
+      },
+      {
+        "word": "en",
+        "start": 4.29,
+        "end": 4.44
+      },
+      {
+        "word": "sistemas",
+        "start": 4.44,
+        "end": 5.04
+      },
+      {
+        "word": "financieros,",
+        "start": 5.04,
+        "end": 5.94
+      },
+      {
+        "word": "ERPs",
+        "start": 5.94,
+        "end": 6.24
+      },
+      {
+        "word": "y",
+        "start": 6.24,
+        "end": 6.34
+      },
+      {
+        "word": "datos",
+        "start": 6.34,
+        "end": 6.72
+      },
+      {
+        "word": "con",
+        "start": 6.72,
+        "end": 6.94
+      },
+      {
+        "word": "alta",
+        "start": 6.94,
+        "end": 7.25
+      },
+      {
+        "word": "exigencia",
+        "start": 7.25,
+        "end": 7.92
+      },
+      {
+        "word": "ACID.",
+        "start": 7.92,
+        "end": 8.3
+      },
+      {
+        "word": "Byron",
+        "start": 8.3,
+        "end": 8.67
+      },
+      {
+        "word": "lo",
+        "start": 8.67,
+        "end": 8.82
+      },
+      {
+        "word": "implementa",
+        "start": 8.82,
+        "end": 9.58
+      },
+      {
+        "word": "como",
+        "start": 9.58,
+        "end": 9.88
+      },
+      {
+        "word": "nucleo",
+        "start": 9.88,
+        "end": 10.33
+      },
+      {
+        "word": "en",
+        "start": 10.33,
+        "end": 10.48
+      },
+      {
+        "word": "NexusBank",
+        "start": 10.48,
+        "end": 11.16
+      },
+      {
+        "word": "y",
+        "start": 11.16,
+        "end": 11.26
+      },
+      {
+        "word": "en",
+        "start": 11.26,
+        "end": 11.41
+      },
+      {
+        "word": "su",
+        "start": 11.41,
+        "end": 11.56
+      },
+      {
+        "word": "arquitectura",
+        "start": 11.56,
+        "end": 12.46
+      },
+      {
+        "word": "Docker",
+        "start": 12.46,
+        "end": 12.91
+      },
+      {
+        "word": "de",
+        "start": 12.91,
+        "end": 13.06
+      },
+      {
+        "word": "MotoGarage.",
+        "start": 13.06,
+        "end": 13.84
+      }
+    ]
+  },
+  "mysql": {
+    "provider": "edge-tts",
+    "voice": "es-MX-JorgeNeural",
+    "duration": 13.372,
+    "durationInFrames": 416,
+    "words": [
+      {
+        "word": "MySQL",
+        "start": 0.0,
+        "end": 0.35
+      },
+      {
+        "word": "ofrece",
+        "start": 0.35,
+        "end": 0.76
+      },
+      {
+        "word": "velocidad",
+        "start": 0.76,
+        "end": 1.39
+      },
+      {
+        "word": "y",
+        "start": 1.39,
+        "end": 1.49
+      },
+      {
+        "word": "simplicidad",
+        "start": 1.49,
+        "end": 2.25
+      },
+      {
+        "word": "probada",
+        "start": 2.25,
+        "end": 2.73
+      },
+      {
+        "word": "para",
+        "start": 2.73,
+        "end": 3.01
+      },
+      {
+        "word": "sistemas",
+        "start": 3.01,
+        "end": 3.56
+      },
+      {
+        "word": "web",
+        "start": 3.56,
+        "end": 3.77
+      },
+      {
+        "word": "y",
+        "start": 3.77,
+        "end": 3.87
+      },
+      {
+        "word": "de",
+        "start": 3.87,
+        "end": 4.01
+      },
+      {
+        "word": "escritorio.",
+        "start": 4.01,
+        "end": 4.77
+      },
+      {
+        "word": "Usalo",
+        "start": 4.77,
+        "end": 5.12
+      },
+      {
+        "word": "con",
+        "start": 5.12,
+        "end": 5.33
+      },
+      {
+        "word": "conexiones",
+        "start": 5.33,
+        "end": 6.02
+      },
+      {
+        "word": "preparadas",
+        "start": 6.02,
+        "end": 6.71
+      },
+      {
+        "word": "en",
+        "start": 6.71,
+        "end": 6.85
+      },
+      {
+        "word": "backends",
+        "start": 6.85,
+        "end": 7.41
+      },
+      {
+        "word": "Java",
+        "start": 7.41,
+        "end": 7.68
+      },
+      {
+        "word": "o",
+        "start": 7.68,
+        "end": 7.78
+      },
+      {
+        "word": "Node",
+        "start": 7.78,
+        "end": 8.06
+      },
+      {
+        "word": "para",
+        "start": 8.06,
+        "end": 8.34
+      },
+      {
+        "word": "consultas",
+        "start": 8.34,
+        "end": 8.96
+      },
+      {
+        "word": "rapidas.",
+        "start": 8.96,
+        "end": 9.51
+      },
+      {
+        "word": "Byron",
+        "start": 9.51,
+        "end": 9.86
+      },
+      {
+        "word": "lo",
+        "start": 9.86,
+        "end": 10.0
+      },
+      {
+        "word": "domino",
+        "start": 10.0,
+        "end": 10.42
+      },
+      {
+        "word": "desde",
+        "start": 10.42,
+        "end": 10.76
+      },
+      {
+        "word": "sus",
+        "start": 10.76,
+        "end": 10.97
+      },
+      {
+        "word": "primeros",
+        "start": 10.97,
+        "end": 11.52
+      },
+      {
+        "word": "sistemas",
+        "start": 11.52,
+        "end": 12.08
+      },
+      {
+        "word": "relacionales",
+        "start": 12.08,
+        "end": 12.91
+      },
+      {
+        "word": "en",
+        "start": 12.91,
+        "end": 13.05
+      },
+      {
+        "word": "Kinal.",
+        "start": 13.05,
+        "end": 13.37
+      }
+    ]
+  },
+  "mongodb": {
+    "provider": "edge-tts",
+    "voice": "es-MX-JorgeNeural",
+    "duration": 13.304,
+    "durationInFrames": 414,
+    "words": [
+      {
+        "word": "MongoDB",
+        "start": 0.0,
+        "end": 0.5
+      },
+      {
+        "word": "almacena",
+        "start": 0.5,
+        "end": 1.06
+      },
+      {
+        "word": "documentos",
+        "start": 1.06,
+        "end": 1.77
+      },
+      {
+        "word": "flexibles",
+        "start": 1.77,
+        "end": 2.41
+      },
+      {
+        "word": "tipo",
+        "start": 2.41,
+        "end": 2.69
+      },
+      {
+        "word": "JSON",
+        "start": 2.69,
+        "end": 2.97
+      },
+      {
+        "word": "ideales",
+        "start": 2.97,
+        "end": 3.47
+      },
+      {
+        "word": "para",
+        "start": 3.47,
+        "end": 3.75
+      },
+      {
+        "word": "iterar",
+        "start": 3.75,
+        "end": 4.18
+      },
+      {
+        "word": "rapido",
+        "start": 4.18,
+        "end": 4.6
+      },
+      {
+        "word": "junto",
+        "start": 4.6,
+        "end": 4.95
+      },
+      {
+        "word": "a",
+        "start": 4.95,
+        "end": 5.05
+      },
+      {
+        "word": "Node.js.",
+        "start": 5.05,
+        "end": 5.62
+      },
+      {
+        "word": "Usalo",
+        "start": 5.62,
+        "end": 5.97
+      },
+      {
+        "word": "en",
+        "start": 5.97,
+        "end": 6.12
+      },
+      {
+        "word": "catalogos",
+        "start": 6.12,
+        "end": 6.75
+      },
+      {
+        "word": "dinamicos",
+        "start": 6.75,
+        "end": 7.39
+      },
+      {
+        "word": "y",
+        "start": 7.39,
+        "end": 7.49
+      },
+      {
+        "word": "pedidos",
+        "start": 7.49,
+        "end": 7.98
+      },
+      {
+        "word": "web.",
+        "start": 7.98,
+        "end": 8.27
+      },
+      {
+        "word": "Byron",
+        "start": 8.27,
+        "end": 8.62
+      },
+      {
+        "word": "estructura",
+        "start": 8.62,
+        "end": 9.33
+      },
+      {
+        "word": "esquemas",
+        "start": 9.33,
+        "end": 9.9
+      },
+      {
+        "word": "seguros",
+        "start": 9.9,
+        "end": 10.39
+      },
+      {
+        "word": "con",
+        "start": 10.39,
+        "end": 10.6
+      },
+      {
+        "word": "Mongoose",
+        "start": 10.6,
+        "end": 11.17
+      },
+      {
+        "word": "en",
+        "start": 11.17,
+        "end": 11.31
+      },
+      {
+        "word": "GastroFlow,",
+        "start": 11.31,
+        "end": 12.09
+      },
+      {
+        "word": "BloodLink",
+        "start": 12.09,
+        "end": 12.73
+      },
+      {
+        "word": "y",
+        "start": 12.73,
+        "end": 12.83
+      },
+      {
+        "word": "Kinal",
+        "start": 12.83,
+        "end": 13.18
+      },
+      {
+        "word": "VR.",
+        "start": 13.18,
+        "end": 13.3
+      }
+    ]
+  },
+  "jwt-auth": {
+    "provider": "edge-tts",
+    "voice": "es-MX-JorgeNeural",
+    "duration": 14.258,
+    "durationInFrames": 443,
+    "words": [
+      {
+        "word": "JWT",
+        "start": 0.0,
+        "end": 0.22
+      },
+      {
+        "word": "protege",
+        "start": 0.22,
+        "end": 0.72
+      },
+      {
+        "word": "las",
+        "start": 0.72,
+        "end": 0.94
+      },
+      {
+        "word": "APIs",
+        "start": 0.94,
+        "end": 1.23
+      },
+      {
+        "word": "modernas",
+        "start": 1.23,
+        "end": 1.81
+      },
+      {
+        "word": "mediante",
+        "start": 1.81,
+        "end": 2.39
+      },
+      {
+        "word": "tokens",
+        "start": 2.39,
+        "end": 2.82
+      },
+      {
+        "word": "firmados",
+        "start": 2.82,
+        "end": 3.4
+      },
+      {
+        "word": "criptograficamente",
+        "start": 3.4,
+        "end": 4.7
+      },
+      {
+        "word": "sin",
+        "start": 4.7,
+        "end": 4.92
+      },
+      {
+        "word": "mantener",
+        "start": 4.92,
+        "end": 5.5
+      },
+      {
+        "word": "sesiones",
+        "start": 5.5,
+        "end": 6.08
+      },
+      {
+        "word": "en",
+        "start": 6.08,
+        "end": 6.22
+      },
+      {
+        "word": "memoria.",
+        "start": 6.22,
+        "end": 6.8
+      },
+      {
+        "word": "Usalo",
+        "start": 6.8,
+        "end": 7.17
+      },
+      {
+        "word": "junto",
+        "start": 7.17,
+        "end": 7.53
+      },
+      {
+        "word": "a",
+        "start": 7.53,
+        "end": 7.63
+      },
+      {
+        "word": "hashing",
+        "start": 7.63,
+        "end": 8.13
+      },
+      {
+        "word": "bcrypt",
+        "start": 8.13,
+        "end": 8.57
+      },
+      {
+        "word": "y",
+        "start": 8.57,
+        "end": 8.67
+      },
+      {
+        "word": "control",
+        "start": 8.67,
+        "end": 9.17
+      },
+      {
+        "word": "por",
+        "start": 9.17,
+        "end": 9.39
+      },
+      {
+        "word": "roles.",
+        "start": 9.39,
+        "end": 9.83
+      },
+      {
+        "word": "Byron",
+        "start": 9.83,
+        "end": 10.19
+      },
+      {
+        "word": "implementa",
+        "start": 10.19,
+        "end": 10.91
+      },
+      {
+        "word": "esta",
+        "start": 10.91,
+        "end": 11.2
+      },
+      {
+        "word": "capa",
+        "start": 11.2,
+        "end": 11.49
+      },
+      {
+        "word": "de",
+        "start": 11.49,
+        "end": 11.64
+      },
+      {
+        "word": "seguridad",
+        "start": 11.64,
+        "end": 12.29
+      },
+      {
+        "word": "en",
+        "start": 12.29,
+        "end": 12.43
+      },
+      {
+        "word": "NexusBank",
+        "start": 12.43,
+        "end": 13.08
+      },
+      {
+        "word": "y",
+        "start": 13.08,
+        "end": 13.18
+      },
+      {
+        "word": "sus",
+        "start": 13.18,
+        "end": 13.4
+      },
+      {
+        "word": "backends",
+        "start": 13.4,
+        "end": 13.98
+      },
+      {
+        "word": "REST.",
+        "start": 13.98,
+        "end": 14.26
+      }
+    ]
+  },
+  "git": {
+    "provider": "edge-tts",
+    "voice": "es-MX-JorgeNeural",
+    "duration": 12.778,
+    "durationInFrames": 398,
+    "words": [
+      {
+        "word": "Git",
+        "start": 0.0,
+        "end": 0.2
+      },
+      {
+        "word": "y",
+        "start": 0.2,
+        "end": 0.3
+      },
+      {
+        "word": "GitHub",
+        "start": 0.3,
+        "end": 0.69
+      },
+      {
+        "word": "permiten",
+        "start": 0.69,
+        "end": 1.22
+      },
+      {
+        "word": "trabajar",
+        "start": 1.22,
+        "end": 1.75
+      },
+      {
+        "word": "en",
+        "start": 1.75,
+        "end": 1.88
+      },
+      {
+        "word": "equipo",
+        "start": 1.88,
+        "end": 2.27
+      },
+      {
+        "word": "con",
+        "start": 2.27,
+        "end": 2.47
+      },
+      {
+        "word": "historial",
+        "start": 2.47,
+        "end": 3.06
+      },
+      {
+        "word": "auditable",
+        "start": 3.06,
+        "end": 3.66
+      },
+      {
+        "word": "y",
+        "start": 3.66,
+        "end": 3.76
+      },
+      {
+        "word": "ramas",
+        "start": 3.76,
+        "end": 4.09
+      },
+      {
+        "word": "aisladas",
+        "start": 4.09,
+        "end": 4.61
+      },
+      {
+        "word": "sin",
+        "start": 4.61,
+        "end": 4.81
+      },
+      {
+        "word": "riesgo",
+        "start": 4.81,
+        "end": 5.21
+      },
+      {
+        "word": "de",
+        "start": 5.21,
+        "end": 5.34
+      },
+      {
+        "word": "perder",
+        "start": 5.34,
+        "end": 5.73
+      },
+      {
+        "word": "codigo.",
+        "start": 5.73,
+        "end": 6.19
+      },
+      {
+        "word": "Usalos",
+        "start": 6.19,
+        "end": 6.59
+      },
+      {
+        "word": "en",
+        "start": 6.59,
+        "end": 6.72
+      },
+      {
+        "word": "cada",
+        "start": 6.72,
+        "end": 6.98
+      },
+      {
+        "word": "proyecto",
+        "start": 6.98,
+        "end": 7.51
+      },
+      {
+        "word": "desde",
+        "start": 7.51,
+        "end": 7.84
+      },
+      {
+        "word": "el",
+        "start": 7.84,
+        "end": 7.97
+      },
+      {
+        "word": "inicio.",
+        "start": 7.97,
+        "end": 8.43
+      },
+      {
+        "word": "Byron",
+        "start": 8.43,
+        "end": 8.76
+      },
+      {
+        "word": "mantiene",
+        "start": 8.76,
+        "end": 9.29
+      },
+      {
+        "word": "todos",
+        "start": 9.29,
+        "end": 9.62
+      },
+      {
+        "word": "sus",
+        "start": 9.62,
+        "end": 9.82
+      },
+      {
+        "word": "repositorios",
+        "start": 9.82,
+        "end": 10.61
+      },
+      {
+        "word": "documentados",
+        "start": 10.61,
+        "end": 11.4
+      },
+      {
+        "word": "y",
+        "start": 11.4,
+        "end": 11.5
+      },
+      {
+        "word": "listos",
+        "start": 11.5,
+        "end": 11.89
+      },
+      {
+        "word": "para",
+        "start": 11.89,
+        "end": 12.16
+      },
+      {
+        "word": "produccion.",
+        "start": 12.16,
+        "end": 12.78
+      }
+    ]
+  },
+  "docker": {
+    "provider": "edge-tts",
+    "voice": "es-MX-JorgeNeural",
+    "duration": 13.121,
+    "durationInFrames": 409,
+    "words": [
+      {
+        "word": "Docker",
+        "start": 0.0,
+        "end": 0.4
+      },
+      {
+        "word": "elimina",
+        "start": 0.4,
+        "end": 0.87
+      },
+      {
+        "word": "el",
+        "start": 0.87,
+        "end": 1.0
+      },
+      {
+        "word": "clasico",
+        "start": 1.0,
+        "end": 1.47
+      },
+      {
+        "word": "en",
+        "start": 1.47,
+        "end": 1.61
+      },
+      {
+        "word": "mi",
+        "start": 1.61,
+        "end": 1.74
+      },
+      {
+        "word": "maquina",
+        "start": 1.74,
+        "end": 2.21
+      },
+      {
+        "word": "si",
+        "start": 2.21,
+        "end": 2.34
+      },
+      {
+        "word": "funciona",
+        "start": 2.34,
+        "end": 2.88
+      },
+      {
+        "word": "empaquetando",
+        "start": 2.88,
+        "end": 3.68
+      },
+      {
+        "word": "app",
+        "start": 3.68,
+        "end": 3.88
+      },
+      {
+        "word": "y",
+        "start": 3.88,
+        "end": 3.98
+      },
+      {
+        "word": "dependencias",
+        "start": 3.98,
+        "end": 4.79
+      },
+      {
+        "word": "en",
+        "start": 4.79,
+        "end": 4.92
+      },
+      {
+        "word": "contenedores",
+        "start": 4.92,
+        "end": 5.72
+      },
+      {
+        "word": "reproducibles.",
+        "start": 5.72,
+        "end": 6.66
+      },
+      {
+        "word": "Usalo",
+        "start": 6.66,
+        "end": 7.0
+      },
+      {
+        "word": "para",
+        "start": 7.0,
+        "end": 7.26
+      },
+      {
+        "word": "orquestar",
+        "start": 7.26,
+        "end": 7.87
+      },
+      {
+        "word": "servicios",
+        "start": 7.87,
+        "end": 8.47
+      },
+      {
+        "word": "o",
+        "start": 8.47,
+        "end": 8.57
+      },
+      {
+        "word": "desplegar",
+        "start": 8.57,
+        "end": 9.17
+      },
+      {
+        "word": "en",
+        "start": 9.17,
+        "end": 9.3
+      },
+      {
+        "word": "la",
+        "start": 9.3,
+        "end": 9.44
+      },
+      {
+        "word": "nube.",
+        "start": 9.44,
+        "end": 9.77
+      },
+      {
+        "word": "Byron",
+        "start": 9.77,
+        "end": 10.11
+      },
+      {
+        "word": "dockerizo",
+        "start": 10.11,
+        "end": 10.71
+      },
+      {
+        "word": "Odoo",
+        "start": 10.71,
+        "end": 10.98
+      },
+      {
+        "word": "en",
+        "start": 10.98,
+        "end": 11.11
+      },
+      {
+        "word": "MotoGarage",
+        "start": 11.11,
+        "end": 11.78
+      },
+      {
+        "word": "y",
+        "start": 11.78,
+        "end": 11.88
+      },
+      {
+        "word": "este",
+        "start": 11.88,
+        "end": 12.15
+      },
+      {
+        "word": "mismo",
+        "start": 12.15,
+        "end": 12.48
+      },
+      {
+        "word": "portafolio.",
+        "start": 12.48,
+        "end": 13.12
+      }
+    ]
+  },
+  "postman": {
+    "provider": "edge-tts",
+    "voice": "es-MX-JorgeNeural",
+    "duration": 13.404,
+    "durationInFrames": 417,
+    "words": [
+      {
+        "word": "Postman",
+        "start": 0.0,
+        "end": 0.49
+      },
+      {
+        "word": "permite",
+        "start": 0.49,
+        "end": 0.98
+      },
+      {
+        "word": "probar",
+        "start": 0.98,
+        "end": 1.4
+      },
+      {
+        "word": "cada",
+        "start": 1.4,
+        "end": 1.68
+      },
+      {
+        "word": "endpoint",
+        "start": 1.68,
+        "end": 2.23
+      },
+      {
+        "word": "HTTP,",
+        "start": 2.23,
+        "end": 2.58
+      },
+      {
+        "word": "token",
+        "start": 2.58,
+        "end": 2.93
+      },
+      {
+        "word": "y",
+        "start": 2.93,
+        "end": 3.03
+      },
+      {
+        "word": "payload",
+        "start": 3.03,
+        "end": 3.52
+      },
+      {
+        "word": "JSON",
+        "start": 3.52,
+        "end": 3.8
+      },
+      {
+        "word": "antes",
+        "start": 3.8,
+        "end": 4.15
+      },
+      {
+        "word": "de",
+        "start": 4.15,
+        "end": 4.29
+      },
+      {
+        "word": "conectar",
+        "start": 4.29,
+        "end": 4.85
+      },
+      {
+        "word": "la",
+        "start": 4.85,
+        "end": 4.99
+      },
+      {
+        "word": "pantalla",
+        "start": 4.99,
+        "end": 5.55
+      },
+      {
+        "word": "React.",
+        "start": 5.55,
+        "end": 5.96
+      },
+      {
+        "word": "Usalo",
+        "start": 5.96,
+        "end": 6.31
+      },
+      {
+        "word": "para",
+        "start": 6.31,
+        "end": 6.59
+      },
+      {
+        "word": "validar",
+        "start": 6.59,
+        "end": 7.08
+      },
+      {
+        "word": "contratos",
+        "start": 7.08,
+        "end": 7.71
+      },
+      {
+        "word": "y",
+        "start": 7.71,
+        "end": 7.81
+      },
+      {
+        "word": "depurar",
+        "start": 7.81,
+        "end": 8.3
+      },
+      {
+        "word": "APIs",
+        "start": 8.3,
+        "end": 8.58
+      },
+      {
+        "word": "rapidamente.",
+        "start": 8.58,
+        "end": 9.42
+      },
+      {
+        "word": "Byron",
+        "start": 9.42,
+        "end": 9.76
+      },
+      {
+        "word": "organiza",
+        "start": 9.76,
+        "end": 10.32
+      },
+      {
+        "word": "colecciones",
+        "start": 10.32,
+        "end": 11.09
+      },
+      {
+        "word": "completas",
+        "start": 11.09,
+        "end": 11.72
+      },
+      {
+        "word": "desde",
+        "start": 11.72,
+        "end": 12.07
+      },
+      {
+        "word": "Quinto",
+        "start": 12.07,
+        "end": 12.49
+      },
+      {
+        "word": "Perito",
+        "start": 12.49,
+        "end": 12.91
+      },
+      {
+        "word": "en",
+        "start": 12.91,
+        "end": 13.05
+      },
+      {
+        "word": "Kinal.",
+        "start": 13.05,
+        "end": 13.4
+      }
+    ]
+  },
+  "cisco-ccna": {
+    "provider": "edge-tts",
+    "voice": "es-MX-JorgeNeural",
+    "duration": 14.936,
+    "durationInFrames": 463,
+    "words": [
+      {
+        "word": "La",
+        "start": 0.0,
+        "end": 0.15
+      },
+      {
+        "word": "formacion",
+        "start": 0.15,
+        "end": 0.83
+      },
+      {
+        "word": "Cisco",
+        "start": 0.83,
+        "end": 1.21
+      },
+      {
+        "word": "CCNA",
+        "start": 1.21,
+        "end": 1.52
+      },
+      {
+        "word": "brinda",
+        "start": 1.52,
+        "end": 1.97
+      },
+      {
+        "word": "bases",
+        "start": 1.97,
+        "end": 2.35
+      },
+      {
+        "word": "solidas",
+        "start": 2.35,
+        "end": 2.88
+      },
+      {
+        "word": "sobre",
+        "start": 2.88,
+        "end": 3.26
+      },
+      {
+        "word": "TCP/IP,",
+        "start": 3.26,
+        "end": 3.79
+      },
+      {
+        "word": "subredes,",
+        "start": 3.79,
+        "end": 4.47
+      },
+      {
+        "word": "VLANs",
+        "start": 4.47,
+        "end": 4.85
+      },
+      {
+        "word": "y",
+        "start": 4.85,
+        "end": 4.95
+      },
+      {
+        "word": "enrutamiento",
+        "start": 4.95,
+        "end": 5.86
+      },
+      {
+        "word": "de",
+        "start": 5.86,
+        "end": 6.01
+      },
+      {
+        "word": "paquetes.",
+        "start": 6.01,
+        "end": 6.7
+      },
+      {
+        "word": "Usala",
+        "start": 6.7,
+        "end": 7.08
+      },
+      {
+        "word": "para",
+        "start": 7.08,
+        "end": 7.38
+      },
+      {
+        "word": "diagnosticar",
+        "start": 7.38,
+        "end": 8.29
+      },
+      {
+        "word": "despliegues",
+        "start": 8.29,
+        "end": 9.12
+      },
+      {
+        "word": "en",
+        "start": 9.12,
+        "end": 9.27
+      },
+      {
+        "word": "red",
+        "start": 9.27,
+        "end": 9.5
+      },
+      {
+        "word": "y",
+        "start": 9.5,
+        "end": 9.6
+      },
+      {
+        "word": "configurar",
+        "start": 9.6,
+        "end": 10.36
+      },
+      {
+        "word": "servidores",
+        "start": 10.36,
+        "end": 11.12
+      },
+      {
+        "word": "con",
+        "start": 11.12,
+        "end": 11.35
+      },
+      {
+        "word": "criterio",
+        "start": 11.35,
+        "end": 11.95
+      },
+      {
+        "word": "tecnico.",
+        "start": 11.95,
+        "end": 12.56
+      },
+      {
+        "word": "Byron",
+        "start": 12.56,
+        "end": 12.94
+      },
+      {
+        "word": "curso",
+        "start": 12.94,
+        "end": 13.32
+      },
+      {
+        "word": "esta",
+        "start": 13.32,
+        "end": 13.62
+      },
+      {
+        "word": "ruta",
+        "start": 13.62,
+        "end": 13.92
+      },
+      {
+        "word": "dentro",
+        "start": 13.92,
+        "end": 14.38
+      },
+      {
+        "word": "de",
+        "start": 14.38,
+        "end": 14.53
+      },
+      {
+        "word": "Kinal.",
+        "start": 14.53,
+        "end": 14.94
+      }
+    ]
+  },
+  "cloudinary": {
+    "provider": "edge-tts",
+    "voice": "es-MX-JorgeNeural",
+    "duration": 12.366,
+    "durationInFrames": 386,
+    "words": [
+      {
+        "word": "Cloudinary",
+        "start": 0.0,
+        "end": 0.67
+      },
+      {
+        "word": "desacopla",
+        "start": 0.67,
+        "end": 1.27
+      },
+      {
+        "word": "las",
+        "start": 1.27,
+        "end": 1.47
+      },
+      {
+        "word": "imagenes",
+        "start": 1.47,
+        "end": 2.01
+      },
+      {
+        "word": "de",
+        "start": 2.01,
+        "end": 2.14
+      },
+      {
+        "word": "tu",
+        "start": 2.14,
+        "end": 2.27
+      },
+      {
+        "word": "servidor",
+        "start": 2.27,
+        "end": 2.81
+      },
+      {
+        "word": "optimizando",
+        "start": 2.81,
+        "end": 3.54
+      },
+      {
+        "word": "peso",
+        "start": 3.54,
+        "end": 3.81
+      },
+      {
+        "word": "y",
+        "start": 3.81,
+        "end": 3.91
+      },
+      {
+        "word": "entrega",
+        "start": 3.91,
+        "end": 4.38
+      },
+      {
+        "word": "global",
+        "start": 4.38,
+        "end": 4.78
+      },
+      {
+        "word": "en",
+        "start": 4.78,
+        "end": 4.91
+      },
+      {
+        "word": "WebP",
+        "start": 4.91,
+        "end": 5.18
+      },
+      {
+        "word": "mediante",
+        "start": 5.18,
+        "end": 5.71
+      },
+      {
+        "word": "CDN.",
+        "start": 5.71,
+        "end": 5.98
+      },
+      {
+        "word": "Usalo",
+        "start": 5.98,
+        "end": 6.32
+      },
+      {
+        "word": "cuando",
+        "start": 6.32,
+        "end": 6.72
+      },
+      {
+        "word": "tu",
+        "start": 6.72,
+        "end": 6.85
+      },
+      {
+        "word": "app",
+        "start": 6.85,
+        "end": 7.05
+      },
+      {
+        "word": "suba",
+        "start": 7.05,
+        "end": 7.32
+      },
+      {
+        "word": "catalogos",
+        "start": 7.32,
+        "end": 7.92
+      },
+      {
+        "word": "o",
+        "start": 7.92,
+        "end": 8.02
+      },
+      {
+        "word": "avatares",
+        "start": 8.02,
+        "end": 8.56
+      },
+      {
+        "word": "desde",
+        "start": 8.56,
+        "end": 8.89
+      },
+      {
+        "word": "React",
+        "start": 8.89,
+        "end": 9.22
+      },
+      {
+        "word": "y",
+        "start": 9.22,
+        "end": 9.32
+      },
+      {
+        "word": "Express,",
+        "start": 9.32,
+        "end": 9.86
+      },
+      {
+        "word": "tal",
+        "start": 9.86,
+        "end": 10.06
+      },
+      {
+        "word": "como",
+        "start": 10.06,
+        "end": 10.33
+      },
+      {
+        "word": "Byron",
+        "start": 10.33,
+        "end": 10.66
+      },
+      {
+        "word": "integro",
+        "start": 10.66,
+        "end": 11.13
+      },
+      {
+        "word": "en",
+        "start": 11.13,
+        "end": 11.26
+      },
+      {
+        "word": "sus",
+        "start": 11.26,
+        "end": 11.46
+      },
+      {
+        "word": "plataformas",
+        "start": 11.46,
+        "end": 12.2
+      },
+      {
+        "word": "web.",
+        "start": 12.2,
+        "end": 12.37
+      }
+    ]
+  },
+  "remotion": {
+    "provider": "edge-tts",
+    "voice": "es-MX-JorgeNeural",
+    "duration": 13.784,
+    "durationInFrames": 429,
+    "words": [
+      {
+        "word": "Remotion",
+        "start": 0.0,
+        "end": 0.55
+      },
+      {
+        "word": "convierte",
+        "start": 0.55,
+        "end": 1.16
+      },
+      {
+        "word": "codigo",
+        "start": 1.16,
+        "end": 1.57
+      },
+      {
+        "word": "React",
+        "start": 1.57,
+        "end": 1.91
+      },
+      {
+        "word": "y",
+        "start": 1.91,
+        "end": 2.01
+      },
+      {
+        "word": "trazos",
+        "start": 2.01,
+        "end": 2.42
+      },
+      {
+        "word": "SVG",
+        "start": 2.42,
+        "end": 2.62
+      },
+      {
+        "word": "en",
+        "start": 2.62,
+        "end": 2.76
+      },
+      {
+        "word": "videos",
+        "start": 2.76,
+        "end": 3.17
+      },
+      {
+        "word": "reales",
+        "start": 3.17,
+        "end": 3.58
+      },
+      {
+        "word": "sincronizados",
+        "start": 3.58,
+        "end": 4.47
+      },
+      {
+        "word": "cuadro",
+        "start": 4.47,
+        "end": 4.88
+      },
+      {
+        "word": "por",
+        "start": 4.88,
+        "end": 5.08
+      },
+      {
+        "word": "cuadro",
+        "start": 5.08,
+        "end": 5.49
+      },
+      {
+        "word": "con",
+        "start": 5.49,
+        "end": 5.7
+      },
+      {
+        "word": "voz",
+        "start": 5.7,
+        "end": 5.9
+      },
+      {
+        "word": "neuronal.",
+        "start": 5.9,
+        "end": 6.51
+      },
+      {
+        "word": "Usalo",
+        "start": 6.51,
+        "end": 6.86
+      },
+      {
+        "word": "para",
+        "start": 6.86,
+        "end": 7.13
+      },
+      {
+        "word": "generar",
+        "start": 7.13,
+        "end": 7.61
+      },
+      {
+        "word": "explicaciones",
+        "start": 7.61,
+        "end": 8.49
+      },
+      {
+        "word": "dinamicas",
+        "start": 8.49,
+        "end": 9.11
+      },
+      {
+        "word": "o",
+        "start": 9.11,
+        "end": 9.21
+      },
+      {
+        "word": "video",
+        "start": 9.21,
+        "end": 9.55
+      },
+      {
+        "word": "automatizado:",
+        "start": 9.55,
+        "end": 10.44
+      },
+      {
+        "word": "es",
+        "start": 10.44,
+        "end": 10.57
+      },
+      {
+        "word": "literalmente",
+        "start": 10.57,
+        "end": 11.39
+      },
+      {
+        "word": "la",
+        "start": 11.39,
+        "end": 11.53
+      },
+      {
+        "word": "ingenieria",
+        "start": 11.53,
+        "end": 12.21
+      },
+      {
+        "word": "detras",
+        "start": 12.21,
+        "end": 12.62
+      },
+      {
+        "word": "de",
+        "start": 12.62,
+        "end": 12.76
+      },
+      {
+        "word": "este",
+        "start": 12.76,
+        "end": 13.03
+      },
+      {
+        "word": "laboratorio.",
+        "start": 13.03,
+        "end": 13.78
+      }
+    ]
+  }
+}
