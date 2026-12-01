@@ -23,7 +23,7 @@ app.use(express.static(distPath));
 
 // Redirigir cualquier otra petición a index.html (SPA routing compatible con Express 5)
 app.use((req, res) => {
-  res.sendFile(path.join(distPath, 'index.html'));
+  res.sendFile('index.html', { root: distPath });
 });
 
 // Iniciar servidor

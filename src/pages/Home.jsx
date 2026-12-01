@@ -143,7 +143,7 @@ export default function Home() {
 
           <a
             href="#tecnologias"
-            className="font-mono text-[11px] uppercase tracking-[0.2em] text-telemetry hover:underline underline-offset-4"
+            className="font-mono text-[11px] uppercase tracking-[0.2em] text-telemetry hover:underline underline-offset-4 sm:pr-16"
           >
             Abrir 23 videos técnicos →
           </a>
