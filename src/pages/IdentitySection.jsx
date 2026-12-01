@@ -35,10 +35,10 @@ export default function IdentitySection() {
       {/* Asymmetric open-canvas editorial grid divided strictly by hairlines */}
       <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
         <motion.div
-          initial={prefersReducedMotion ? false : { opacity: 0, y: 16 }}
-          whileInView={prefersReducedMotion ? undefined : { opacity: 1, y: 0 }}
-          viewport={{ once: true, margin: '-60px' }}
-          transition={{ duration: 0.45 }}
+          initial={prefersReducedMotion ? false : { y: 12 }}
+          whileInView={prefersReducedMotion ? undefined : { y: 0 }}
+          viewport={{ once: true, margin: '-40px' }}
+          transition={{ duration: 0.4 }}
           className="lg:col-span-7 space-y-6"
         >
           <p className="text-lg sm:text-xl text-studio-text leading-relaxed font-normal">
@@ -88,10 +88,10 @@ export default function IdentitySection() {
 
         {/* Right column: Numbered architectural ledger of 6 soft skills */}
         <motion.div
-          initial={prefersReducedMotion ? false : { opacity: 0, y: 16 }}
-          whileInView={prefersReducedMotion ? undefined : { opacity: 1, y: 0 }}
-          viewport={{ once: true, margin: '-60px' }}
-          transition={{ duration: 0.45, delay: 0.1 }}
+          initial={prefersReducedMotion ? false : { y: 12 }}
+          whileInView={prefersReducedMotion ? undefined : { y: 0 }}
+          viewport={{ once: true, margin: '-40px' }}
+          transition={{ duration: 0.4, delay: 0.06 }}
           className="lg:col-span-5 lg:border-l lg:border-studio-border lg:pl-10"
         >
           <div className="font-mono text-xs uppercase tracking-[0.2em] text-crimson-bright font-bold mb-6">

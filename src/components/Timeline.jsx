@@ -49,10 +49,10 @@ export default function Timeline() {
         {MILESTONES.map((item, idx) => (
           <motion.article
             key={item.phase}
-            initial={prefersReducedMotion ? false : { opacity: 0, y: 18 }}
-            whileInView={prefersReducedMotion ? undefined : { opacity: 1, y: 0 }}
-            viewport={{ once: true, margin: '-70px' }}
-            transition={{ duration: 0.4, delay: idx * 0.08 }}
+            initial={prefersReducedMotion ? false : { y: 12 }}
+            whileInView={prefersReducedMotion ? undefined : { y: 0 }}
+            viewport={{ once: true, margin: '-40px' }}
+            transition={{ duration: 0.35, delay: idx * 0.05 }}
             className="relative grid grid-cols-1 lg:grid-cols-12 gap-6 pb-12 border-b border-paper-border/80 last:border-b-0 last:pb-0"
           >
             {/* Square architectural pin on timeline axis */}

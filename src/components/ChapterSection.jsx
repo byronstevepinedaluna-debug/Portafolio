@@ -25,14 +25,14 @@ export default function ChapterSection({
           : 'bg-studio-bg text-studio-text blueprint-grid'
       } ${className}`}
     >
-      <div className="max-w-7xl mx-auto px-5 sm:px-8 lg:px-12 py-20 md:py-28">
+      <div className="max-w-7xl mx-auto px-5 sm:px-8 lg:px-12 py-16 md:py-24">
         {title && (
           <motion.header
-            initial={prefersReducedMotion ? false : { opacity: 0, y: 18 }}
-            whileInView={prefersReducedMotion ? undefined : { opacity: 1, y: 0 }}
-            viewport={{ once: true, margin: '-80px' }}
-            transition={{ duration: 0.45, ease: [0.22, 1, 0.36, 1] }}
-            className={`pb-8 mb-12 border-b ${
+            initial={prefersReducedMotion ? false : { y: 12 }}
+            whileInView={prefersReducedMotion ? undefined : { y: 0 }}
+            viewport={{ once: true, margin: '-40px' }}
+            transition={{ duration: 0.4, ease: [0.22, 1, 0.36, 1] }}
+            className={`pb-8 mb-10 border-b ${
               isLight ? 'border-paper-border' : 'border-studio-border'
             }`}
           >

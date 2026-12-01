@@ -23,28 +23,28 @@ export default function Home() {
       id="inicio"
       data-chapter-id="inicio"
       data-polarity="dark"
-      className="relative w-full min-h-[calc(100vh-74px)] bg-studio-bg text-studio-text blueprint-grid flex flex-col justify-between overflow-hidden"
+      className="relative w-full min-h-[calc(100vh-64px)] bg-studio-bg text-studio-text blueprint-grid flex flex-col justify-between overflow-hidden"
     >
       {/* Exposed horizontal crimson architectural axis behind portrait & stage */}
       <div
         aria-hidden="true"
-        className="pointer-events-none hidden lg:block absolute left-0 right-0 top-[48%] h-px bg-crimson/45 z-0"
+        className="pointer-events-none hidden lg:block absolute left-0 right-0 top-[46%] h-px bg-crimson/45 z-0"
       />
 
       {/* Top corner technical coordinates */}
-      <div className="max-w-7xl w-full mx-auto px-5 sm:px-8 lg:px-12 pt-5 flex items-center justify-between font-mono text-[11px] sm:text-xs tracking-[0.22em] text-studio-muted uppercase">
+      <div className="max-w-7xl w-full mx-auto px-5 sm:px-8 lg:px-12 pt-3 flex items-center justify-between font-mono text-[10px] sm:text-xs tracking-[0.2em] text-studio-muted uppercase">
         <span>01 · PORTAFOLIO</span>
         <span>LAT 14.63°N · GUATEMALA</span>
       </div>
 
       {/* Main focal dual-column architectural stage */}
-      <div className="max-w-7xl w-full mx-auto px-5 sm:px-8 lg:px-12 py-8 lg:py-10 relative z-10 grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+      <div className="max-w-7xl w-full mx-auto px-5 sm:px-8 lg:px-12 py-4 lg:py-6 relative z-10 grid grid-cols-1 lg:grid-cols-12 gap-5 lg:gap-10 items-center">
         {/* Left column: Diagonal chamfered graduation portrait + memorial tribute */}
         <motion.div
           {...enterProps}
           className="lg:col-span-5 flex flex-col items-center lg:items-start"
         >
-          <div className="relative w-full max-w-[356px] mx-auto lg:mx-0">
+          <div className="relative w-full max-w-[188px] sm:max-w-[270px] lg:max-w-[300px] mx-auto lg:mx-0">
             {/* Hairline architectural crosshairs */}
             <span aria-hidden="true" className="hidden sm:block absolute -left-4 top-6 w-8 h-px bg-crimson-bright/80" />
             <span aria-hidden="true" className="hidden sm:block absolute left-6 -top-4 w-px h-8 bg-crimson-bright/80" />
@@ -66,11 +66,11 @@ export default function Home() {
             </div>
           </div>
 
-          <blockquote className="mt-5 max-w-[380px] text-center lg:text-left">
-            <p className="italic text-sm sm:text-base text-studio-text/90 leading-snug">
+          <blockquote className="mt-3 max-w-[360px] text-center lg:text-left">
+            <p className="italic text-xs sm:text-sm text-studio-text/90 leading-snug">
               “Si puedes imaginarlo, puedes programarlo”
             </p>
-            <footer className="mt-1 font-mono text-xs text-studio-muted">
+            <footer className="mt-0.5 font-mono text-[11px] text-studio-muted">
               — Alejandro Taboada (1997-2019)
             </footer>
           </blockquote>
@@ -79,25 +79,25 @@ export default function Home() {
         {/* Right column: Oversized condensed headline + crimson bar + Remotion video stage + CTA */}
         <motion.div
           {...enterProps}
-          className="lg:col-span-7 flex flex-col items-start space-y-4"
+          className="lg:col-span-7 flex flex-col items-start space-y-3"
         >
           <div className="w-full">
-            <h1 className="font-display text-5xl sm:text-7xl xl:text-[5.5rem] font-extrabold uppercase tracking-tight leading-[0.88] text-white">
+            <h1 className="font-display text-4xl sm:text-6xl xl:text-[4.65rem] font-extrabold uppercase tracking-tight leading-[0.88] text-white">
               BYRON PINEDA
             </h1>
-            <div className="mt-2 px-3.5 py-2 bg-crimson/85 border-l-4 border-crimson-bright inline-block w-full sm:w-auto sm:min-w-[92%]">
-              <p className="font-display text-xl sm:text-3xl font-bold uppercase tracking-[0.06em] text-white leading-none">
+            <div className="mt-1.5 px-3 py-1.5 bg-crimson/85 border-l-4 border-crimson-bright inline-block w-full sm:w-auto sm:min-w-[92%]">
+              <p className="font-display text-base sm:text-2xl font-bold uppercase tracking-[0.06em] text-white leading-none">
                 FULL STACK Y CÓDIGO EN VIDEO
               </p>
             </div>
           </div>
 
-          <div className="w-full pt-1">
+          <div className="w-full max-w-[600px]">
             <HeroVideoStage />
           </div>
 
-          <div className="w-full pt-2 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
-            <p className="text-xs sm:text-sm text-studio-muted max-w-md leading-relaxed">
+          <div className="w-full max-w-[600px] pt-1 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+            <p className="text-xs sm:text-sm text-studio-muted max-w-sm leading-snug">
               Graduado de Perito en Computación en{' '}
               <a
                 href="https://www.kinal.org.gt/"
@@ -112,7 +112,7 @@ export default function Home() {
 
             <a
               href="#proyectos"
-              className="inline-flex items-center justify-center gap-2.5 px-6 py-3.5 bg-crimson-bright hover:bg-crimson text-white font-semibold text-sm tracking-wide transition-colors shrink-0 shadow-lg shadow-crimson/25"
+              className="inline-flex items-center justify-center gap-2.5 px-5 py-3 bg-crimson-bright hover:bg-crimson text-white font-semibold text-sm tracking-wide transition-colors shrink-0 shadow-lg shadow-crimson/25"
             >
               <span>Explorar Proyectos</span>
               <FaArrowRight className="w-3.5 h-3.5" />

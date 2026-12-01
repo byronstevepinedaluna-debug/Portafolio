@@ -26,7 +26,7 @@ export default function Navbar({
           : 'bg-studio-bg/92 border-studio-border text-studio-text'
       }`}
     >
-      <div className="max-w-7xl mx-auto px-5 sm:px-8 lg:px-12 h-[74px] flex items-center justify-between gap-4">
+      <div className="max-w-7xl mx-auto px-5 sm:px-8 lg:px-12 h-16 flex items-center justify-between gap-4">
         <a
           href="#inicio"
           onClick={(e) => handleLinkClick(e, 'inicio')}

@@ -9,52 +9,36 @@ export default function ProfesorFunkoAvatar({
   activeChapterId = 'inicio',
   polarity = 'dark',
 }) {
-  const [open, setOpen] = useState(true);
+  const [manualOpen, setManualOpen] = useState(null);
   const prefersReducedMotion = usePrefersReducedMotion();
   const chapter = getChapterById(activeChapterId);
   const isLight = polarity === 'light';
   const pose = chapter.funkoPose || 'clasped';
+
+  // Keep Hero (inicio) visually clean until user clicks or scrolls to chapters 02-05
+  const isBubbleOpen = manualOpen !== null ? manualOpen : activeChapterId !== 'inicio';
+
+  const handleToggle = () => {
+    setManualOpen((prev) => {
+      const current = prev !== null ? prev : activeChapterId !== 'inicio';
+      return !current;
+    });
+  };
 
   return (
     <div
       data-testid="profesor-funko-avatar"
       data-pose={pose}
       data-polarity={polarity}
-      className="fixed bottom-5 left-5 z-40 flex items-end gap-3"
+      className="fixed bottom-4 right-4 z-40 flex items-end gap-2.5"
     >
-      <button
-        type="button"
-        onClick={() => setOpen((prev) => !prev)}
-        aria-label={open ? 'Minimizar guía del Profesor' : 'Abrir guía del Profesor'}
-        className={`relative w-16 h-24 sm:w-20 sm:h-28 p-1 transition-transform hover:scale-105 cursor-pointer border ${
-          isLight
-            ? 'bg-paper-surface/95 border-paper-border shadow-md'
-            : 'bg-studio-surface/95 border-studio-border shadow-xl'
-        }`}
-      >
-        <ProfesorFunkoVector
-          pose={pose}
-          breathing={prefersReducedMotion ? 0 : 0.25}
-          waveAngle={pose === 'waving' && !prefersReducedMotion ? 10 : 0}
-          showStand={false}
-        />
-        {!open && (
-          <span
-            aria-hidden="true"
-            className="absolute -top-1.5 -right-1.5 w-5 h-5 bg-crimson-bright text-white flex items-center justify-center text-[10px]"
-          >
-            <FaCommentDots />
-          </span>
-        )}
-      </button>
-
-      {open && (
+      {isBubbleOpen && (
         <motion.div
           key={chapter.id}
-          initial={prefersReducedMotion ? false : { opacity: 0, x: -8 }}
+          initial={prefersReducedMotion ? false : { opacity: 0, x: 8 }}
           animate={prefersReducedMotion ? undefined : { opacity: 1, x: 0 }}
-          transition={{ duration: 0.2 }}
-          className={`max-w-[240px] sm:max-w-[270px] px-3.5 py-2.5 border text-xs leading-relaxed backdrop-blur-md ${
+          transition={{ duration: 0.18 }}
+          className={`max-w-[235px] sm:max-w-[260px] px-3.5 py-2.5 border text-xs leading-relaxed backdrop-blur-md ${
             isLight
               ? 'bg-paper-surface/95 border-paper-border text-paper-ink shadow-md'
               : 'bg-studio-surface/95 border-studio-border text-studio-text shadow-xl'
@@ -66,7 +50,7 @@ export default function ProfesorFunkoAvatar({
             </span>
             <button
               type="button"
-              onClick={() => setOpen(false)}
+              onClick={() => setManualOpen(false)}
               aria-label="Ocultar guía"
               className={`p-0.5 transition-colors cursor-pointer ${
                 isLight ? 'text-paper-muted hover:text-paper-ink' : 'text-studio-muted hover:text-white'
@@ -80,6 +64,32 @@ export default function ProfesorFunkoAvatar({
           </p>
         </motion.div>
       )}
+
+      <button
+        type="button"
+        onClick={handleToggle}
+        aria-label={isBubbleOpen ? 'Minimizar guía del Profesor' : 'Abrir guía del Profesor'}
+        className={`relative w-12 h-16 sm:w-14 sm:h-20 p-1 transition-transform hover:scale-105 cursor-pointer border ${
+          isLight
+            ? 'bg-paper-surface/95 border-paper-border shadow-md'
+            : 'bg-studio-surface/95 border-studio-border shadow-xl'
+        }`}
+      >
+        <ProfesorFunkoVector
+          pose={pose}
+          breathing={0}
+          waveAngle={pose === 'waving' ? 8 : 0}
+          showStand={false}
+        />
+        {!isBubbleOpen && (
+          <span
+            aria-hidden="true"
+            className="absolute -top-1.5 -right-1.5 w-4 h-4 bg-crimson-bright text-white flex items-center justify-center text-[9px]"
+          >
+            <FaCommentDots />
+          </span>
+        )}
+      </button>
     </div>
   );
 }

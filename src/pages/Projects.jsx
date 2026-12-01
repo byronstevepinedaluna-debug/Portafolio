@@ -13,11 +13,11 @@ function ProjectRow({ project, index, prefersReducedMotion }) {
   return (
     <motion.article
       data-testid="project-entry"
-      initial={prefersReducedMotion ? false : { opacity: 0, y: 20 }}
-      whileInView={prefersReducedMotion ? undefined : { opacity: 1, y: 0 }}
-      viewport={{ once: true, margin: '-70px' }}
-      transition={{ duration: 0.45 }}
-      className="py-12 border-b border-studio-border grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-start"
+      initial={prefersReducedMotion ? false : { y: 14 }}
+      whileInView={prefersReducedMotion ? undefined : { y: 0 }}
+      viewport={{ once: true, margin: '-40px' }}
+      transition={{ duration: 0.35 }}
+      className="py-10 border-b border-studio-border grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-start"
     >
       {/* Interactive screenshot dossier column */}
       <div className={`lg:col-span-6 space-y-3 ${reversedOnDesktop ? 'lg:order-2' : ''}`}>

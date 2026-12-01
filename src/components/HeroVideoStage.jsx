@@ -58,7 +58,7 @@ export default function HeroVideoStage() {
         <div className="absolute inset-0 flex flex-col justify-between p-3 sm:p-4 bg-gradient-to-t from-studio-bg/75 via-transparent to-studio-bg/35 pointer-events-none">
           <div className="flex items-center justify-between gap-2">
             <span className="inline-flex items-center gap-2 px-2.5 py-1 bg-sky-950/90 border border-telemetry/60 font-mono text-[10px] sm:text-xs font-semibold tracking-wider text-sky-100 uppercase">
-              <span className="w-1.5 h-1.5 rounded-full bg-telemetry animate-pulse" />
+              <span className="w-1.5 h-1.5 rounded-full bg-telemetry" />
               PRESENTACIÓN · CÓDIGO + VOZ
             </span>
             <span className="font-mono text-[10px] sm:text-xs text-studio-muted bg-studio-bg/85 px-2 py-0.5 border border-studio-border">
