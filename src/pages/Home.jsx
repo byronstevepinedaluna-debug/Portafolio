@@ -4,7 +4,14 @@ import HeroVideoStage from '../components/HeroVideoStage';
 
 const STACK_PREVIEW = ['JAVA', 'JS', 'SQL', 'PYTHON', 'REACT', 'DOCKER'];
 
-export default function Home() {
+export default function Home({ onNavigate }) {
+  const handleChapterLink = (event, id) => {
+    if (onNavigate) {
+      event.preventDefault();
+      onNavigate(id);
+    }
+  };
+
   return (
     <section
       id="inicio"
@@ -25,7 +32,7 @@ export default function Home() {
       </div>
 
       {/* Main focal dual-column architectural stage */}
-      <div className="max-w-7xl w-full mx-auto px-5 sm:px-8 lg:px-12 py-4 lg:py-6 relative z-10 grid grid-cols-1 lg:grid-cols-12 gap-5 lg:gap-10 items-center">
+      <div className="max-w-7xl w-full mx-auto px-5 sm:px-8 lg:px-12 py-3 lg:py-3 relative z-10 grid grid-cols-1 lg:grid-cols-12 gap-5 lg:gap-8 items-center">
         {/* Left column: Diagonal chamfered graduation portrait + memorial tribute */}
         <div className="lg:col-span-5 flex flex-col items-center lg:items-start">
           <div className="relative w-full max-w-[188px] sm:max-w-[270px] lg:max-w-[300px] mx-auto lg:mx-0">
@@ -73,11 +80,11 @@ export default function Home() {
             </div>
           </div>
 
-          <div className="w-full max-w-[600px]">
+          <div className="w-full max-w-[540px]">
             <HeroVideoStage />
           </div>
 
-          <div className="w-full max-w-[600px] pt-1 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+          <div className="w-full max-w-[540px] pt-1 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
             <p className="text-xs sm:text-sm text-studio-muted max-w-sm leading-snug">
               Graduado de Perito en Computación en{' '}
               <a
@@ -93,6 +100,7 @@ export default function Home() {
 
             <a
               href="#proyectos"
+              onClick={(e) => handleChapterLink(e, 'proyectos')}
               className="inline-flex items-center justify-center gap-2.5 px-5 py-3 bg-crimson-bright hover:bg-crimson text-white font-semibold text-sm tracking-wide transition-colors shrink-0 shadow-lg shadow-crimson/25"
             >
               <span>Explorar Proyectos</span>
@@ -107,6 +115,7 @@ export default function Home() {
         <div className="max-w-7xl mx-auto px-5 sm:px-8 lg:px-12 py-3.5 flex flex-wrap items-center justify-between gap-4">
           <a
             href="#tecnologias"
+            onClick={(e) => handleChapterLink(e, 'tecnologias')}
             className="flex flex-wrap items-center gap-3 font-mono text-xs sm:text-sm tracking-[0.16em] text-studio-muted hover:text-white transition-colors"
           >
             <span className="text-studio-text font-semibold">03 / LENGUAJES Y HERRAMIENTAS:</span>
@@ -124,9 +133,10 @@ export default function Home() {
 
           <a
             href="#tecnologias"
+            onClick={(e) => handleChapterLink(e, 'tecnologias')}
             className="font-mono text-[11px] uppercase tracking-[0.2em] text-telemetry hover:underline underline-offset-4 sm:pr-16"
           >
-            Abrir 23 videos técnicos →
+            Abrir 27 videos técnicos →
           </a>
         </div>
       </div>

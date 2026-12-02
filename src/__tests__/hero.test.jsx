@@ -17,6 +17,7 @@ describe('Architectural Blueprint Hero and Diagonal Portrait', () => {
     expect(screen.getByText(/FULL STACK & CÓDIGO EN VIDEO/i)).toBeInTheDocument();
     expect(screen.getByRole('link', { name: /Explorar Proyectos/i })).toHaveAttribute('href', '#proyectos');
     expect(screen.getByText(/03 \/ LENGUAJES Y HERRAMIENTAS/i)).toBeInTheDocument();
+    expect(screen.getByRole('link', { name: /Abrir 27 videos técnicos/i })).toHaveAttribute('href', '#tecnologias');
   });
 
   it('mounts HeroVideoStage with WebP poster, persistent controls after pause, and mute toggle', async () => {
@@ -26,10 +27,10 @@ describe('Architectural Blueprint Hero and Diagonal Portrait', () => {
     const { container } = render(<HeroVideoStage />);
     const video = container.querySelector('video');
     expect(video).toBeTruthy();
-    expect(video.getAttribute('poster')).toBe('/videos/presentacion-poster.webp');
+    expect(video.getAttribute('poster')).toBe('/videos/presentacion-poster-v3.webp');
 
     const source = container.querySelector('video source');
-    expect(source?.getAttribute('src')).toBe('/videos/presentacion-byron.mp4');
+    expect(source?.getAttribute('src')).toBe('/videos/presentacion-byron-v3.mp4');
 
     const playBtn = screen.getByRole('button', { name: /Reproducir presentación en video/i });
     await act(async () => {

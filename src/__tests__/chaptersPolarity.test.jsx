@@ -4,20 +4,21 @@ import { CHAPTERS } from '../data/chapters';
 import Navbar from '../components/Navbar';
 import ChapterRail from '../components/ChapterRail';
 
-describe('Chapter polarity & navigation architecture', () => {
-  it('defines 5 chapters where only trayectoria uses light polarity', () => {
+describe('Chapter polarity & phase-based navigation architecture', () => {
+  it('defines 6 chapters where only trayectoria uses light polarity', () => {
     expect(CHAPTERS.map((c) => c.id)).toEqual([
       'inicio',
       'sobre-mi',
       'tecnologias',
       'trayectoria',
       'proyectos',
+      'contacto',
     ]);
     const lightChapters = CHAPTERS.filter((c) => c.polarity === 'light').map((c) => c.id);
     expect(lightChapters).toEqual(['trayectoria']);
   });
 
-  it('renders Navbar without light/dark theme toggle and adapts polarity for trayectoria', () => {
+  it('renders Navbar with 6 chapter links including Contacto and adapts polarity for trayectoria', () => {
     const { rerender } = render(<Navbar activeChapterId="inicio" polarity="dark" />);
     expect(screen.queryByRole('button', { name: /toggle dark mode/i })).not.toBeInTheDocument();
     expect(screen.getByRole('navigation')).toHaveAttribute('data-polarity', 'dark');
@@ -27,12 +28,13 @@ describe('Chapter polarity & navigation architecture', () => {
     expect(screen.getByRole('link', { name: /stack/i })).toBeInTheDocument();
     expect(screen.getByRole('link', { name: /kinal/i })).toBeInTheDocument();
     expect(screen.getByRole('link', { name: /proyectos/i })).toBeInTheDocument();
+    expect(screen.getByRole('link', { name: /contacto/i })).toBeInTheDocument();
 
     rerender(<Navbar activeChapterId="trayectoria" polarity="light" />);
     expect(screen.getByRole('navigation')).toHaveAttribute('data-polarity', 'light');
   });
 
-  it('renders ChapterRail with 01-05 entries and light-mode contrast on trayectoria', () => {
+  it('renders ChapterRail with 01-06 entries and light-mode contrast on trayectoria', () => {
     const onSelect = vi.fn();
     render(
       <ChapterRail

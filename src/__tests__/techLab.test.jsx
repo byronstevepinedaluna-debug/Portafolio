@@ -1,4 +1,4 @@
-import { render, screen, fireEvent } from '@testing-library/react';
+import { render, screen, fireEvent, within } from '@testing-library/react';
 import { describe, expect, it, vi } from 'vitest';
 import TechLab from '../pages/TechLab';
 import * as reducedMotionHook from '../hooks/usePrefersReducedMotion';
@@ -21,8 +21,8 @@ vi.mock('remotion', async () => {
   };
 });
 
-describe('Live @remotion/player Interactive Tech Lab', () => {
-  it('renders accessible ARIA tablist, switches categories/items, and fires formatted project navigation', async () => {
+describe('Live @remotion/player Interactive Tech Lab & Connection Matrix', () => {
+  it('renders ARIA tablist, Gemini IA explainer, and interactive connection table linking languages to real uses', async () => {
     const onSelectProjectTech = vi.fn();
     render(<TechLab onSelectProjectTech={onSelectProjectTech} />);
 
@@ -38,19 +38,33 @@ describe('Live @remotion/player Interactive Tech Lab', () => {
     expect(screen.getByText('Cuándo usarlo')).toBeInTheDocument();
     expect(screen.getByText('Lo que Byron domina')).toBeInTheDocument();
 
-    fireEvent.click(screen.getByRole('button', { name: /Python/i }));
+    // Connection table connects languages + Gemini IA + video tools with usable systems
+    const matrixTable = screen.getByRole('table', { name: /Tabla de conexiones tecnológicas/i });
+    expect(matrixTable).toBeInTheDocument();
+    expect(within(matrixTable).getAllByText(/Gemini IA/i).length).toBeGreaterThanOrEqual(2);
+    expect(within(matrixTable).getAllByText(/FFmpeg/i).length).toBeGreaterThanOrEqual(2);
+    expect(within(matrixTable).getAllByText(/Edge-TTS/i).length).toBeGreaterThanOrEqual(2);
+    expect(within(matrixTable).getAllByText(/Whisper Sync/i).length).toBeGreaterThanOrEqual(2);
+    expect(within(matrixTable).getByText(/Asistentes inteligentes para aplicaciones web/i)).toBeInTheDocument();
+
+    // Clicking Gemini IA row inside the table switches the active Remotion video & sheet
+    const geminiBtnsInTable = within(matrixTable).getAllByRole('button', { name: /^Gemini IA$/i });
+    fireEvent.click(geminiBtnsInTable[geminiBtnsInTable.length - 1]);
+    expect(screen.getByRole('heading', { name: /^Gemini IA$/i })).toBeInTheDocument();
+
+    // Switch back to Lenguajes and select Python -> MotoGarage
+    fireEvent.click(langTab);
+    fireEvent.click(screen.getAllByRole('button', { name: /^Python$/i })[0]);
     expect(screen.getByRole('heading', { name: /^Python$/i })).toBeInTheDocument();
 
-    const motoLink = screen.getByRole('link', { name: /MotoGarage/i });
+    const motoLink = screen.getAllByRole('link', { name: /MotoGarage/i })[0];
     fireEvent.click(motoLink);
     expect(onSelectProjectTech).toHaveBeenCalledWith('python', 'motogarage');
 
-    const categoryDevOps = screen.getByRole('tab', { name: /DevOps & Video/i });
+    const categoryDevOps = screen.getByRole('tab', { name: /DevOps, IA & Video/i });
     fireEvent.click(categoryDevOps);
     expect(categoryDevOps).toHaveAttribute('aria-selected', 'true');
-    expect(screen.getByRole('heading', { name: /Git & GitHub/i })).toBeInTheDocument();
-    expect(screen.getByRole('button', { name: /Docker/i })).toBeInTheDocument();
-    expect(screen.getByRole('button', { name: /Remotion & Video/i })).toBeInTheDocument();
+    expect(screen.getAllByRole('button', { name: /Gemini IA/i }).length).toBeGreaterThanOrEqual(1);
   });
 
   it('degrades gracefully to audio + accented transcript when prefers-reduced-motion is true', () => {
