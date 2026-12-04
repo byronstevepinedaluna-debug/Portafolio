@@ -71,6 +71,8 @@ export const PROJECTS = [
     techSlugs: ['python', 'odoo', 'postgresql', 'docker', 'sql', 'git'],
     githubUrl: 'https://github.com/byronstevepinedaluna-debug/taller-mecanico',
     liveUrl: null,
+    video: '/videos/motogarage-demo.mp4',
+    videoPoster: '/videos/motogarage-poster.webp',
     images: [motoDash, motoServicios, motoDetalle],
   },
   {

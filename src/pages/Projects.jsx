@@ -1,14 +1,29 @@
-import { useMemo, useState } from 'react';
+import { useMemo, useRef, useState } from 'react';
 import { motion } from 'framer-motion';
-import { FaGithub, FaExternalLinkAlt, FaServer, FaTimes } from 'react-icons/fa';
+import { FaGithub, FaExternalLinkAlt, FaServer, FaTimes, FaPlay } from 'react-icons/fa';
 import ChapterSection from '../components/ChapterSection';
 import { PROJECTS, PROJECT_FILTERS } from '../data/projectsData';
 import { usePrefersReducedMotion } from '../hooks/usePrefersReducedMotion';
 
 function ProjectRow({ project, index, prefersReducedMotion }) {
-  const [activeImageIdx, setActiveImageIdx] = useState(0);
-  const currentImg = project.images[activeImageIdx] || project.images[0];
+  const hasVideo = Boolean(project.video);
+  const [activeMedia, setActiveMedia] = useState(hasVideo ? 'video' : 0);
+  const [videoStarted, setVideoStarted] = useState(false);
+  const videoRef = useRef(null);
+  const isShowingVideo = hasVideo && activeMedia === 'video';
+  const currentImg = project.images[typeof activeMedia === 'number' ? activeMedia : 0] || project.images[0];
   const reversedOnDesktop = index % 2 === 1;
+
+  const handlePlayVideo = async () => {
+    const el = videoRef.current;
+    if (!el) return;
+    setVideoStarted(true);
+    try {
+      await el.play();
+    } catch {
+      // Autoplay blocked fallback: native controls remain available
+    }
+  };
 
   return (
     <motion.article
@@ -19,31 +34,103 @@ function ProjectRow({ project, index, prefersReducedMotion }) {
       transition={{ duration: 0.35 }}
       className="py-10 border-b border-studio-border grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-start"
     >
-      {/* Interactive screenshot dossier column (object-contain prevents cropping wide/tall UI captures) */}
+      {/* Interactive media dossier column (supports Remotion demo video + object-contain captures) */}
       <div className={`lg:col-span-6 space-y-3 ${reversedOnDesktop ? 'lg:order-2' : ''}`}>
         <div className="relative aspect-video bg-studio-bg border border-studio-border overflow-hidden">
-          <img
-            src={currentImg}
-            alt={`Captura ${activeImageIdx + 1} del proyecto ${project.name}`}
-            loading="lazy"
-            className="w-full h-full object-contain object-center"
-          />
-          <span
-            className="absolute top-2.5 left-2.5 px-2.5 py-0.5 bg-studio-bg/90 border border-studio-border font-mono text-[11px] uppercase tracking-wider text-white"
-          >
-            {project.index} · {project.year}
-          </span>
+          {isShowingVideo ? (
+            <>
+              <video
+                ref={videoRef}
+                poster={project.videoPoster}
+                preload="metadata"
+                playsInline
+                controls={videoStarted}
+                onPlay={() => setVideoStarted(true)}
+                onEnded={() => setVideoStarted(false)}
+                aria-label={`Video demostrativo del proyecto ${project.name}`}
+                className="w-full h-full object-contain bg-studio-bg"
+              >
+                <source src={project.video} type="video/mp4" />
+                Tu navegador no soporta video HTML5.
+              </video>
+
+              {!videoStarted && (
+                <div className="absolute inset-0 flex flex-col justify-between p-3 pointer-events-none">
+                  <div className="flex items-center justify-end gap-2">
+                    <span className="px-2 py-0.5 bg-studio-bg/90 border border-studio-border font-mono text-[10px] sm:text-xs uppercase tracking-wider text-white">
+                      {project.index} · {project.year}
+                    </span>
+                    <span className="font-mono text-[10px] sm:text-xs text-studio-text bg-studio-bg/90 px-2.5 py-0.5 border border-studio-border">
+                      Remotion · Demo en Vivo
+                    </span>
+                  </div>
+                  <div className="flex items-center justify-center pointer-events-auto">
+                    <button
+                      type="button"
+                      onClick={handlePlayVideo}
+                      aria-label={`Reproducir video demo de ${project.name}`}
+                      className="w-14 h-14 flex items-center justify-center bg-studio-bg/90 hover:bg-crimson-bright text-white border border-white/30 hover:border-crimson-bright transition-all cursor-pointer shadow-2xl"
+                      style={{ clipPath: 'polygon(14% 0%, 100% 0%, 100% 86%, 86% 100%, 0% 100%, 0% 14%)' }}
+                    >
+                      <FaPlay className="w-4 h-4 ml-0.5" />
+                    </button>
+                  </div>
+                  <div />
+                </div>
+              )}
+            </>
+          ) : (
+            <>
+              <img
+                src={currentImg}
+                alt={`Captura ${(typeof activeMedia === 'number' ? activeMedia : 0) + 1} del proyecto ${project.name}`}
+                loading="lazy"
+                className="w-full h-full object-contain object-center"
+              />
+              <span
+                className="absolute top-2.5 left-2.5 px-2.5 py-0.5 bg-studio-bg/90 border border-studio-border font-mono text-[11px] uppercase tracking-wider text-white pointer-events-none"
+              >
+                {project.index} · {project.year}
+              </span>
+            </>
+          )}
         </div>
 
-        {project.images.length > 1 && (
+        {(hasVideo || project.images.length > 1) && (
           <div className="grid grid-cols-4 gap-2">
+            {hasVideo && (
+              <button
+                type="button"
+                onClick={() => setActiveMedia('video')}
+                aria-label={`Ver video demo de ${project.name}`}
+                className={`relative aspect-video overflow-hidden border bg-studio-surface transition-all cursor-pointer ${
+                  isShowingVideo
+                    ? 'border-crimson-bright opacity-100'
+                    : 'border-studio-border opacity-65 hover:opacity-95'
+                }`}
+              >
+                <img
+                  src={project.videoPoster || project.images[0]}
+                  alt=""
+                  loading="lazy"
+                  className="w-full h-full object-cover"
+                />
+                <span className="absolute inset-0 bg-black/45 flex flex-col items-center justify-center gap-0.5 text-white">
+                  <FaPlay className="w-3 h-3 text-crimson-bright" />
+                  <span className="font-mono text-[9px] uppercase tracking-wider font-bold">Video Demo</span>
+                </span>
+              </button>
+            )}
             {project.images.map((imgSrc, imgIdx) => {
-              const selected = imgIdx === activeImageIdx;
+              const selected = !isShowingVideo && imgIdx === activeMedia;
               return (
                 <button
                   key={`${project.id}-img-${imgIdx}`}
                   type="button"
-                  onClick={() => setActiveImageIdx(imgIdx)}
+                  onClick={() => {
+                    setVideoStarted(false);
+                    setActiveMedia(imgIdx);
+                  }}
                   aria-label={`Ver captura ${imgIdx + 1} de ${project.name}`}
                   className={`aspect-video overflow-hidden border bg-studio-surface transition-all cursor-pointer ${
                     selected

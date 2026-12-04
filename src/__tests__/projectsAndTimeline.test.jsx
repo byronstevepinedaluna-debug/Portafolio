@@ -47,6 +47,12 @@ describe('Light-paper Kinal chronicle & 7-project showcase with SHOESKI', () => 
     fireEvent.click(screen.getByRole('button', { name: /Python/i }));
     expect(screen.getAllByTestId('project-entry')).toHaveLength(1);
     expect(screen.getByRole('heading', { name: /MotoGarage/i })).toBeInTheDocument();
+    const motoVideo = screen.getByLabelText(/Video demostrativo del proyecto MotoGarage/i);
+    expect(motoVideo.querySelector('source')).toHaveAttribute('src', '/videos/motogarage-demo.mp4');
+    fireEvent.click(screen.getByRole('button', { name: /Ver captura 1 de MotoGarage/i }));
+    expect(screen.getByRole('img', { name: /Captura 1 del proyecto MotoGarage/i })).toBeInTheDocument();
+    fireEvent.click(screen.getByRole('button', { name: /Ver video demo de MotoGarage/i }));
+    expect(screen.getByLabelText(/Video demostrativo del proyecto MotoGarage/i)).toBeInTheDocument();
 
     rerender(<Projects activeTechFilter="unknown-tech" onClearFilter={onClearFilter} />);
     expect(screen.getByText(/No hay proyectos filtrados/i)).toBeInTheDocument();
