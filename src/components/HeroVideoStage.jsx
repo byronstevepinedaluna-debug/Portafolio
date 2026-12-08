@@ -42,7 +42,7 @@ export default function HeroVideoStage() {
 
       <video
         ref={videoRef}
-        poster="/videos/presentacion-poster-v3.webp"
+        poster="/videos/presentacion-poster-v4.webp"
         preload="metadata"
         playsInline
         controls={hasStarted}
@@ -58,7 +58,7 @@ export default function HeroVideoStage() {
         aria-label="Video de presentación de Byron Pineda en primera persona"
         className="w-full h-full object-cover"
       >
-        <source src="/videos/presentacion-byron-v3.mp4" type="video/mp4" />
+        <source src="/videos/presentacion-byron-v4.mp4" type="video/mp4" />
         Tu navegador no soporta video HTML5.
       </video>
 
@@ -66,7 +66,7 @@ export default function HeroVideoStage() {
         <div className="absolute inset-0 flex flex-col justify-between p-3 sm:p-4 pointer-events-none">
           <div className="flex items-center justify-end">
             <span className="font-mono text-[10px] sm:text-xs text-studio-text/90 bg-studio-bg/80 px-2 py-0.5 border border-studio-border">
-              Remotion 4 · 00:41
+              Remotion 4 · 03:00
             </span>
           </div>
 
