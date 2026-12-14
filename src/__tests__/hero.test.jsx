@@ -30,7 +30,7 @@ describe('Architectural Blueprint Hero and Diagonal Portrait', () => {
     expect(video.getAttribute('poster')).toBe('/videos/presentacion-poster-v9.webp');
 
     const source = container.querySelector('video source');
-    expect(source?.getAttribute('src')).toBe('/videos/presentacion-byron-v9.mp4');
+    expect(source?.getAttribute('src')).toBe('/videos/presentacion-byron-v10.mp4');
 
     const playBtn = screen.getByRole('button', { name: /Reproducir presentación en video/i });
     await act(async () => {

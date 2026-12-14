@@ -58,7 +58,7 @@ export default function HeroVideoStage() {
         aria-label="Video de presentación de Byron Pineda en primera persona"
         className="w-full h-full object-cover"
       >
-        <source src="/videos/presentacion-byron-v9.mp4" type="video/mp4" />
+        <source src="/videos/presentacion-byron-v10.mp4" type="video/mp4" />
         Tu navegador no soporta video HTML5.
       </video>
 
